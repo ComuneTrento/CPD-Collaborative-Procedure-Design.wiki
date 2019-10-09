@@ -23,3 +23,5 @@ I principali casi d'uso tipici di CPD sono i seguenti:
     * Visualizzare i diagrammi della procedura amministrativa;
     * Visualizzare tutte le informazioni associate a ciascun elemento del diagramma;
     * Inoltrare domande/commenti/suggerimenti su qualsiasi elemento del diagramma;
+
+.. image:: /ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png?raw=true
