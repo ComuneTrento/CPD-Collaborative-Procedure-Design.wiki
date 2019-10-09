@@ -30,6 +30,6 @@ I principali casi d'uso tipici di CPD sono i seguenti:
 
 `Manuale del funzionario`_
 
-.. _`Manuale del cittadino`: /ComuneTrento/CPD-Collaborative-Procedure-Design/wiki/Manuale-del-cittadino
+.. _`Manuale del cittadino`: Manuale-del-cittadino
 
 .. _`Manuale del funzionario`: /ComuneTrento/CPD-Collaborative-Procedure-Design/wiki/Manuale-del-funzionario
