@@ -26,6 +26,9 @@ I principali casi d'uso tipici di CPD sono i seguenti:
 
 .. image:: /ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png?raw=true
 
+.. image:: images/CPD-screenshot-main.png
+
+
 `Manuale del cittadino`_
 
 `Manuale del funzionario`_
