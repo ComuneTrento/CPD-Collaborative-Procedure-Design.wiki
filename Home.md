@@ -4,9 +4,9 @@ Il funzionario accede a un ricco set di strumenti grafici che gli consente di di
 
 Un cittadino può accedere al CPD per visualizzare una rappresentazione grafica di una procedura amministrativa e per ottenere informazioni su:
 
-  a. quali comunicazioni sono coinvolte;
-  b. la sequenza temporale delle comunicazioni;
-  c. i canali di comunicazione utilizzati per scambiare documenti/informazioni con la pubblica amministrazione.
+  > 1. quali comunicazioni sono coinvolte;
+  > 2. la sequenza temporale delle comunicazioni;
+  > 3. i canali di comunicazione utilizzati per scambiare documenti/informazioni con la pubblica amministrazione.
 
 Inoltre, il cittadino ha la facoltà di inoltrare all'amministratore, su qualsiasi elemento grafico del diagramma, domande, commenti e suggerimenti.
 
@@ -28,12 +28,6 @@ I principali casi d'uso tipici di CPD sono i seguenti:
 
 ![screenshot-main](images/CPD-screenshot-main.png)
 
+* [Manuale del cittadino](Manuale-del-cittadino)
 
-
-`Manuale del cittadino`_
-
-`Manuale del funzionario`_
-
-.. _`Manuale del cittadino`: ./Manuale-del-cittadino
-
-.. _`Manuale del funzionario`: ./Manuale-del-funzionario
+* [Manuale del funzionario](Manuale-del-funzionario)
