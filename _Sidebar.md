@@ -1,1 +1,1 @@
-[Markdown basic syntax](https://www.markdownguide.org/basic-syntax/)
+* <a href="https://www.markdownguide.org/basic-syntax" target="_blank">Markdown basic syntax</a>
