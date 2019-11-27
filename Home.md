@@ -4,25 +4,25 @@ Il funzionario accede a un ricco set di strumenti grafici che gli consente di di
 
 Un cittadino può accedere al CPD per visualizzare una rappresentazione grafica di una procedura amministrativa e per ottenere informazioni su:
 
-  > 1. quali comunicazioni sono coinvolte;
-  > 2. la sequenza temporale delle comunicazioni;
-  > 3. i canali di comunicazione utilizzati per scambiare documenti/informazioni con la pubblica amministrazione.
+  1. quali comunicazioni sono coinvolte;
+  2. la sequenza temporale delle comunicazioni;
+  3. i canali di comunicazione utilizzati per scambiare documenti/informazioni con la pubblica amministrazione.
 
 Inoltre, il cittadino ha la facoltà di inoltrare all'amministratore, su qualsiasi elemento grafico del diagramma, domande, commenti e suggerimenti.
 
-I principali casi d'uso tipici di CPD sono i seguenti:
-
-  - **Funzionario**:
-
-    * Creare un nuovo diagramma della procedura amministrativa;
-    * Modificare un diagramma di procedura amministrativa esistente;
-    * Visualizza le domande/commenti/suggerimenti dei cittadini allegati a qualsiasi elemento del diagramma.
+I casi d'uso tipici del CPD sono, per tipologia d'utente, i seguenti:
 
   - **Cittadino**:
 
     * Visualizzare i diagrammi della procedura amministrativa;
     * Visualizzare tutte le informazioni associate a ciascun elemento del diagramma;
     * Inoltrare domande/commenti/suggerimenti su qualsiasi elemento del diagramma;
+
+  - **Funzionario**:
+
+    * Creare un nuovo diagramma della procedura amministrativa;
+    * Modificare un diagramma di procedura amministrativa esistente;
+    * Visualizza le domande/commenti/suggerimenti dei cittadini allegati a qualsiasi elemento del diagramma.
 
 ![SIMPATICO](/ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/modeler-microservice/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png)
 
