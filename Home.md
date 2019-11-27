@@ -24,9 +24,10 @@ I principali casi d'uso tipici di CPD sono i seguenti:
     * Visualizzare tutte le informazioni associate a ciascun elemento del diagramma;
     * Inoltrare domande/commenti/suggerimenti su qualsiasi elemento del diagramma;
 
-.. image:: /ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png?raw=true
+![SIMPATICO](/ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/modeler-microservice/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png)
 
-.. image:: images/CPD-screenshot-main.png
+![screenshot-main](images/CPD-screenshot-main.png)
+
 
 
 `Manuale del cittadino`_
