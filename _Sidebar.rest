@@ -1,3 +1,0 @@
-`reStructuredText Markup Specification`_
-
-.. _reStructuredText Markup Specification: http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
