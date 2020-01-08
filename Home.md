@@ -1,6 +1,6 @@
 Il **Collaborative Procedure Design** (CPD) consente al **cittadino** di consultare una rappresentazione grafica (diagramma) di una procedura amministrativa e al **funzionario** pubblico di collaborare alla definizione del diagramma di una procedura amministrativa.
 
-Un cittadino può accedere al CPD per visualizzare una rappresentazione grafica di una procedura amministrativa e per ottenere informazioni su:
+Il cittadino può accedere al CPD per visualizzare la rappresentazione grafica di una procedura amministrativa e per ottenere informazioni su:
 
   1. quali comunicazioni sono coinvolte;
   2. la sequenza temporale delle comunicazioni;
@@ -8,7 +8,7 @@ Un cittadino può accedere al CPD per visualizzare una rappresentazione grafica 
 
 Inoltre, il cittadino ha la facoltà di inoltrare all'amministratore, su qualsiasi elemento grafico del diagramma, domande, commenti e suggerimenti.
 
-Il funzionario accede a un ricco set di strumenti grafici che gli consente di disegnare i blocchi costituenti di una procedura amministrativa intesa come flusso di comunicazioni Ente-cittadino, ciascuna delle quali coinvolge il cittadino e la pubblica amministrazione.
+Il funzionario accede a un ricco insieme di strumenti grafici che gli consente di disegnare i blocchi costituenti di una procedura amministrativa intesa come flusso di comunicazioni Ente-cittadino, ciascuna delle quali coinvolge il cittadino e la pubblica amministrazione.
 
 I casi d'uso tipici del CPD sono, per tipologia d'utente, i seguenti:
 
