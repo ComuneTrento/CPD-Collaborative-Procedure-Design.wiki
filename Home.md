@@ -1,4 +1,4 @@
-Il **Collaborative Procedure Design** (CPD) consente al funzionario pubblico di partecipare alla definizione della rappresentazione grafica (diagramma) di una procedura amministrativa.
+Il **Collaborative Procedure Design** (CPD) consente al **cittadino** di consultare una rappresentazione grafica (diagramma) di una procedura amministrativa e al **funzionario** pubblico di partecipare alla definizione del diagramma di una procedura amministrativa.
 
 Il funzionario accede a un ricco set di strumenti grafici che gli consente di disegnare i blocchi costituenti di una procedura amministrativa intesa come flusso di comunicazioni Ente-cittadino, ciascuna delle quali coinvolge il cittadino e la pubblica amministrazione.
 
