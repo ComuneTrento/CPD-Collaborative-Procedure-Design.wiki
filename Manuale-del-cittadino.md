@@ -72,8 +72,6 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 ![](images/CPD-screen-no-connection.png)
 
-Indica il nome della pagina correntemente visualizzata.
-
 # 2. Menù principale
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
