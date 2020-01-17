@@ -7,4 +7,4 @@ L'utente non autenticato dal sistema ha la possibilità di:
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse.
 
-![screen-capture](images/CPD-screenshot-main.png)
+![procedures-guest](images/CPD-procedures-guest.gif)
