@@ -1,4 +1,4 @@
-## Barra principale degli strumenti
+## 1. Barra principale degli strumenti
 
 La barra principale degli strumenti si presenta nel seguente modo:
 
@@ -6,7 +6,7 @@ La barra principale degli strumenti si presenta nel seguente modo:
 
 È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni.
 
-### 1. Bottone del menù principale
+### 1.1. Bottone del menù principale
 
 ![toolbar-main-menu-button](images/CPD-toolbar-main-menu-button.png)
 
@@ -16,13 +16,23 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 È possibile chiudere il menu principale anche cliccando sull'area scura alla sua destra dopo la sua apertura.
 
-### 2. Bottoni di ridimensionamento del testo
+### 1.2. Bottoni di ridimensionamento del testo
 
 ![toolbar-main-font-size-buttons](images/CPD-toolbar-main-font-size-buttons.png)
 
-### 3. Bottone di attivazione/disattivazione della modalità a schermo intero
+Al fine di migliorare l'accessibilità alla piattaforma, è possibile ingrandire o ridurre la dimensione del carattere. I tre bottoni consentono di:
+
+![toolbar-main-font-size-button-down](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
+![toolbar-main-font-size-button-default](images/CPD-toolbar-main-font-size-button-default.png) Ripristinare la dimensione originale del carattere;
+![toolbar-main-font-size-button-up](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimesione del carattere;
+
+### 1.3. Bottone di attivazione/disattivazione della modalità a schermo intero
 
 ![toolbar-main-fullscreen-button](images/CPD-toolbar-main-fullscreen-button.png)
+
+## 2. Menù principale
+
+Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
 
 ## Pagina "Procedure"
 
