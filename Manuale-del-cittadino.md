@@ -6,15 +6,21 @@ La barra principale degli strumenti si presenta nel seguente modo:
 
 È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni.
 
-### 1. Menu principale
+### 1. Bottone del menù principale
 
 ![toolbar-main-menu-button](images/CPD-toolbar-main-menu-button.png)
 
-### 2. Ridimensionamento del testo
+Il bottone del menu principale consente di visualizzare o nascondere il menù principale.
+
+![main-menu-guest](images/CPD-main-menu-guest.gif)
+
+È possibile chiudere il menu principale anche cliccando sull'area scura alla sua destra dopo la sua apertura.
+
+### 2. Bottoni di ridimensionamento del testo
 
 ![toolbar-main-font-size-buttons](images/CPD-toolbar-main-font-size-buttons.png)
 
-### 3. Attivazione/disattivazione della modalità a schermo intero
+### 3. Bottone di attivazione/disattivazione della modalità a schermo intero
 
 ![toolbar-main-fullscreen-button](images/CPD-toolbar-main-fullscreen-button.png)
 
