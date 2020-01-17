@@ -8,7 +8,11 @@ La barra presenta alcuni elementi interattivi ed altri informativi.
 
 ## 1.1. Elementi interattivi della barra principale degli strumenti
 
-È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni della barra.
+È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni della barra:
+
+1. Bottone del menù principale;
+2. Bottoni di ridimensionamento del testo;
+3. Bottone di attivazione/disattivazione della modalità a schermo intero.
 
 ### 1.1.1. Bottone del menù principale
 
@@ -50,7 +54,25 @@ La barra principale degli strumenti contiene le seguenti informazioni per l'uten
 
 ### 1.2.1. Nome della pagina
 
+![](images/CPD-toolbar-main-page-name.png)
 
+Indica il nome della pagina correntemente visualizzata.
+
+### 1.2.1. Stato della connessione
+
+![](images/CPD-toolbar-main-network-status.png)
+
+Indica lo stato della connessione con il server.
+
+![](images/CPD-toolbar-main-network-status-ok.png) Indica che la connessione è avvenuta con successo ed è operativa;
+
+![](images/CPD-toolbar-main-network-status-ko.png) Indica che la connessione al server è interrotta.
+
+In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente schermata:
+
+![](images/CPD-screen-no-connection.png)
+
+Indica il nome della pagina correntemente visualizzata.
 
 # 2. Menù principale
 
