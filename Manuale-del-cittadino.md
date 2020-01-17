@@ -1,10 +1,10 @@
 ## 1. Barra principale degli strumenti
 
-La barra principale degli strumenti si presenta nel seguente modo:
+La barra principale degli strumenti è così rappresentata all'utente:
 
 ![](images/CPD-toolbar-main.png)
 
-È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni.
+È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni della barra.
 
 ### 1.1. Bottone del menù principale
 
@@ -20,7 +20,9 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 ![](images/CPD-toolbar-main-font-size-buttons.png)
 
-Al fine di migliorare l'accessibilità alla piattaforma, è possibile ingrandire o ridurre la dimensione del carattere. I tre bottoni consentono di:
+Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo, è possibile ingrandire o ridurre la dimensione del carattere (la dimensione del singolo diagramma potrà essere regolata nella pagina "navigazione del diagramma", con lo strumento _zoom_, come esposto più avanti).
+
+I tre bottoni consentono di:
 
 ![](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
 
