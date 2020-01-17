@@ -1,4 +1,4 @@
-# 1. [Elementi comuni della piattaforma](Elementi-comuni-della-piattaforma)
+# 1. Barra principale degli strumenti
 
 La barra principale degli strumenti è così rappresentata all'utente:
 
