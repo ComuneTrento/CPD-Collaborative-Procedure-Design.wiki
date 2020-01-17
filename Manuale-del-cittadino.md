@@ -34,6 +34,10 @@ Al fine di migliorare l'accessibilità alla piattaforma, è possibile ingrandire
 
 ![](images/CPD-toolbar-main-fullscreen-button.png)
 
+Il bottone consente all'applicazione di sfruttare l'intero schermo o di girare in una normale finestra del browser.
+
+![](images/CPD-fullscreen.gif)
+
 ## 2. Menù principale
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
