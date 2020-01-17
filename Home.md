@@ -27,7 +27,3 @@ I casi d'uso tipici del CPD sono, per tipologia d'utente, i seguenti:
 ![SIMPATICO](/ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/modeler-microservice/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png)
 
 ![screen-capture](images/CPD-screen-capture.gif)
-
-* [Manuale del cittadino](Manuale-del-cittadino)
-
-* [Manuale del funzionario](Manuale-del-funzionario)
