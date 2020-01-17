@@ -24,9 +24,9 @@ Al fine di migliorare l'accessibilità alla piattaforma, è possibile ingrandire
 
 ![](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
 
-<img src="images/CPD-toolbar-main-font-size-button-default.png" alt="toolbar-main-font-size-button-down" width="26" style="float: left; margin-right: .25em;"> Ripristinare la dimensione originale del carattere;
+![](images/CPD-toolbar-main-font-size-button-default.png) Ripristinare la dimensione originale del carattere;
 
-<img src="images/CPD-toolbar-main-font-size-button-up.png" alt="toolbar-main-font-size-button-down" width="26" style="float: left; margin-right: .25em;"> Ingrandire la dimesione del carattere;
+![](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimesione del carattere;
 
 ### 1.3. Bottone di attivazione/disattivazione della modalità a schermo intero
 
