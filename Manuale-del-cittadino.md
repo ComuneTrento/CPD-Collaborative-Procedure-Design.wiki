@@ -22,7 +22,7 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 Al fine di migliorare l'accessibilità alla piattaforma, è possibile ingrandire o ridurre la dimensione del carattere. I tre bottoni consentono di:
 
-<img src="images/CPD-toolbar-main-font-size-button-down.png" alt="toolbar-main-font-size-button-down" width="26" style="float: left; margin-right: .25em;"> Ridurre la dimensione del carattere;
+![](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
 
 <img src="images/CPD-toolbar-main-font-size-button-default.png" alt="toolbar-main-font-size-button-down" width="26" style="float: left; margin-right: .25em;"> Ripristinare la dimensione originale del carattere;
 
