@@ -88,7 +88,7 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 # <a name="menu-principale"></a> 2. Menù principale [![][index]](#index)
 
-![](images/main-menu-guest.png)<br/>Menù dell'utente _Guest_.
+![](images/main-menu-guest.png)<br/>_Menù dell'utente Guest_.
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite", perché anonimo, del sito.
 
@@ -96,7 +96,7 @@ L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedu
 
 Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
-![](images/main-menu-citizen.png)<br/>Menù dell'utente che ha effettuato l'accesso.
+![](images/main-menu-citizen.png)<br/>_Menù dell'utente che ha effettuato l'accesso_.
 
 L'utente che ha effettuato il login, identificato dal sistema, può inoltre:
 a) Sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura;
