@@ -90,18 +90,23 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 ![](images/main-menu-guest.png)
 
-Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
+Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite", perché anonimo, del sito.
 
-## Pagina "Procedure"
+L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate, e ["Login"](#pagina-login), per identificarsi.
 
-La pagina "Procedure" è quella presentata inizialmente all'utente e gli consente di individuare ed accedere alle procedure pubblicate dall'Amministrazione.
+L'utente identificato dal sistema ha la possibilità di sottomettere commenti e suggerimenti sulle procedure oppure, qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
-L'utente non autenticato dal sistema ha la possibilità di:
+## <a name="pagina-procedure"></a> 2.1 Pagina "Procedure" [![][index]](#index)
+
+La pagina "Procedure" è la pagina presentata inizialmente all'utente e gli consente di individuare ed accedere alle procedure pubblicate dall'Amministrazione.
+
+L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse.
 
 ![](images/CPD-procedures-guest.gif)
 
+Una volta individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" della procedura per ottenere tutte le informazioni sugli elementi costituenti la procedura stessa, cliccando sul relativo bottone "Apri".
 
 [index]: images/go-to-top.png "torna all'indice"
