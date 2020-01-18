@@ -1,4 +1,4 @@
-# Indice
+# <a name="index"></a> Indice
 
 + [1. Barra principale degli strumenti](#barra-principale-degli-strumenti)
   - [1.1. Elementi interattivi della barra principale degli strumenti](#elementi-interattivi-della-barra-principale-degli-strumenti)
@@ -12,7 +12,7 @@
 
 ***
 
-# <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti
+# <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti [![](images/go-to-top.png)](#index)
 
 La barra principale degli strumenti è così rappresentata all'utente:
 
