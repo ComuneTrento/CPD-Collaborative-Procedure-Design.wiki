@@ -104,4 +104,4 @@ L'utente non autenticato dal sistema ha la possibilità di:
 
 
 
-[go-to-index]: [[](images/go-to-top.png "torna all'indice")](#index)
+[go-to-index]: [![](images/go-to-top.png "torna all'indice")](#index)
