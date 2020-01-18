@@ -11,6 +11,11 @@
 + [2. Menù principale](#menu-principale)
 + [3. Pagina "Procedure"](#pagina-procedure)
   - [3.1. Vista "diagramma"](#pagina-procedure-vista-diagramma)
+    * [3.1.1. Barra degli strumenti della vista "diagramma"](#barra-degli-strumenti-della-vista-diagramma)
+      - [3.1.1.1 Bottoni zoom](#bottoni-zoom)
+      - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
+      - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
+      - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
 + [4. Pagina "Login"](#pagina-login)
 + [5. Pagina "Profilo"](#pagina-profilo)
 
@@ -130,7 +135,22 @@ L'utente ha la possibilità di:
 
 La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
 
-![](images/CPD-procedures-diagram-guest.gif)
+### <a name="barra-degli-strumenti-della-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista "diagramma" [![][index]](#index)
+
+La barra degli strumenti della vista "diagramma" è così rappresentata all'utente:
+
+![](images/CPD-toolbar-diagram-guest.png)
+
+La barra presenta il nome della procedura e alcuni elementi interattivi.
+
+#### <a name="bottoni-zoom"></a> 3.1.1.1 Bottoni zoom [![][index]](#index)
+
+#### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2 Bottone mostra/nascondi legenda [![][index]](#index)
+
+#### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
+
+#### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4 Bottone mostra/nascondi proprietà [![][index]](#index)
+
 
 # <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
 
