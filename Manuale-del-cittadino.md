@@ -8,7 +8,7 @@
   - [1.2. Elementi informativi della barra principale degli strumenti](elementi-informativi-della-barra-principale-degli-strumenti)
     * [1.2.1. Nome della pagina](nome-della-pagina)
     * [1.2.2. Stato della connessione](stato-della-connessione)
-+ [2. Menù principale](menu-principale)
++ [2. Menù principale](#menu-principale)
 
 ***
 
@@ -88,15 +88,20 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 # <a name="menu-principale"></a> 2. Menù principale [![][index]](#index)
 
-![](images/main-menu-guest.png)
+![](images/main-menu-guest.png) Menù dell'utente _Guest_.
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite", perché anonimo, del sito.
 
 L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate, e ["Login"](#pagina-login), per identificarsi e aumentare le sue possibilità di interazione con la piattaforma.
 
-Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
+Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
-L'utente che ha effettuato il login, identificato dal sistema, ha inoltre la possibilità di sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura.
+![](images/main-menu-citizen.png) Menù dell'utente che ha effettuato l'accesso.
+
+L'utente che ha effettuato il login, identificato dal sistema, può inoltre:
+a) Sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura;
+b) Accedere alla pagina "Profilo";
+c) Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
 
 ## <a name="pagina-procedure"></a> 2.1 Pagina "Procedure" [![][index]](#index)
 
