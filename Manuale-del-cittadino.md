@@ -12,6 +12,8 @@
 + [3. Pagina "Procedure"](#pagina-procedure)
   - [3.1. Vista "diagramma"](#pagina-procedure-vista-diagramma)
 + [4. Pagina "Login"](#pagina-login)
++ [5. Pagina "Profilo"](#pagina-profilo)
+
 ***
 
 # <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti [![][index]](#index)
@@ -107,8 +109,8 @@ Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un ute
 
 L'utente che ha effettuato il login può inoltre:
 
-* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura;
-* Accedere alla pagina "Profilo";
+* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della procedura;
+* Accedere alla pagina ["Profilo"](#pagina-profilo);
 * Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
 
 # <a name="pagina-procedure"></a> 3. Pagina "Procedure" [![][index]](#index)
@@ -132,6 +134,6 @@ La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi c
 
 # <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
 
-
+# <a name="pagina-profilo"></a> 5. Pagina "Profilo" [![][index]](#index)
 
 [index]: images/go-to-top.png "torna all'indice"
