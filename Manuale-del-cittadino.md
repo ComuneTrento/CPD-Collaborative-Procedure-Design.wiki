@@ -1,4 +1,10 @@
-# 1. Barra principale degli strumenti
+# Indice
+
++ [1. Barra principale degli strumenti](#barra-principale-degli-strumenti)
+  - [1.1. Elementi interattivi della barra principale degli strumenti](#elementi-interattivi-della-barra-principale-degli-strumenti)
+    * [1.1.1. Bottone del menù principale](#bottone-del-menù-principale)
+
+# <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti
 
 La barra principale degli strumenti è così rappresentata all'utente:
 
@@ -6,7 +12,7 @@ La barra principale degli strumenti è così rappresentata all'utente:
 
 La barra presenta alcuni elementi interattivi ed altri informativi.
 
-## 1.1. Elementi interattivi della barra principale degli strumenti
+## <a name="elementi-interattivi-della-barra-principale-degli-strumenti"></a> 1.1. Elementi interattivi della barra principale degli strumenti
 
 È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni della barra:
 
@@ -14,7 +20,7 @@ La barra presenta alcuni elementi interattivi ed altri informativi.
 2. Bottoni di ridimensionamento del testo;
 3. Bottone di attivazione/disattivazione della modalità a schermo intero.
 
-### 1.1.1. Bottone del menù principale
+### <a name="bottone-del-menù-principale"></a> 1.1.1. Bottone del menù principale
 
 ![](images/CPD-toolbar-main-menu-button.png)
 
