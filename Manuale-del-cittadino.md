@@ -96,14 +96,15 @@ L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedu
 
 Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
-![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato l'accesso_.
+![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
 
-L'utente che ha effettuato il login, identificato dal sistema, può inoltre:
-a) Sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura;
-b) Accedere alla pagina "Profilo";
-c) Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
+L'utente che ha effettuato il login può inoltre:
 
-## <a name="pagina-procedure"></a> 2.1 Pagina "Procedure" [![][index]](#index)
+* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla vista "diagramma" della procedura;
+* Accedere alla pagina "Profilo";
+* Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
+
+# <a name="pagina-procedure"></a> 3. Pagina "Procedure" [![][index]](#index)
 
 La pagina "Procedure" è la pagina presentata inizialmente all'utente e gli consente di individuare ed accedere alle procedure pubblicate dall'Amministrazione.
 
@@ -117,7 +118,7 @@ L'utente ha la possibilità di:
 
 Individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" cliccando sul relativo bottone "Apri". La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
 
-## <a name="pagina-login"></a> 2.1 Pagina "Login" [![][index]](#index)
+# <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
 
 
 
