@@ -105,11 +105,12 @@ La pagina "Procedure" è la pagina presentata inizialmente all'utente e gli cons
 L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
-* Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse.
+* Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse;
+* Navigare le informazioni della singola procedura individuata nella vista "diagramma".
 
 ![](images/CPD-procedures-guest.gif)
 
-Una volta individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" della procedura per ottenere tutte le informazioni sugli elementi costituenti la procedura stessa, cliccando sul relativo bottone "Apri".
+Individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" cliccando sul relativo bottone "Apri". La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
 
 ## <a name="pagina-login"></a> 2.1 Pagina "Login" [![][index]](#index)
 
