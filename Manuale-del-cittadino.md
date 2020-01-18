@@ -94,11 +94,16 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite" e anonimo, del sito.
 
-L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate, e ["Login"](#pagina-login), per identificarsi e aumentare le sue possibilità di interazione con la piattaforma.
+L'utente _ospite_ può quindi:
+
+* accedere alla pagina ["Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
+* effettuare il ["Login"](#pagina-login), per aumentare le sue possibilità di interazione con la piattaforma.
 
 Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
 ![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
+
+Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un utente identificato come **Cittadino** da parte della piattaforma.
 
 L'utente che ha effettuato il login può inoltre:
 
