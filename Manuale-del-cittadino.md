@@ -114,14 +114,14 @@ L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse;
-* Aprire la vista "diagramma" della procedura d'interesse, cliccando sul relativo pulsante "Apri";
+* Aprire la vista "diagramma" della procedura d'interesse, cliccando sul relativo bottone "Apri";
 * Navigare le informazioni della procedura nella vista "diagramma".
 
 ![](images/CPD-procedures-guest.gif)
 
 ## <a name="pagina-procedure-vista-diagramma"></a> 3.1. Vista "diagramma" [![][index]](#index)
 
-Individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" cliccando sul relativo bottone "Apri". La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
+La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
 
 ![](images/CPD-procedures-diagram-guest.gif)
 
