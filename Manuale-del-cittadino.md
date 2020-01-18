@@ -88,7 +88,7 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 # <a name="menu-principale"></a> 2. Menù principale [![][index]](#index)
 
-![](images/main-menu-guset.png)
+![](images/main-menu-guest.png)
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
 
