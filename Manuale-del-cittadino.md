@@ -16,6 +16,7 @@
       - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
+    * [3.1.2. Come interpretare il diagramma](come-interpretare-il-diagramma)
 + [4. Pagina "Login"](#pagina-login)
 + [5. Pagina "Profilo"](#pagina-profilo)
 
@@ -143,14 +144,15 @@ La barra degli strumenti della vista "diagramma" è così rappresentata all'uten
 
 La barra presenta il nome della procedura e alcuni elementi interattivi.
 
-#### <a name="bottoni-zoom"></a> 3.1.1.1 Bottoni zoom [![][index]](#index)
+#### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
-#### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2 Bottone mostra/nascondi legenda [![][index]](#index)
+#### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
-#### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
+#### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
 
-#### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4 Bottone mostra/nascondi proprietà [![][index]](#index)
+#### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
+### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
 # <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
 
