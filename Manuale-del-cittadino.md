@@ -12,7 +12,7 @@
 
 ***
 
-# <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti [![](images/go-to-top.png)](#index)
+# <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti [][go-to-index]]
 
 La barra principale degli strumenti è così rappresentata all'utente:
 
@@ -100,3 +100,8 @@ L'utente non autenticato dal sistema ha la possibilità di:
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse.
 
 ![](images/CPD-procedures-guest.gif)
+
+
+
+
+[go-to-index]: [[](images/go-to-top.png "torna all'indice")](#index)
