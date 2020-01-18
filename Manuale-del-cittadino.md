@@ -3,13 +3,15 @@
 + [1. Barra principale degli strumenti](#barra-principale-degli-strumenti)
   - [1.1. Elementi interattivi della barra principale degli strumenti](#elementi-interattivi-della-barra-principale-degli-strumenti)
     * [1.1.1. Bottone del menù principale](#bottone-del-menu-principale)
-    * [1.1.2. Bottoni di ridimensionamento del testo](bottoni-di-ridimensionamento-del-testo)
-    * [1.1.3. Bottone di attivazione/disattivazione della modalità a schermo intero](bottone-di-attivazione-disattivazione-della-modalita-a-schermo-intero)
-  - [1.2. Elementi informativi della barra principale degli strumenti](elementi-informativi-della-barra-principale-degli-strumenti)
-    * [1.2.1. Nome della pagina](nome-della-pagina)
-    * [1.2.2. Stato della connessione](stato-della-connessione)
+    * [1.1.2. Bottoni di ridimensionamento del testo](#bottoni-di-ridimensionamento-del-testo)
+    * [1.1.3. Bottone di attivazione/disattivazione della modalità a schermo intero](#bottone-di-attivazione-disattivazione-della-modalita-a-schermo-intero)
+  - [1.2. Elementi informativi della barra principale degli strumenti](#elementi-informativi-della-barra-principale-degli-strumenti)
+    * [1.2.1. Nome della pagina](#nome-della-pagina)
+    * [1.2.2. Stato della connessione](#stato-della-connessione)
 + [2. Menù principale](#menu-principale)
-
++ [3. Pagina "Procedure"](#pagina-procedure)
+  - [3.1. Vista "diagramma"](#pagina-procedure-vista-diagramma)
++ [4. Pagina "Login"](#pagina-login)
 ***
 
 # <a name="barra-principale-degli-strumenti"></a> 1. Barra principale degli strumenti [![][index]](#index)
@@ -112,11 +114,16 @@ L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse;
-* Navigare le informazioni della singola procedura individuata nella vista "diagramma".
+* Aprire la vista "diagramma" della procedura d'interesse, cliccando sul relativo pulsante "Apri";
+* Navigare le informazioni della procedura nella vista "diagramma".
 
 ![](images/CPD-procedures-guest.gif)
 
+## <a name="pagina-procedure-vista-diagramma"></a> 3.1. Vista "diagramma" [![][index]](#index)
+
 Individuata la procedura d'interesse, sarà possibile accedere alla vista "diagramma" cliccando sul relativo bottone "Apri". La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma.
+
+![](images/CPD-procedures-diagram-guest.gif)
 
 # <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
 
