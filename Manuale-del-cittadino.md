@@ -92,7 +92,7 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 ![](images/main-menu-guest.png) _Menù dell'utente Guest_.
 
-Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite", perché anonimo, del sito.
+Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite" e anonimo, del sito.
 
 L'utente _ospite_ può quindi accedere alle pagine ["Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate, e ["Login"](#pagina-login), per identificarsi e aumentare le sue possibilità di interazione con la piattaforma.
 
