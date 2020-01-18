@@ -20,7 +20,7 @@ La barra principale degli strumenti è così rappresentata all'utente:
 
 La barra presenta alcuni elementi interattivi ed altri informativi.
 
-## <a name="elementi-interattivi-della-barra-principale-degli-strumenti"></a> 1.1. Elementi interattivi della barra principale degli strumenti
+## <a name="elementi-interattivi-della-barra-principale-degli-strumenti"></a> 1.1. Elementi interattivi della barra principale degli strumenti [![][index]](#index)
 
 È possibile interagire con gli strumenti principali cliccando sui rispettivi bottoni della barra:
 
@@ -28,7 +28,7 @@ La barra presenta alcuni elementi interattivi ed altri informativi.
 2. Bottoni di ridimensionamento del testo;
 3. Bottone di attivazione/disattivazione della modalità a schermo intero.
 
-### <a name="bottone-del-menu-principale"></a> 1.1.1. Bottone del menù principale
+### <a name="bottone-del-menu-principale"></a> 1.1.1. Bottone del menù principale [![][index]](#index)
 
 ![](images/CPD-toolbar-main-menu-button.png)
 
@@ -38,7 +38,7 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 È possibile chiudere il menu principale anche cliccando sull'area scura alla sua destra dopo la sua apertura.
 
-### <a name="bottoni-di-ridimensionamento-del-testo"></a> 1.1.2. Bottoni di ridimensionamento del testo
+### <a name="bottoni-di-ridimensionamento-del-testo"></a> 1.1.2. Bottoni di ridimensionamento del testo [![][index]](#index)
 
 ![](images/CPD-toolbar-main-font-size-buttons.png)
 
@@ -54,7 +54,7 @@ I tre bottoni consentono di:
 
 ![](images/CPD-font-size.gif)
 
-### <a name="bottone-di-attivazione-disattivazione-della-modalita-a-schermo-intero"></a> 1.1.3. Bottone di attivazione/disattivazione della modalità a schermo intero
+### <a name="bottone-di-attivazione-disattivazione-della-modalita-a-schermo-intero"></a> 1.1.3. Bottone di attivazione/disattivazione della modalità a schermo intero [![][index]](#index)
 
 ![](images/CPD-toolbar-main-fullscreen-button.png)
 
@@ -62,17 +62,17 @@ Il bottone consente all'applicazione di sfruttare l'intero schermo o di girare i
 
 ![](images/CPD-fullscreen.gif)
 
-## <a name="elementi-informativi-della-barra-principale-degli-strumenti"></a> 1.2. Elementi informativi della barra principale degli strumenti
+## <a name="elementi-informativi-della-barra-principale-degli-strumenti"></a> 1.2. Elementi informativi della barra principale degli strumenti [![][index]](#index)
 
 La barra principale degli strumenti contiene le seguenti informazioni per l'utente:
 
-### <a name="nome-della-pagina"></a> 1.2.1. Nome della pagina
+### <a name="nome-della-pagina"></a> 1.2.1. Nome della pagina [![][index]](#index)
 
 ![](images/CPD-toolbar-main-page-name.png)
 
 Indica il nome della pagina correntemente visualizzata.
 
-### <a name="stato-della-connessione"></a> 1.2.2. Stato della connessione
+### <a name="stato-della-connessione"></a> 1.2.2. Stato della connessione [![][index]](#index)
 
 ![](images/CPD-toolbar-main-network-status.png)
 
@@ -86,7 +86,7 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 ![](images/CPD-screen-no-connection.png)
 
-# <a name="menu-principale"></a> 2. Menù principale
+# <a name="menu-principale"></a> 2. Menù principale [![][index]](#index)
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore anonimo del sito.
 
