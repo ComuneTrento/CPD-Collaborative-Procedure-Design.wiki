@@ -142,29 +142,29 @@ La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi c
 
 La barra degli strumenti della vista "diagramma" è così rappresentata all'utente:
 
-![](images/CPD-toolbar-procedure-view.png)
+![](images/CPD-toolbar-diagram-view.png)
 
 La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
 
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
-![](images/CPD-toolbar-procedure-view-zoom-buttons-guest.png)
+![](images/CPD-toolbar-diagram-view-zoom-buttons-guest.png)
 
 Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo e, più in generale, per migliorare la lettura della procedura, è possibile ingrandire o ridurre la dimensione del diagramma utilizzando i bottoni zoom.
 
 I tre bottoni consentono di:
 
-![](images/CPD-toolbar-procedure-view-zoom-button-zoom-in.png) Ingrandire la dimensione del diagramma;
+![](images/CPD-toolbar-diagram-view-zoom-button-zoom-in.png) Ingrandire la dimensione del diagramma;
 
-![](images/CPD-toolbar-procedure-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
+![](images/CPD-toolbar-diagram-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
 
-![](images/CPD-toolbar-procedure-view-zoom-button-zoom-out.png) Ridurre la dimensione del diagramma.
+![](images/CPD-toolbar-diagram-view-zoom-button-zoom-out.png) Ridurre la dimensione del diagramma.
 
 ![](images/CPD-diagram-zoom.gif)
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
-![](images/CPD-toolbar-procedure-view-legend-button-guest.png)
+![](images/CPD-toolbar-diagram-view-legend-button-guest.png)
 
 In qualsiasi momento, dalla [vista "diagramma"](#pagina-procedure-vista-diagramma), è possibile richiamare a video una legenda che riassume [come interpretare il diagramma](#come-interpretare-il-diagramma).
 
@@ -172,11 +172,13 @@ In qualsiasi momento, dalla [vista "diagramma"](#pagina-procedure-vista-diagramm
 
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
 
-![](images/CPD-toolbar-procedure-view-fit-button-guest.png)
+![](images/CPD-toolbar-diagram-view-fit-button-guest.png)
+
+![](images/CPD-diagram-fit.gif)
 
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
-![](images/CPD-toolbar-procedure-view-show-properties-button-guest.png)
+![](images/CPD-toolbar-diagram-view-show-properties-button-guest.png)
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
