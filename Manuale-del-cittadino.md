@@ -166,6 +166,10 @@ I tre bottoni consentono di:
 
 ![](images/CPD-toolbar-procedure-view-legend-button-guest.png)
 
+In qualsiasi momento, dalla [vista "diagramma"](#pagina-procedure-vista-diagramma), è possibile richiamare a video una legenda che riassume [come interpretare il diagramma](#come-interpretare-il-diagramma).
+
+![](images/CPD-diagram-legend.gif)
+
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
 
 ![](images/CPD-toolbar-procedure-view-fit-button-guest.png)
