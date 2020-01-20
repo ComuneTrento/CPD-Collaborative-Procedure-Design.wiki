@@ -117,7 +117,7 @@ Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un ute
 
 L'utente che ha effettuato il login può inoltre:
 
-* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della procedura;
+* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure);
 * Accedere alla [pagina "Profilo"](#pagina-profilo);
 * Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
 
