@@ -52,7 +52,7 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 ![](images/CPD-toolbar-main-font-size-buttons.png)
 
-Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo, è possibile ingrandire o ridurre la dimensione del carattere (la dimensione del singolo diagramma potrà essere regolata nella pagina "navigazione del diagramma", con lo strumento _zoom_, come esposto più avanti).
+Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo, è possibile ingrandire o ridurre la dimensione del carattere (la dimensione del diagramma potrà invece essere regolata nella [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure) utilizzando i [bottoni zoom](#bottoni zoom), come esposto più avanti).
 
 I tre bottoni consentono di:
 
@@ -60,7 +60,7 @@ I tre bottoni consentono di:
 
 ![](images/CPD-toolbar-main-font-size-button-default.png) Ripristinare la dimensione originale del carattere;
 
-![](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimesione del carattere.
+![](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimensione del carattere.
 
 ![](images/CPD-font-size.gif)
 
@@ -144,9 +144,23 @@ La barra degli strumenti della vista "diagramma" è così rappresentata all'uten
 
 ![](images/CPD-toolbar-procedure-view.png)
 
-La barra presenta il nome della procedura e alcuni elementi interattivi.
+La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
 
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
+
+![](images/CPD-toolbar-procedure-view-zoom-buttons-guest.png)
+
+Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo e, più in generale, per migliorare la lettura della procedura, è possibile ingrandire o ridurre la dimensione del diagramma utilizzando i bottoni zoom.
+
+I tre bottoni consentono di:
+
+![](images/CPD-toolbar-procedure-view-zoom-button-zoom-in.png) Ingrandire la dimensione del diagramma;
+
+![](images/CPD-toolbar-procedure-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
+
+![](images/CPD-toolbar-procedure-view-zoom-button-zoom-out.png) Ingrandire la dimensione del diagramma.
+
+![](images/CPD-diagram-zoom.gif)
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
