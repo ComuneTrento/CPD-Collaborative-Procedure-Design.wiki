@@ -162,6 +162,8 @@ I tre bottoni consentono di:
 
 ![](images/CPD-diagram-zoom.gif)
 
+Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di input come la **rotellina centrale del mouse**, o le **gesture sul trackpad**.
+
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
 ![](images/CPD-toolbar-diagram-view-legend-button-guest.png)
@@ -174,11 +176,17 @@ In qualsiasi momento, dalla [vista "diagramma"](#pagina-procedure-vista-diagramm
 
 ![](images/CPD-toolbar-diagram-view-fit-button-guest.png)
 
+Per tornare alla vista d'insieme dell'intero diagramma, è possibile premere sul bottone "abilita/disabilita adattamento dell'immagine" per abilitare o disabilitare l'adattamento dell'immagine allo spazio disponibile sullo schermo.
+
 ![](images/CPD-diagram-fit.gif)
 
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
 ![](images/CPD-toolbar-diagram-view-show-properties-button-guest.png)
+
+Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannello delle proprietà dell'elemento grafico del diagramma attualmente selezionato. Al click su un nuovo elemento grafico del diagramma, il bottone è automaticamente premuto dal sistema così da aprire automaticamente il pannello a ogni nuova selezione.
+
+![](images/CPD-show-properties.gif)
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
