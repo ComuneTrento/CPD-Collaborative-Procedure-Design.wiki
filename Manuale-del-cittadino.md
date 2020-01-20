@@ -164,9 +164,15 @@ I tre bottoni consentono di:
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
+![](images/CPD-toolbar-procedure-view-legend-button-guest.png)
+
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell'immagine [![][index]](#index)
 
+![](images/CPD-toolbar-procedure-view-fit-button-guest.png)
+
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
+
+![](images/CPD-toolbar-procedure-view-show-properties-button-guest.png)
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
