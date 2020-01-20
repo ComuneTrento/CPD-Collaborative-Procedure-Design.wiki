@@ -100,7 +100,7 @@ In quest'ultimo caso, l'applicazione si sospende ed è visualizzata la seguente 
 
 ![](images/main-menu-guest.png) _Menù dell'utente Guest_.
 
-Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite" e anonimo, del sito.
+Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell'utente. Sopra è mostrato il menù dell'utente **Guest**, ovvero un semplice visitatore "ospite" del sito.
 
 L'utente _ospite_ può quindi:
 
