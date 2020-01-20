@@ -142,7 +142,7 @@ La vista "diagramma" consente di ottenere tutte le informazioni sugli elementi c
 
 La barra degli strumenti della vista "diagramma" è così rappresentata all'utente:
 
-![](images/CPD-toolbar-diagram-guest.png)
+![](images/CPD-toolbar-procedure-view.png)
 
 La barra presenta il nome della procedura e alcuni elementi interattivi.
 
