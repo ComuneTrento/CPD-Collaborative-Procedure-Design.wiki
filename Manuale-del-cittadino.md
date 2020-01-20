@@ -158,7 +158,7 @@ I tre bottoni consentono di:
 
 ![](images/CPD-toolbar-procedure-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
 
-![](images/CPD-toolbar-procedure-view-zoom-button-zoom-out.png) Ingrandire la dimensione del diagramma.
+![](images/CPD-toolbar-procedure-view-zoom-button-zoom-out.png) Ridurre la dimensione del diagramma.
 
 ![](images/CPD-diagram-zoom.gif)
 
