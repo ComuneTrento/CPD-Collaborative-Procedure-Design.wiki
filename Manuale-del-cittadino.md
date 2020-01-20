@@ -129,8 +129,8 @@ L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
 * Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse;
-* Aprire la vista "diagramma" della procedura d'interesse, cliccando sul relativo bottone "Apri";
-* Navigare le informazioni della procedura nella vista "diagramma".
+* Aprire la [vista "diagramma"](#pagina-procedure-vista-diagramma) della procedura d'interesse, cliccando sul relativo bottone "Apri";
+* Navigare le informazioni della procedura nella [vista "diagramma"](#pagina-procedure-vista-diagramma).
 
 ![](images/CPD-procedures-guest.gif)
 
