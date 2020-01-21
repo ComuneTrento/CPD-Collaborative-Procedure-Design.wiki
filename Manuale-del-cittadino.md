@@ -208,9 +208,9 @@ L'utente può selezionare un elemento del diagramma ([Procedura](#item-procedure
 
 La modalità d'interazione è disponibile solo quando il CPD è integrato con la piattaforma QAE. In questo caso, sarà possibile accedere alla piattaforma QAE per:
 
-![](images/CPD-QAE-new-question) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
+![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
 
-![](images/CPD-QAE-show-questions) Visualizzare le domande e le risposte sull'elemento del diagramma selezionato.
+![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull'elemento del diagramma selezionato.
 
 # <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
