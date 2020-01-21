@@ -17,8 +17,7 @@
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
     * [3.1.2. Come interpretare il diagramma](come-interpretare-il-diagramma)
-+ [4. Pagina "Login"](#pagina-login)
-+ [5. Pagina "Profilo"](#pagina-profilo)
++ [4. Pagina "Profilo"](#pagina-profilo)
 
 ***
 
@@ -105,7 +104,7 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 L'utente _ospite_ può quindi:
 
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
-* Effettuare il ["Login"](#pagina-login), per aumentare le sue possibilità di interazione con la piattaforma.
+* Effettuare il "Login", al fine di aumentare le modalità di interazione con la piattaforma.
 
 Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
@@ -190,8 +189,10 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
-# <a name="pagina-login"></a> 4. Pagina "Login" [![][index]](#index)
+# <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
-# <a name="pagina-profilo"></a> 5. Pagina "Profilo" [![][index]](#index)
+![](images/CPD-profile.png)
+
+L'utente che ha effettuato il login può accedere alla pagina profilo per eliminare i propri dati dalla piattaforma o
 
 [index]: images/go-to-top.png "torna all'indice"
