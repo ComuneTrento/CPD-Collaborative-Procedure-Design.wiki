@@ -17,6 +17,9 @@
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
     * [3.1.2. Come interpretare il diagramma](come-interpretare-il-diagramma)
+    * [3.1.3. Interagire con il diagramma](interagire-con-il-diagramma)
+      - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
+      - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
 + [4. Pagina "Profilo"](#pagina-profilo)
 
 ***
@@ -188,6 +191,26 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 ![](images/CPD-show-properties.gif)
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
+
+### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
+
+L'utente può interagire con il diagramma nei modi qua di seguito elencati.
+
+#### <a name="selezione-elemento-diagramma"></a> 3.1.3.1. Selezione di un elemento del diagramma [![][index]](#index)
+
+![](images/CPD-diagram-element-selection.gif)
+
+L'utente può selezionare un elemento del diagramma ([Procedura](item-procedure), [Fase](item-phase), [Comunicazione](item-communication), [Scadenza](item-deadline), [Decisione](item-decision), [Inizio o Conclusione dialogo](item-dialogue), [Connettore](item-connector)) per ottenere le relative informazioni.
+
+#### <a name="utilizzo-qae"></a> 3.1.3.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)
+
+![](images/CPD-QAE-integration.gif)
+
+La modalità d'interazione è disponibile solo quando il CPD è integrato con la piattaforma QAE. In questo caso, sarà possibile accedere alla piattaforma QAE per:
+
+![](CPD-QAE-new-question) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
+
+![](CPD-QAE-show-questions) Visualizzare le domande e le risposte sull'elemento del diagramma selezionato.
 
 # <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
