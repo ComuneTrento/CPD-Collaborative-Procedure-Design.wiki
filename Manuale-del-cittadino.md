@@ -20,6 +20,7 @@
     * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
+      - [3.1.3.3. Invio di un suggerimento](#invio-suggerimento)
 + [4. Pagina "Profilo"](#pagina-profilo)
 
 ***
@@ -211,6 +212,12 @@ La modalità d'interazione è disponibile solo quando il CPD è integrato con la
 ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
 
 ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull'elemento del diagramma selezionato.
+
+#### <a name="invio-suggerimento"></a> 3.1.3.3. Invio di un suggerimento [![][index]](#index)
+
+![](images/CPD-send-feedback.gif)
+
+L'utente che ha effettuato il login può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all'attenzione dell'Amministrazione al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
 # <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
