@@ -193,6 +193,6 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ![](images/CPD-profile.png)
 
-L'utente che ha effettuato il login può accedere alla pagina profilo per eliminare i propri dati dalla piattaforma o
+L'utente che ha effettuato il login può accedere alla pagina profilo per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
 
 [index]: images/go-to-top.png "torna all'indice"
