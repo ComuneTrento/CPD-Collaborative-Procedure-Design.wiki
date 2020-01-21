@@ -16,8 +16,8 @@
       - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
-    * [3.1.2. Come interpretare il diagramma](come-interpretare-il-diagramma)
-    * [3.1.3. Interagire con il diagramma](interagire-con-il-diagramma)
+    * [3.1.2. Come interpretare il diagramma](#come-interpretare-il-diagramma)
+    * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
 + [4. Pagina "Profilo"](#pagina-profilo)
@@ -200,7 +200,7 @@ L'utente può interagire con il diagramma nei modi qua di seguito elencati.
 
 ![](images/CPD-diagram-element-selection.gif)
 
-L'utente può selezionare un elemento del diagramma ([Procedura](item-procedure), [Fase](item-phase), [Comunicazione](item-communication), [Scadenza](item-deadline), [Decisione](item-decision), [Inizio o Conclusione dialogo](item-dialogue), [Connettore](item-connector)) per ottenere le relative informazioni.
+L'utente può selezionare un elemento del diagramma ([Procedura](#item-procedure), [Fase](#item-phase), [Comunicazione](#item-communication), [Scadenza](#item-deadline), [Decisione](#item-decision), [Inizio o Conclusione dialogo](#item-dialogue), [Connettore](#item-connector)) per ottenere le relative informazioni.
 
 #### <a name="utilizzo-qae"></a> 3.1.3.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)
 
