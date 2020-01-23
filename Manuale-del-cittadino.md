@@ -220,8 +220,12 @@ Gli elementi che compongono una comunicazione sono:
 
 Mittente e Interlocutore sono detti "attori" della comunicazione. Il primo è rappresentato a sinistra su sfondo bianco e il secondo a destra su sfondo grigio. Uno dei due attori è sempre il cittadino, mentre l'Istituzione può essere un Ente Pubblico o un Ente Privato. All'Istituzione è affiancato il proprio nome.
 
+Le tre icone semplificano l'individuazione degli attori:
+
 ![](images/doc-communication-actor-citizen.png) Cittadino;
+
 ![](images/doc-communication-actor-public-body.png) Istituzione "Ente Pubblico";
+
 ![](images/doc-communication-actor-private-body.png) Istituzione "Ente Privato".
 
 
