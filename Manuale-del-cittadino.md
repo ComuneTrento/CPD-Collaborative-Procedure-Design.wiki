@@ -108,6 +108,7 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 L'utente _ospite_ può quindi:
 
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
+* Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_) della piattaforma, visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE (per sottomettere domande è necessario il login);
 * Effettuare il "Login", al fine di arricchire le proprie modalità di interazione con la piattaforma.
 
 ![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
@@ -116,8 +117,9 @@ Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un ute
 
 L'utente che ha effettuato il login può inoltre:
 
-* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure);
 * Accedere alla [pagina "Profilo"](#pagina-profilo);
+* Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_) della piattaforma, sottomettere domande relative ad uno specifico elemento della procedura tramite l'applicazione QAE;
+* Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure);
 * Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
 
 # <a name="pagina-procedure"></a> 3. Pagina "Procedure" [![][index]](#index)
