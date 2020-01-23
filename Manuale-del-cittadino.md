@@ -107,6 +107,7 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 
 L'utente _ospite_ può quindi:
 
+
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
 * Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/><sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.<br/>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il "Login", al fine di arricchire le proprie capacità di interazione con la piattaforma.
@@ -207,7 +208,7 @@ L'utente può selezionare un elemento del diagramma ([Procedura](#item-procedure
 
 La modalità d'interazione è disponibile solo se il CPD è integrato con il componente QAE della piattaforma. In questo caso, sarà possibile accedere all'applicazione QAE per:
 
-![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
+![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;<br/><sup>ℹ️ qualora l'utente non abbia effettuato il login, sarà il QAE a richiedere l'accesso per la sottomissione della domanda.</sup>
 
 ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull'elemento del diagramma selezionato.
 
