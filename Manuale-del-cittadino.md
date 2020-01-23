@@ -203,7 +203,7 @@ Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
 
 #### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
 
-La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso un canale di comunicazione o più canali di comunicazione alternativi.
+La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso uno tra i canali di comunicazione alternativi possibili.
 
 ![](images/doc-communication.png)
 
