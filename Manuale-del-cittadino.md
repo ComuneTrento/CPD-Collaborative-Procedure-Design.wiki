@@ -214,6 +214,10 @@ Gli elementi che compongono una comunicazione sono:
 3. Oggetto della comunicazione: rappresenta una descrizione sintetica della comunicazione;
 4. Canali di comunicazione: rappresenta i canali di comunicazione alternativi utilizzabili dal mittente per effettuare la comunicazione.
 
+![](images/doc-communication-example.png)
+
+Nell'esempio di comunicazione sopra, il cittadino può richiedere l'autorizzazione in Comune attraverso un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
+
 ##### <a name="doc-attori-della-comunicazione"></a> 3.1.2.1.1. Attori della comunicazione [![][index]](#index)
 
 ![](images/doc-communication-actors.png)
