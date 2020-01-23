@@ -195,6 +195,10 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
+Il diagramma è composto da elementi grafici con un significato ben preciso, collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra gli elementi:
+
+![](images/doc-precedence-arrow.png)
+
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
 L'utente può interagire con il diagramma nei modi qua di seguito elencati.
