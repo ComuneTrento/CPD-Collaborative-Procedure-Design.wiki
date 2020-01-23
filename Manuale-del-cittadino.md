@@ -203,11 +203,36 @@ Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
 
 #### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
 
-La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore".
+La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso un canale di comunicazione o più canali di comunicazione alternativi.
 
-![](images/doc-communication-A-B.png) ![](images/doc-communication-B-A.png)
+![](images/doc-communication.png)
 
-Nella figura sopra, a sinistra è rappresentata una comunicazione che ha per mittente il cittadino e per interlocutore l'Istituzione, ovvero, il cittadino consegna informazioni ("comunica") all'Istituzione (Pubblica Amministrazione). A destra avviene il processo di comunicazione inverso: dall'Istituzione verso il cittadino.
+Gli elementi che compongono una comunicazione sono:
+
+1. Mittente: rappresenta il soggetto che "comunica" le informazioni;
+2. Interlocutore: rappresenta il soggetto che riceve le informazioni;
+3. Oggetto della comunicazione: rappresenta una descrizione sintetica della comunicazione;
+4. Canali di comunicazione: rappresenta i canali di comunicazione alternativi utilizzabili dal mittente per effettuare la comunicazione.
+
+##### <a name="doc-attori-della-comunicazione"></a> 3.1.2.1.1. Attori della comunicazione [![][index]](#index)
+
+![](images/doc-communication-actors.png)
+
+Mittente e Interlocutore sono detti "attori" della comunicazione. Il primo è rappresentato a sinistra su sfondo bianco e il secondo a destra su sfondo grigio. Uno dei due attori è sempre il cittadino, mentre l'Istituzione può essere un Ente Pubblico o un Ente Privato. All'Istituzione è affiancato il proprio nome.
+
+![](images/doc-communication-actor-citizen.png) Cittadino;
+![](images/doc-communication-actor-public-body.png) Istituzione "Ente Pubblico";
+![](images/doc-communication-actor-private-body.png) Istituzione "Ente Privato".
+
+
+
+
+
+
+
+
+
+
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
