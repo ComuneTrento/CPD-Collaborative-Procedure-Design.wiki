@@ -209,10 +209,10 @@ La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione
 
 Gli elementi che compongono una comunicazione sono:
 
-1. Mittente: rappresenta il soggetto che "comunica" le informazioni;
-2. Interlocutore: rappresenta il soggetto che riceve le informazioni;
-3. Oggetto della comunicazione: rappresenta una descrizione sintetica della comunicazione;
-4. Canali di comunicazione: rappresenta i canali di comunicazione alternativi utilizzabili dal mittente per effettuare la comunicazione.
+1. **Mittente**: rappresenta il soggetto che "comunica" le informazioni;
+2. **Interlocutore**: rappresenta il soggetto che riceve le informazioni;
+3. **Oggetto della comunicazione**: rappresenta una descrizione sintetica della comunicazione;
+4. **Canali di comunicazione**: rappresenta i canali di comunicazione alternativi utilizzabili dal mittente per effettuare la comunicazione.
 
 ![](images/doc-communication-example.png)
 
