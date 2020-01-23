@@ -216,7 +216,7 @@ Gli elementi che compongono una comunicazione sono:
 
 ![](images/doc-communication-example.png)
 
-Nell'esempio di comunicazione sopra, il cittadino può richiedere l'autorizzazione in Comune attraverso un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
+Nell'esempio di comunicazione sopra, il cittadino consegna al Comune la "richiesta di autorizzazione" compilando un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
 
 ##### <a name="doc-attori-della-comunicazione"></a> 3.1.2.1.1. Attori della comunicazione [![][index]](#index)
 
