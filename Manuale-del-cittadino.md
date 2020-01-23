@@ -163,7 +163,7 @@ I tre bottoni consentono di:
 
 ![](images/CPD-diagram-zoom.gif)
 
-Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di input come la **rotellina centrale del mouse**, o le **gesture sul trackpad**.
+Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di input come la **rotellina centrale dei mouse**, o le **gesture sui trackpad**.
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
