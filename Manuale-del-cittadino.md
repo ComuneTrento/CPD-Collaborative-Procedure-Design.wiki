@@ -203,9 +203,11 @@ Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
 
 #### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
 
-![](images/doc-communication-A-B.png)![](images/doc-communication-B-A.png)
+La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore".
 
-La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "destinatario". Nella figura sopra, a sinistra è rappresentata una comunicazione che ha per mittente il cittadino e per destinatario l'Istituzione e, a destra, una comunicazione con l'Istituzione per mittente e il cittadino per destinatario. In altri termini, nella prima comunicazione è il cittadino che "consegna" delle informazioni alla PA mentre nella seconda avviene il contrario.
+![](images/doc-communication-A-B.png) ![](images/doc-communication-B-A.png)
+
+Nella figura sopra, a sinistra è rappresentata una comunicazione che ha per mittente il cittadino e per interlocutore l'Istituzione, ovvero, il cittadino consegna informazioni ("comunica") all'Istituzione (Pubblica Amministrazione). A destra avviene il processo di comunicazione inverso: dall'Istituzione verso il cittadino.
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
