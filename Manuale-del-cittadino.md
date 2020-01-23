@@ -55,7 +55,7 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 ![](images/CPD-toolbar-main-font-size-buttons.png)
 
-Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo, è possibile ingrandire o ridurre la dimensione del carattere (la dimensione del diagramma potrà invece essere regolata nella [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure) utilizzando i [bottoni zoom](#bottoni zoom), come esposto più avanti).
+Al fine di migliorare l'accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo, è possibile ingrandire o ridurre la dimensione del carattere (la dimensione del diagramma potrà invece essere regolata nella [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure) utilizzando i [bottoni zoom](#bottoni-zoom), come esposto più avanti).
 
 I tre bottoni consentono di:
 
