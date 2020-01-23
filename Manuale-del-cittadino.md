@@ -110,10 +110,6 @@ L'utente _ospite_ può quindi:
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
 * Effettuare il "Login", al fine di arricchire le proprie modalità di interazione con la piattaforma.
 
-Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
-
-[_eventuali link alla documentazione del QAE saranno inseriti qua_]
-
 ![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
 
 Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un utente identificato come **Cittadino** da parte della piattaforma.
@@ -207,7 +203,7 @@ L'utente può selezionare un elemento del diagramma ([Procedura](#item-procedure
 
 ![](images/CPD-QAE-integration.gif)
 
-La modalità d'interazione è disponibile solo quando il CPD è integrato con la piattaforma QAE. In questo caso, sarà possibile accedere alla piattaforma QAE per:
+La modalità d'interazione è disponibile solo se il CPD è integrato con il componente QAE della piattaforma. In questo caso, sarà possibile accedere all'applicazione QAE per:
 
 ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull'elemento del diagramma selezionato;
 
