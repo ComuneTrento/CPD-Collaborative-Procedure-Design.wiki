@@ -108,17 +108,17 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 L'utente _ospite_ può quindi:
 
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
-* visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE (per sottomettere domande è necessario il login)❗️;<br/><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma</sup>
+* Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE (_Question & Answer Engine_);<br/><sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.<br/>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il "Login", al fine di arricchire le proprie modalità di interazione con la piattaforma.
 
 ![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
 
 Sopra è mostrato il menù dell'utente che ha effettuato il login, ovvero un utente identificato come **Cittadino** da parte della piattaforma.
 
-L'utente che ha effettuato il login può inoltre:
+Oltre a quanto possibile per l'utente _ospite_, l'utente che ha effettuato il login può:
 
 * Accedere alla [pagina "Profilo"](#pagina-profilo);
-* Sottomettere domande relative ad uno specifico elemento della procedura tramite l'applicazione QAE❗️;<br/><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma</sup>
+* Sottomettere domande relative ad uno specifico elemento della procedura tramite l'applicazione QAE;<br/><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 * Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista "diagramma"](#pagina-procedure-vista-diagramma) della [pagina "Procedure"](#pagina-procedure);
 * Abbandonare la sessione, effettuando il "Logout" dalla piattaforma.
 
