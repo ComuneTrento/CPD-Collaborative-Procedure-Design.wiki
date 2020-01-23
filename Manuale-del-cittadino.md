@@ -108,7 +108,7 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 L'utente _ospite_ può quindi:
 
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
-* Effettuare il "Login", al fine di aumentare le modalità di interazione con la piattaforma.
+* Effettuare il "Login", al fine di arricchire le proprie modalità di interazione con la piattaforma.
 
 Qualora il CPD fosse integrato con il componente QAE (_Question & Answer Engine_), l'utente può anche sottomettere domande e visualizzare domande e risposte sulla procedura tramite la piattaforma QAE.
 
