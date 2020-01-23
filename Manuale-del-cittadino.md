@@ -237,4 +237,6 @@ L'utente che ha effettuato il login può, oltre a quanto esposto sopra, sottomet
 
 L'utente che ha effettuato il login può accedere alla pagina profilo per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
 
+Nel caso in cui l'utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l'elenco delle procedure in cui è coinvolto come collaboratore.
+
 [index]: images/go-to-top.png "torna all'indice"
