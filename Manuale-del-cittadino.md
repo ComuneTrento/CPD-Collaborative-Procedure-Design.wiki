@@ -133,7 +133,7 @@ La pagina "Procedure" è la pagina presentata inizialmente all'utente e gli cons
 L'utente ha la possibilità di:
 
 * Visualizzare le ultime 10 procedure pubblicate nella colonna destra;
-* Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse;
+* Cercare, tramite l'introduzione di parole chiave, le procedure d'interesse nella colonna sinistra;
 * Aprire la [vista "diagramma"](#pagina-procedure-vista-diagramma) della procedura d'interesse, cliccando sul relativo bottone "Apri";
 * Navigare le informazioni della procedura nella [vista "diagramma"](#pagina-procedure-vista-diagramma).
 
@@ -228,6 +228,8 @@ La modalità d'interazione è disponibile solo se il CPD è integrato con il com
 ![](images/CPD-send-feedback.gif)
 
 L'utente che ha effettuato il login può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all'attenzione dell'Amministrazione al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
+
+![](images/CPD-feedback.png) Cliccando sul bottone del "pad" contestuale si aprirà una finestra che permetterà l'inserimento del suggerimento.
 
 # <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
