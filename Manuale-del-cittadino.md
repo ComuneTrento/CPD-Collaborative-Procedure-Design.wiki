@@ -195,9 +195,17 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
-Il diagramma è composto da elementi grafici con un significato ben preciso, collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra gli elementi:
+Il diagramma è composto da elementi grafici con una semantica ben precisa, collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra tali elementi:
 
 ![](images/doc-precedence-arrow.png)
+
+Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
+
+#### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
+
+![](images/doc-communication-A-B.png)![](images/doc-communication-B-A.png)
+
+La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "destinatario". Nella figura sopra, a sinistra è rappresentata una comunicazione che ha per mittente il cittadino e per destinatario l'Istituzione e, a destra, una comunicazione con l'Istituzione per mittente e il cittadino per destinatario. In altri termini, nella prima comunicazione è il cittadino che "consegna" delle informazioni alla PA mentre nella seconda avviene il contrario.
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
