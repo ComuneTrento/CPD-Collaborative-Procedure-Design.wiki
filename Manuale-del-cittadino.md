@@ -49,7 +49,7 @@ Il bottone del menu principale consente di visualizzare o nascondere il menù pr
 
 ![](images/CPD-main-menu-guest.gif)
 
-È possibile chiudere il menu principale anche cliccando sull'area scura alla sua destra dopo la sua apertura.
+È possibile chiudere il menu principale anche cliccando sull'area scura alla sua destra.
 
 ### <a name="bottoni-di-ridimensionamento-del-testo"></a> 1.1.2. Bottoni di ridimensionamento del testo [![][index]](#index)
 
