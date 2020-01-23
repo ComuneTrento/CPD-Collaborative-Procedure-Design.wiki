@@ -109,7 +109,7 @@ L'utente _ospite_ può quindi:
 
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
 * Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE (_Question & Answer Engine_);<br/><sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.<br/>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
-* Effettuare il "Login", al fine di arricchire le proprie modalità di interazione con la piattaforma.
+* Effettuare il "Login", al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
 ![](images/main-menu-citizen.png) _Menù dell'utente che ha effettuato il login_.
 
