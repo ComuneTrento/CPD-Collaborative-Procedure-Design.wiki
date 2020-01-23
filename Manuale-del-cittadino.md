@@ -229,7 +229,7 @@ La modalità d'interazione è disponibile solo se il CPD è integrato con il com
 
 L'utente che ha effettuato il login può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all'attenzione dell'Amministrazione al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
-![](images/CPD-feedback.png) Cliccando sul bottone del "pad" contestuale si aprirà una finestra che permetterà l'inserimento del suggerimento.
+![](images/CPD-feedback.png) Cliccando sul bottone del "pad" contestuale si aprirà una finestra che permetterà l'inserimento e l'invio del suggerimento.
 
 # <a name="pagina-profilo"></a> 4. Pagina "Profilo" [![][index]](#index)
 
