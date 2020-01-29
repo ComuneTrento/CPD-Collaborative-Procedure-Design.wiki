@@ -17,6 +17,9 @@
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell'immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
     * [3.1.2. Come interpretare il diagramma](#come-interpretare-il-diagramma)
+      - [3.1.2.1. Procedura](#doc-procedura)
+      - [3.1.2.2. Fase](#doc-fase)
+      - [3.1.2.1. Dialogo](#doc-dialogo)
     * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
@@ -194,40 +197,68 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
-La procedura amministrativa è rappresentata da un grande rettangolo con un'intestazione contenente
-il nome della procedura e, sotto, il contenuto della procedura.
+Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli elementi principali del diagramma sono:
+
+1. [Procedura](#doc-procedura);
+2. [Fase](#doc-fase);
+3. [Dialogo](#doc-dialogo).
+
+Ogni elemento grafico del diagramma, dalla procedura alla fase fino al singolo componente del dialogo, possiede delle "proprietà" consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono "nome" e "documentazione". 
+
+#### <a name="doc-procedura"></a> 3.1.2.1. Procedura [![][index]](#index)
+
+La procedura amministrativa è rappresentata da un grande rettangolo con in alto un'intestazione contenente il nome della procedura e, sotto, il contenuto della procedura. 
 
 ![](images/diagram-procedure.png)
+
+Ogni procedura contiene almeno una [fase](#doc-fase):
+
+* La procedura si avvia con l'attivazione della prima fase;
+* La procedura termina positivamente solo quando l'ultima fase si conclude positivamente.
+* La procedura termina negativamente se una qualsiasi sua fase si conclude negativamente.
+
+#### <a name="doc-fase"></a> 3.1.2.2. Fase [![][index]](#index)
 
 Il contenuto della procedura è suddiviso in una o più fasi.
 
 ![](images/diagram-phase.png)
 
-Ogni fase, a sua volta, contiene uno o più [dialoghi](#doc-dialogo).
+Ogni fase contiene almeno un [dialogo](#doc-dialogo):
+
+* Una fase si conclude positivamente solo quando tutti i suoi dialoghi si concludono positivamente;
+* Una fase si conclude negativamente quando almeno uno dei suoi dialoghi si conclude negativamente;
+* La prima fase si attiva con l'inizio di uno dei suoi dialoghi;
+* Ciascuna delle fasi successive si attiva solo quando la fase precedente si è conclusa positivamente.
+
+Dal punto di vista grafico, la fase è rappresentata da una freccia piena con la coda a sinistra e la punta a destra. La prima fase è quella più a sinistra (zenza coda) mentre l'ultima fase è quella più a destra (senza punta).   
+
+Ad esempio, sotto è rappresentata una procedura di autorizzazione suddivisa in due fasi: la prima contiene i dialoghi per effettuare la richiesta dell'autorizzazione e la seconda contiene quelli relativi al rilascio dell'autorizzazione.  
+
+![](images/diagram-phase-example.png) 
+
+#### <a name="doc-dialogo"></a> 3.1.2.3. Dialogo [![][index]](#index)
+
+Ogni fase contiene uno o più dialoghi.
 
 ![](images/diagram-dialogue.png)
 
-Il diagramma è composto da elementi grafici con una semantica ben precisa.
- 
- collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra tali elementi:
+Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un "[inizio di dialogo](#doc-dialogo-inizio)" e una o più "[conclusioni di dialogo](#doc-dialogo-fine)".
 
-![](images/doc-precedence-arrow.png)
+Gli elementi grafici che compongono il dialogo sono:
 
-Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
-
+* [Connettore](#doc-connettore)
 * [Comunicazione](#doc-comunicazione);
 * [Scadenza](#doc-scadenza);
 * [Decisione](#doc-decisione);
 * [Inizio o Conclusione dialogo](#doc-inizio-fine-dialogo);
-* [Connettore](#doc-connettore);
 
+##### <a name="doc-connettore"></a> 3.1.2.3.1. Connettore [![][index]](#index)
+ 
+Il connettore è un segmento orientato (freccia) che rappresenta la precedenza temporale tra gli elementi che collega:
 
+![](images/doc-precedence-arrow.png)
 
-* [Fase](#item-phase);
-* [Procedura](#item-procedure). 
-
-
-#### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
+##### <a name="doc-comunicazione"></a> 3.1.2.3.2. Comunicazione [![][index]](#index)
 
 La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso uno tra i canali di comunicazione possibili.
 
@@ -244,7 +275,7 @@ Gli elementi che compongono una comunicazione sono:
 
 Nell'esempio di comunicazione sopra, il cittadino consegna al Comune la "richiesta di autorizzazione" compilando un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
 
-##### <a name="doc-attori-della-comunicazione"></a> 3.1.2.1.1. Attori della comunicazione [![][index]](#index)
+###### Attori della comunicazione [![][index]](#index)
 
 ![](images/doc-communication-actors.png)
 
@@ -258,11 +289,17 @@ Le tre icone semplificano l'individuazione degli attori:
 
 ![](images/doc-communication-actor-private-body.png) Istituzione "Ente Privato".
 
+###### Canali di comunicazione [![][index]](#index)
 
+I canali di comunicazione sono rappresentati dalle seguenti icone:
 
-
-
-
+![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
+![](images/doc-communication-channel-email.png) Posta elettronica;
+![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
+![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
+![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
+![](images/doc-communication-channel-phone.png) Telefono;
+![](images/doc-communication-channel-payment.png) Pagamento.
 
 
 
