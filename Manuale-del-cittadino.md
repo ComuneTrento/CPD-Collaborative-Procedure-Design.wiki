@@ -183,7 +183,7 @@ In qualsiasi momento, dalla [vista "diagramma"](#pagina-procedure-vista-diagramm
 
 ![](images/CPD-toolbar-diagram-view-fit-button-guest.png)
 
-Per tornare alla vista d'insieme dell'intero diagramma, è possibile premere sul bottone "abilita/disabilita adattamento dell'immagine" per abilitare o disabilitare l'adattamento dell'immagine allo spazio disponibile sullo schermo.
+Per tornare alla vista d'insieme dell'intero diagramma, è possibile cliccare sul bottone "abilita/disabilita adattamento dell'immagine" per abilitare o disabilitare l'adattamento dell'immagine allo spazio disponibile sullo schermo.
 
 ![](images/CPD-diagram-fit.gif)
 
