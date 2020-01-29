@@ -294,11 +294,17 @@ Le tre icone semplificano l'individuazione degli attori:
 I canali di comunicazione sono rappresentati dalle seguenti icone:
 
 ![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
+
 ![](images/doc-communication-channel-email.png) Posta elettronica;
+
 ![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
+
 ![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
+
 ![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
+
 ![](images/doc-communication-channel-phone.png) Telefono;
+
 ![](images/doc-communication-channel-payment.png) Pagamento.
 
 
