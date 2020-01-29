@@ -329,9 +329,7 @@ Quando la comunicazione è affiancata dal simbolo dell'orologio, questa è sogge
 
 ![](images/doc-end-success) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in asssenza di altri dialoghi, con la fase successiva;
 
-La conclusione negativa di un dialogo indica che la fase, e di conseguenza l'intera procedura, non potrà essere terminata positivamente.
-
-![](images/doc-end-failure.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  
+![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l'intera procedura, non potrà essere terminata positivamente.
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
