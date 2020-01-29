@@ -242,7 +242,7 @@ Ogni fase contiene uno o più dialoghi.
 
 ![](images/diagram-dialogue.png)
 
-Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un "[inizio di dialogo](#doc-dialogo-inizio)" e una o più "[conclusioni di dialogo](#doc-dialogo-conclusione)".
+Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un "[inizio di dialogo](#doc-inizio-conclusione)" e una o più "[conclusioni di dialogo](#doc-inizio-conclusione)".
 
 Gli elementi grafici che compongono il dialogo sono:
 
