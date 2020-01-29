@@ -307,7 +307,7 @@ I canali di comunicazione sono rappresentati dalle seguenti icone:
 
 ![](images/doc-communication-channel-payment.png) Pagamento.
 
-##### <a name="doc-comunicazione"></a> 3.1.2.3.3. Scadenza [![][index]](#index)
+##### <a name="doc-scadenza"></a> 3.1.2.3.3. Scadenza [![][index]](#index)
 
 Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare il comportamento della procedura.
 
@@ -339,7 +339,7 @@ L'utente può interagire con il diagramma nei modi qua di seguito elencati.
 
 ![](images/CPD-diagram-element-selection.gif)
 
-L'utente può selezionare un elemento del diagramma ([Procedura](#item-procedure), [Fase](#item-phase), [Comunicazione](#item-communication), [Scadenza](#item-deadline), [Decisione](#item-decision), [Inizio o Conclusione dialogo](#item-dialogue), [Connettore](#item-connector)) per ottenere le relative informazioni.
+L'utente può selezionare un elemento del diagramma ([Procedura](#doc-procedura), [Fase](#doc-fase), [Comunicazione](#doc-comunicazione), [Scadenza](#doc-scadenza), [Decisione](#doc-decisione), [Inizio o Conclusione dialogo](#doc-inizio-conclusione), [Connettore](#doc-connettore)) per ottenere le relative informazioni.
 
 Ogni elemento selezionato presenta, in alto a destra, un "pad" contestuale che consente all'utente di effettuare determinate operazioni relativamente all'elemento del diagramma correntemente selezionato. In particolare, l'utente può:
 
