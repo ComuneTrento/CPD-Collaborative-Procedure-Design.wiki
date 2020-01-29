@@ -107,7 +107,6 @@ Il menù principale mostra voci diverse a seconda dello stato e dei privilegi de
 
 L'utente _ospite_ può quindi:
 
-
 * Accedere alla [pagina "Procedure"](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
 * Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l'applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
 <sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup><br/>
@@ -195,11 +194,38 @@ Il bottone "mostra/nascondi proprietà" consente di aprire o chiudere il pannell
 
 ### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
 
-Il diagramma è composto da elementi grafici con una semantica ben precisa, collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra tali elementi:
+La procedura amministrativa è rappresentata da un grande rettangolo con un'intestazione contenente
+il nome della procedura e, sotto, il contenuto della procedura.
+
+![](images/diagram-procedure.png)
+
+Il contenuto della procedura è suddiviso in una o più fasi.
+
+![](images/diagram-phase.png)
+
+Ogni fase, a sua volta, contiene uno o più [dialoghi](#doc-dialogo).
+
+![](images/diagram-dialogue.png)
+
+Il diagramma è composto da elementi grafici con una semantica ben precisa.
+ 
+ collegati da segmenti orientati (frecce) che rappresentano la precedenza temporale tra tali elementi:
 
 ![](images/doc-precedence-arrow.png)
 
 Gli elementi grafici che, collegati da frecce, compongono il diagramma sono:
+
+* [Comunicazione](#doc-comunicazione);
+* [Scadenza](#doc-scadenza);
+* [Decisione](#doc-decisione);
+* [Inizio o Conclusione dialogo](#doc-inizio-fine-dialogo);
+* [Connettore](#doc-connettore);
+
+
+
+* [Fase](#item-phase);
+* [Procedura](#item-procedure). 
+
 
 #### <a name="doc-comunicazione"></a> 3.1.2.1. Comunicazione [![][index]](#index)
 
