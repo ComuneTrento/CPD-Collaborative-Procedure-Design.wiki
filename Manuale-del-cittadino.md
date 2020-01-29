@@ -203,19 +203,19 @@ Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli 
 2. [Fase](#doc-fase);
 3. [Dialogo](#doc-dialogo).
 
-Ogni elemento grafico del diagramma, dalla procedura alla fase fino al singolo componente del dialogo, possiede delle "proprietà" consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono "nome" e "documentazione". 
+Ogni elemento grafico del diagramma, dalla procedura alla fase, fino al singolo componente del dialogo, possiede delle "proprietà" consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono il "nome" e la "documentazione" dell'elemento. 
 
 #### <a name="doc-procedura"></a> 3.1.2.1. Procedura [![][index]](#index)
 
-La procedura amministrativa è rappresentata da un grande rettangolo con in alto un'intestazione contenente il nome della procedura e, sotto, il contenuto della procedura. 
+La procedura amministrativa è rappresentata da un grande rettangolo con in alto un'etichetta con il nome della procedura e, sotto, il contenuto della procedura. 
 
 ![](images/diagram-procedure.png)
 
 Ogni procedura contiene almeno una [fase](#doc-fase):
 
 * La procedura si avvia con l'attivazione della prima fase;
-* La procedura termina positivamente solo quando l'ultima fase si conclude positivamente.
-* La procedura termina negativamente se una qualsiasi sua fase si conclude negativamente.
+* La procedura termina positivamente solo quando l'ultima fase si conclude positivamente;
+* La procedura termina negativamente quando una sua fase si conclude negativamente.
 
 #### <a name="doc-fase"></a> 3.1.2.2. Fase [![][index]](#index)
 
@@ -242,7 +242,7 @@ Ogni fase contiene uno o più dialoghi.
 
 ![](images/diagram-dialogue.png)
 
-Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un "[inizio di dialogo](#doc-dialogo-inizio)" e una o più "[conclusioni di dialogo](#doc-dialogo-fine)".
+Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un "[inizio di dialogo](#doc-dialogo-inizio)" e una o più "[conclusioni di dialogo](#doc-dialogo-conclusione)".
 
 Gli elementi grafici che compongono il dialogo sono:
 
@@ -250,7 +250,7 @@ Gli elementi grafici che compongono il dialogo sono:
 * [Comunicazione](#doc-comunicazione);
 * [Scadenza](#doc-scadenza);
 * [Decisione](#doc-decisione);
-* [Inizio o Conclusione dialogo](#doc-inizio-fine-dialogo);
+* [Inizio e Conclusione](#doc-inizio-conclusione);
 
 ##### <a name="doc-connettore"></a> 3.1.2.3.1. Connettore [![][index]](#index)
  
@@ -260,7 +260,7 @@ Il connettore è un segmento orientato (freccia) che rappresenta la precedenza t
 
 ##### <a name="doc-comunicazione"></a> 3.1.2.3.2. Comunicazione [![][index]](#index)
 
-La comunicazione è l'elemento fondamentale dell'interazione tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso uno tra i canali di comunicazione possibili.
+La comunicazione è l'elemento fondamentale del dialogo tra Amministrazione e Cittadino. Rappresenta una "consegna" di informazioni da parte di un soggetto "mittente" a un soggetto "interlocutore", attraverso uno tra i canali di comunicazione possibili.
 
 ![](images/doc-communication.png)
 
@@ -269,7 +269,7 @@ Gli elementi che compongono una comunicazione sono:
 1. **Mittente**: rappresenta il soggetto che "comunica" le informazioni;
 2. **Interlocutore**: rappresenta il soggetto che riceve le informazioni;
 3. **Oggetto della comunicazione**: rappresenta una descrizione sintetica della comunicazione;
-4. **Canali di comunicazione**: rappresenta i canali di comunicazione alternativi utilizzabili dal mittente per effettuare la comunicazione.
+4. **Canali di comunicazione**: rappresenta i canali di comunicazione alternativi utilizzabili per la comunicazione.
 
 ![](images/doc-communication-example.png)
 
@@ -307,9 +307,31 @@ I canali di comunicazione sono rappresentati dalle seguenti icone:
 
 ![](images/doc-communication-channel-payment.png) Pagamento.
 
+##### <a name="doc-comunicazione"></a> 3.1.2.3.3. Scadenza [![][index]](#index)
 
+Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare il comportamento della procedura.
 
+![](images/doc-deadline.png)
 
+Quando la comunicazione è affiancata dal simbolo dell'orologio, questa è soggetta a scadenza. I percorsi alternativi da seguire dipendono da quando la comunicazione è effettuata:
+
+![](images/doc-deadline-within.png) entro la scandenza;
+
+![](images/doc-deadline-over.png) oltre la scandenza.
+
+##### <a name="doc-decisione"></a> 3.1.2.3.4. Decisione [![][index]](#index)
+
+![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  
+
+##### <a name="doc-inizio-conclusione"></a> 3.1.2.3.5. Inizio e conclusione [![][index]](#index)
+
+![](images/doc-start) L'inizio di un dialogo rappresenta il punto di partenza da cui iniziare a "leggere" il dialogo;
+
+![](images/doc-end-success) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in asssenza di altri dialoghi, con la fase successiva;
+
+La conclusione negativa di un dialogo indica che la fase, e di conseguenza l'intera procedura, non potrà essere terminata positivamente.
+
+![](images/doc-end-failure.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
