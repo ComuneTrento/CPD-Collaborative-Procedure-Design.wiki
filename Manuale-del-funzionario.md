@@ -329,8 +329,8 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
 
 Il disegno del diagramma avviene con l'avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
-1. Cliccando sul bottone "Nuovo diagramma" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant);
-2. Cliccando sul bottone ![](images/CPD-toolbar-diagram-view-new-collaboration.png) ([nuova collaborazione]()) della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
+1. Cliccando sul bottone "Nuova procedura" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant);
+2. Cliccando sul bottone [nuova collaborazione](#bottone-nuova-collaborazione) della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
