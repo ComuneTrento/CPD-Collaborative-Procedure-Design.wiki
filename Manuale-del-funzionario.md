@@ -21,6 +21,7 @@
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
       - [3.1.1.5. Bottone nuova collaborazione](#bottone-nuova-collaborazione)
       - [3.1.1.6. Bottone genera anteprima](#bottone-genera-anteprima)
+      - [3.1.1.7. Menù dei compiti](#menu-dei-compiti)
     * [3.1.2. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.2.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.2.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
