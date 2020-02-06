@@ -27,7 +27,7 @@
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
       - [3.1.3.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
-    * []()
+    * [3.1.4. Disegnare un diagramma](#disegnare-diagramma) 
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
 
@@ -400,7 +400,7 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    ![](images/CPD-feedback-read.gif)<br/>
    <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
    
-### <a name="invio-suggerimento"></a> 3.1.4. Disegnare un diagramma [![][index]](#index)
+### <a name="disegnare-diagramma"></a> 3.1.4. Disegnare un diagramma [![][index]](#index)
 
 Il disegno del diagramma avviene con l'avvio di un _workflow collaborativo_. Il _workflow collaborativo_ può essere avviato in due modi:
 
