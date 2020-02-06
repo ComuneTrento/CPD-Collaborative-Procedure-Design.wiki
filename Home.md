@@ -16,13 +16,15 @@ I casi d'uso tipici del CPD sono, per tipologia d'utente, i seguenti:
 
     * Visualizzare i diagrammi della procedura amministrativa;
     * Visualizzare tutte le informazioni associate a ciascun elemento del diagramma;
-    * Inoltrare domande/commenti/suggerimenti su qualsiasi elemento del diagramma;
+    * Inoltrare domande/commenti/suggerimenti su qualsiasi elemento del diagramma;<br/><br/>
+      vai al [Manuale del cittadino](Manuale-del-cittadino)
 
   - **Funzionario**:
 
     * Creare un nuovo diagramma della procedura amministrativa;
     * Modificare un diagramma di procedura amministrativa esistente;
-    * Visualizzare le domande/commenti/suggerimenti dei cittadini allegati a qualsiasi elemento del diagramma.
+    * Visualizzare le domande/commenti/suggerimenti dei cittadini allegati a qualsiasi elemento del diagramma.<br/><br/>
+      vai al [Manuale del funzionario](Manuale-del-funzionario)
 
 ![SIMPATICO](/ComuneTrento/CPD-Collaborative-Procedure-Design/blob/master/modeler-microservice/src/main/deploy-bundle/web/assets/img/left_simpatico_small.png)
 
