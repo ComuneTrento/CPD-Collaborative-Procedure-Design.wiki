@@ -313,7 +313,9 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 
 ##### <a name="doc-decisione"></a> 3.1.2.3.4. Decisione [![][index]](#index)
 
-![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  
+![](images/doc-decision-sample.png)
+
+![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.
 
 ##### <a name="doc-inizio-conclusione"></a> 3.1.2.3.5. Inizio e conclusione [![][index]](#index)
 
