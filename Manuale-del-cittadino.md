@@ -252,11 +252,11 @@ Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) coll
 
 Gli elementi grafici che compongono il dialogo sono:
 
-* [Connettore](#doc-connettore)
-* [Comunicazione](#doc-comunicazione);
-* [Scadenza](#doc-scadenza);
-* [Decisione](#doc-decisione);
-* [Inizio e Conclusione](#doc-inizio-conclusione);
+1. [Connettore](#doc-connettore)
+2. [Comunicazione](#doc-comunicazione);
+3. [Scadenza](#doc-scadenza);
+4. [Decisione](#doc-decisione);
+5. [Inizio e Conclusione](#doc-inizio-conclusione);
 
 ##### <a name="doc-connettore"></a> 3.1.2.3.1. Connettore [![][index]](#index)
  
