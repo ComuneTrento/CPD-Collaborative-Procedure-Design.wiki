@@ -278,6 +278,16 @@ Il bottone consente in qualsiasi momento al responsabile (_owner_) della procedu
 
 In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
 
+#### <a name="menu-dei-compiti"></a> 3.1.1.7. Menù dei compiti [![][index]](#index)
+
+![](images/CPD-toolbar-diagram-view-tasks-button-civil-servant.png)
+
+Il bottone consente al _funzionario_ incaricato di notificare il completamento di un compito ad egli assegnato nel [_workflow collaborativo_](#workflow-collaborativo).
+
+![](images/CPD-toolbar-diagram-view-tasks-button.gif)
+
+In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
+
 ### <a name="interagire-con-il-diagramma"></a> 3.1.2. Interagire con il diagramma [![][index]](#index)
 
 L’utente può interagire con il diagramma nei modi qua di seguito elencati.
