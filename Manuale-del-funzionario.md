@@ -394,9 +394,10 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
 1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
-![](images/CPD-feedback-send.gif)
+   ![](images/CPD-feedback-send.gif)
 2) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
-![](images/CPD-feedback-read.gif)
+   ![](images/CPD-feedback-read.gif)<br/>
+   <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati con un simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
