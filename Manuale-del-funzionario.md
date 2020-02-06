@@ -21,11 +21,11 @@
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
       - [3.1.1.5. Bottone nuova collaborazione](#bottone-nuova-collaborazione)
       - [3.1.1.6. Bottone genera anteprima](#bottone-genera-anteprima)
-    * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
-      - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
-      - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
-      - [3.1.3.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
-    * [3.1.4. Disegnare un diagramma](#disegnare-diagramma) 
+    * [3.1.2. Interagire con il diagramma](#interagire-con-il-diagramma)
+      - [3.1.2.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
+      - [3.1.2.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
+      - [3.1.2.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
+    * [3.1.3. Disegnare un diagramma](#disegnare-diagramma) 
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
 + [6. Workflow collaborativo](#workflow-collaborativo)
@@ -268,21 +268,21 @@ Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pa
 
 ![](images/CPD-toolbar-diagram-view-new-collaboration-button-civil-servant.png)
 
-Il bottone è visibile solo al responsabile (_owner_) dalla procedura e consente l'avvio di un nuovo [_workflow collaborativo_](#workflow-collaborativo) per la modifica del diagramma.
+Il bottone è visibile solo al responsabile (_owner_) della procedura e consente l'avvio di un nuovo [_workflow collaborativo_](#workflow-collaborativo) per la modifica del diagramma.
 
 #### <a name="bottone-genera-anteprima"></a> 3.1.1.6. Bottone genera anteprima [![][index]](#index)
 
 ![](images/CPD-toolbar-diagram-view-snapshot-button-civil-servant.png)
 
-Il bottone consente in qualsiasi momento al responsabile (_owner_) dalla procedura di generare una nuova “istantanea” del diagramma che sarà utilizzata come anteprima nella [pagina “procedure”](#pagina-procedure).
+Il bottone consente in qualsiasi momento al responsabile (_owner_) della procedura di generare una nuova “istantanea” del diagramma che sarà utilizzata come anteprima nella [pagina “procedure”](#pagina-procedure).
 
 In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
 
-### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
+### <a name="interagire-con-il-diagramma"></a> 3.1.2. Interagire con il diagramma [![][index]](#index)
 
 L’utente può interagire con il diagramma nei modi qua di seguito elencati.
 
-#### <a name="selezione-elemento-diagramma"></a> 3.1.3.1. Selezione di un elemento del diagramma [![][index]](#index)
+#### <a name="selezione-elemento-diagramma"></a> 3.1.2.1. Selezione di un elemento del diagramma [![][index]](#index)
 
 ![](images/CPD-diagram-element-selection.gif)
 
@@ -294,7 +294,7 @@ Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale c
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Inviare o visualizzare suggerimenti](#invio-suggerimento).
 
-#### <a name="utilizzo-qae"></a> 3.1.3.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)<br/>
+#### <a name="utilizzo-qae"></a> 3.1.2.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 ![](images/CPD-QAE-integration.gif)
@@ -304,7 +304,7 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;<br/><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
 2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
-#### <a name="invio-suggerimento"></a> 3.1.3.3. Invio e visualizzazione dei suggerimenti [![][index]](#index)
+#### <a name="invio-suggerimento"></a> 3.1.2.3. Invio e visualizzazione dei suggerimenti [![][index]](#index)
 
 L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
@@ -314,7 +314,7 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    ![](images/CPD-feedback-read.gif)<br/>
    <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
    
-### <a name="disegnare-diagramma"></a> 3.1.4. Disegnare un diagramma [![][index]](#index)
+### <a name="disegnare-diagramma"></a> 3.1.3. Disegnare un diagramma [![][index]](#index)
 
 Il disegno del diagramma avviene con l'avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
