@@ -177,7 +177,7 @@ L’utente ha la possibilità di:
 
 ![](images/CPD-procedures-civil-servant.png)
 
-Nell'anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza di commenti/suggerimenti sulla procedura quando l'icona ![](images/CPD-feedback-info.png) èpresente  
+Nell'anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza di commenti/suggerimenti sulla procedura quando il simbolo ![](images/CPD-feedback-info.png) è presente sopra l'icona dell'Ente Pubblico.  
 
 ## <a name="pagina-procedure-vista-diagramma"></a> 3.1. Vista “diagramma” [![][index]](#index)
 
@@ -404,7 +404,8 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
 
 Il disegno del diagramma avviene con l'avvio di un _workflow collaborativo_. Il _workflow collaborativo_ può essere avviato in due modi:
 
-1. Cliccando sul bottone "Nuovo diagramma" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant) 
+1. Cliccando sul bottone "Nuovo diagramma" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant);
+2. Cliccando sul bottone 
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
