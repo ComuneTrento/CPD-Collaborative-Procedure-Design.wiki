@@ -120,7 +120,7 @@ L’utente _ospite_ può quindi:
 <sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
-## <a name="menu-principale-guest"></a> 2. Menù dell'utente _cittadino_ [![][index]](#index)
+## <a name="menu-principale-citizen"></a> 2. Menù dell'utente _cittadino_ [![][index]](#index)
 
 ![](images/main-menu-logged-in.png) _Menù dell’utente Cittadino_.
 
