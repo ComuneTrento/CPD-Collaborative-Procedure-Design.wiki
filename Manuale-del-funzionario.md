@@ -14,7 +14,7 @@
   -  [2.3 Menù dell'utente _amministratore_](#menu-principale-admin)
 + [3. Pagina “Procedure”](#pagina-procedure)
   - [3.1. Vista “diagramma”](#pagina-procedure-vista-diagramma)
-    * [3.1.1. Barra degli strumenti della vista “diagramma”](#barra-degli-strumenti-della-vista-diagramma)
+    * [3.1.1. Barra degli strumenti della vista “diagramma”](#barra-degli-strumenti-vista-diagramma)
       - [3.1.1.1 Bottoni zoom](#bottoni-zoom)
       - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
@@ -26,15 +26,16 @@
     * [3.1.4. Disegnare un diagramma](#disegnare-diagramma) 
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
-+ [6. Come interpretare il diagramma](#come-interpretare-il-diagramma)
-  - [6.1. Procedura](#doc-procedura)
-  - [6.2. Fase](#doc-fase)
-  - [6.3. Dialogo](#doc-dialogo)
-    * [6.3.1. Connettore](#doc-connettore) 
-    * [6.3.2. Comunicazione](#doc-comunicazione) 
-    * [6.3.3. Scadenza](#doc-scadenza) 
-    * [6.3.4. Decisione](#doc-decisione) 
-    * [6.3.5. Inizio e conclusione](#doc-inizio-conclusione)     
++ [6. Workflow collaborativo](#workflow-collaborativo)
++ [7. Come interpretare il diagramma](#come-interpretare-il-diagramma)
+  - [7.1. Procedura](#doc-procedura)
+  - [7.2. Fase](#doc-fase)
+  - [7.3. Dialogo](#doc-dialogo)
+    * [7.3.1. Connettore](#doc-connettore) 
+    * [7.3.2. Comunicazione](#doc-comunicazione) 
+    * [7.3.3. Scadenza](#doc-scadenza) 
+    * [7.3.4. Decisione](#doc-decisione) 
+    * [7.3.5. Inizio e conclusione](#doc-inizio-conclusione)     
 
 ***
 
@@ -140,9 +141,9 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 * Visualizzare commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Sottomettere nuovi commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
-* Avviare il **workflow collaborativo** per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;<br/>
-<sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di «owner», ovvero di proprietario/responsabile (i ruoli del _workflow collaborativo_ e le rispettive responsabilità al suo interno sono descritti [più avanti](TODO: ruoli)).</sup>
-* Segnalare il completamento del proprio compito all’interno di un _workflow collaborativo_;
+* Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;<br/>
+<sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di «owner», ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](TODO: ruoli)).</sup>
+* Segnalare il completamento del proprio compito all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
 
 ## <a name="menu-principale-admin"></a> 2.3 Menù dell'utente _amministratore_ [![][index]](#index)
@@ -154,11 +155,11 @@ Sopra è mostrato il menù dell’utente che, avendo effettuato il login, è sta
 Oltre a quanto possibile per l’utente _funzionario_, l’utente _amministratore_ può:
 
 * Accedere alla [pagina “Impostazioni”](#pagina-impostazioni);
-* Avviare il _workflow collaborativo_ per la modifica di qualsiasi procedura;
-* Segnalare il completamento di qualsiasi compito attivo all’interno di un _workflow collaborativo_;
-* Modificare la rappresentazione grafica e le informazioni di qualsiasi diagramma (indipendentemente dal _workflow collaborativo_);
+* Avviare il [_workflow collaborativo_](#workflow-collaborativo) per la modifica di qualsiasi procedura;
+* Segnalare il completamento di qualsiasi compito attivo all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
+* Modificare la rappresentazione grafica e le informazioni di qualsiasi diagramma (indipendentemente dal [_workflow collaborativo_](#workflow-collaborativo));
 * Modificare i ruoli “system” e ruoli “action” degli utenti registrati;
-* Modificare i ruoli del _workflow collaborativo_ per ciascuna procedura;
+* Modificare i ruoli del [_workflow collaborativo_](#workflow-collaborativo) per ciascuna procedura;
 * Eliminare una procedura. 
 
 # <a name="pagina-procedure"></a> 3. Pagina “Procedure” [![][index]](#index)
@@ -186,24 +187,24 @@ Nell'anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza di
 
 ## <a name="pagina-procedure-vista-diagramma"></a> 3.1. Vista “diagramma” [![][index]](#index)
 
-La vista “diagramma” consente, in base allo stato di avanzamento del _workflow collaborativo_, di:
+La vista “diagramma” consente, in base allo stato di avanzamento del [_workflow collaborativo_](#workflow-collaborativo), di:
 
 1. Ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma, quando:
-   - La procedura è stata pubblicata, ovvero il _workflow collaborativo_ è terminato con l’approvazione dal parte del responsabile («owner»);
-   - La procedura è in lavorazione (il _workflow collaborativo_ è attivo) ma l'utente non fa parte del gruppo di collaboratori.
-2. Interagire con il _workflow collaborativo_, in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
+   - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile («owner»);
+   - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l'utente non fa parte del gruppo di collaboratori.
+2. Interagire con il [_workflow collaborativo_](#workflow-collaborativo), in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
 
-### <a name="barra-degli-strumenti-della-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
+### <a name="barra-degli-strumenti-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
 
 La barra degli strumenti della vista “diagramma” è così rappresentata all’utente:
 
-![](images/CPD-toolbar-diagram-view-guest.png)
+![](images/CPD-toolbar-diagram-view-civil-servant.png)
 
 La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
 
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-zoom-buttons.png)
+![](images/CPD-toolbar-diagram-view-zoom-buttons-citizen.png)
 
 Al fine di migliorare l’accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo e, più in generale, per migliorare la lettura della procedura, è possibile ingrandire o ridurre la dimensione del diagramma utilizzando i bottoni zoom.
 
@@ -219,7 +220,7 @@ Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di i
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-legend-button.png)
+![](images/CPD-toolbar-diagram-view-legend-button-citizen.png)
 
 In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diagramma), è possibile richiamare a video una legenda che riassume [come interpretare il diagramma](#come-interpretare-il-diagramma).
 
@@ -227,7 +228,7 @@ In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diag
 
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell’immagine [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-fit-button.png)
+![](images/CPD-toolbar-diagram-view-fit-button-citizen.png)
 
 Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccare sul bottone “abilita/disabilita adattamento dell’immagine” per abilitare o disabilitare l’adattamento dell’immagine allo spazio disponibile sullo schermo.
 
@@ -235,11 +236,13 @@ Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccar
 
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-show-properties-button.png)
+![](images/CPD-toolbar-diagram-view-show-properties-button-citizen.png)
 
 Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta) dell’elemento grafico del diagramma attualmente selezionato. Al click su un nuovo elemento grafico del diagramma, il bottone è automaticamente premuto dal sistema così da aprire automaticamente il pannello a ogni nuova selezione.
 
 ![](images/CPD-show-properties.gif)
+
+### <a name="barra-degli-strumenti-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
@@ -279,10 +282,10 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-diagramma"></a> 3.1.4. Disegnare un diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene con l'avvio di un _workflow collaborativo_. Il _workflow collaborativo_ può essere avviato in due modi:
+Il disegno del diagramma avviene con l'avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
 1. Cliccando sul bottone "Nuovo diagramma" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant);
-2. Cliccando sul bottone 
+2. Cliccando sul bottone ![](images/CPD-toolbar-diagram-view-new-collaboration.png) ([nuova collaborazione]()) della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
@@ -306,7 +309,7 @@ La pagina è composta da due “tab”:
    <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l'esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
 
-# <a name="come-interpretare-il-diagramma"></a> 6. Come interpretare il diagramma [![][index]](#index)
+# <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
 Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli elementi principali del diagramma sono:
 
@@ -316,7 +319,7 @@ Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli 
 
 Ogni elemento grafico del diagramma, dalla procedura alla fase, fino al singolo componente del dialogo, possiede delle “proprietà” consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono il “nome” e la “documentazione” dell’elemento. 
 
-## <a name="doc-procedura"></a> 6.1. Procedura [![][index]](#index)
+## <a name="doc-procedura"></a> 7.1. Procedura [![][index]](#index)
 
 La procedura amministrativa è rappresentata da un grande rettangolo con in alto un’etichetta con il nome della procedura e, sotto, il contenuto della procedura. 
 
@@ -328,7 +331,7 @@ Ogni procedura contiene almeno una [fase](#doc-fase):
 * La procedura termina positivamente solo quando l’ultima fase si conclude positivamente;
 * La procedura termina negativamente quando una sua fase si conclude negativamente.
 
-## <a name="doc-fase"></a> 6.2. Fase [![][index]](#index)
+## <a name="doc-fase"></a> 7.2. Fase [![][index]](#index)
 
 Il contenuto della procedura è suddiviso in una o più fasi.
 
@@ -347,7 +350,7 @@ Ad esempio, sotto è rappresentata una procedura di autorizzazione suddivisa in 
 
 ![](images/diagram-phase-example.png) 
 
-## <a name="doc-dialogo"></a> 6.3. Dialogo [![][index]](#index)
+## <a name="doc-dialogo"></a> 7.3. Dialogo [![][index]](#index)
 
 Ogni fase contiene uno o più dialoghi.
 
@@ -363,13 +366,13 @@ Gli elementi grafici che compongono il dialogo sono:
 4. [Decisione](#doc-decisione);
 5. [Inizio e Conclusione](#doc-inizio-conclusione).
 
-### <a name="doc-connettore"></a> 6.3.1. Connettore [![][index]](#index)
+### <a name="doc-connettore"></a> 7.3.1. Connettore [![][index]](#index)
  
 Il connettore è un segmento orientato (freccia) che rappresenta la precedenza temporale tra gli elementi che collega:
 
 ![](images/doc-precedence-arrow.png)
 
-### <a name="doc-comunicazione"></a> 6.3.2. Comunicazione [![][index]](#index)
+### <a name="doc-comunicazione"></a> 7.3.2. Comunicazione [![][index]](#index)
 
 La comunicazione è l’elemento fondamentale del dialogo tra Amministrazione e Cittadino. Rappresenta una “consegna” di informazioni da parte di un soggetto “mittente” a un soggetto “interlocutore”, attraverso uno tra i canali di comunicazione possibili.
 
@@ -410,7 +413,7 @@ I canali di comunicazione sono rappresentati dalle seguenti icone:
 6) ![](images/doc-communication-channel-phone.png) Telefono;
 7) ![](images/doc-communication-channel-payment.png) Pagamento.
 
-### <a name="doc-scadenza"></a> 6.3.3. Scadenza [![][index]](#index)
+### <a name="doc-scadenza"></a> 7.3.3. Scadenza [![][index]](#index)
 
 Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare il comportamento della procedura.
 
@@ -421,13 +424,13 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 1) ![](images/doc-deadline-within.png) entro la scandenza;
 2) ![](images/doc-deadline-over.png) oltre la scandenza.
 
-### <a name="doc-decisione"></a> 6.3.4. Decisione [![][index]](#index)
+### <a name="doc-decisione"></a> 7.3.4. Decisione [![][index]](#index)
 
 ![](images/doc-decision-sample.png)
 
 ![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.
 
-### <a name="doc-inizio-conclusione"></a> 6.3.5. Inizio e conclusione [![][index]](#index)
+### <a name="doc-inizio-conclusione"></a> 7.3.5. Inizio e conclusione [![][index]](#index)
 
 1) ![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
 2) Un dialogo può avere più conclusioni, ciascuna rappresenta una tra le due possibili modalità in cui un dialogo può terminare:
