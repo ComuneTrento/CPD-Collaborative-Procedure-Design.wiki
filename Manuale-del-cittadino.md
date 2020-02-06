@@ -336,7 +336,7 @@ L’utente può selezionare un elemento del diagramma ([Procedura](#doc-procedur
 
 Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale che consente all’utente di effettuare determinate operazioni relative all’elemento del diagramma selezionato. In particolare, l’utente può:
 
-1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) Interagire con il QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
+1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine);<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 2) ![](images/CPD-feedback-send.png) [Inviare un suggerimento](#invio-suggerimento).
 

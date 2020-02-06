@@ -375,7 +375,7 @@ L’utente può selezionare un elemento del diagramma ([Procedura](#doc-procedur
 
 Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale che consente all’utente di effettuare determinate operazioni relative all’elemento del diagramma selezionato. In particolare, l’utente può:
 
-1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) Interagire con il QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
+1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine_);<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Visualizzare o inviare suggerimenti](#invio-suggerimento).
 
@@ -393,7 +393,7 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 
 L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
-1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
+1) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
 ![](images/CPD-feedback-read.gif)
 2) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
 ![](images/CPD-feedback-send.gif)
