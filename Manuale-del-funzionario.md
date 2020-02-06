@@ -26,7 +26,7 @@
     * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
-      - [3.1.3.3. Invio di un suggerimento](#invio-suggerimento)
+      - [3.1.3.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
 
@@ -389,14 +389,14 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;<br/><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
 2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
-#### <a name="invio-suggerimento"></a> 3.1.3.3. Visualizzazione e invio di suggerimenti [![][index]](#index)
+#### <a name="invio-suggerimento"></a> 3.1.3.3. Invio e visualizzazione dei suggerimenti [![][index]](#index)
 
-L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
+L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
-1) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
-![](images/CPD-feedback-read.gif)
-2) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
+1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
 ![](images/CPD-feedback-send.gif)
+2) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
+![](images/CPD-feedback-read.gif)
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
