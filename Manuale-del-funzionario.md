@@ -211,6 +211,8 @@ La barra presenta:
 
 La barra di avanzamento mostra in alto l'elenco dei [ruoli collaborativi](TODO: collab roles) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
 
+![](images/CPD-toolbar-diagram-view-progress-civil-servant.png)
+
 Sono sempre visibili al _funzionario_:
 
 * I [bottoni zoom](#bottoni-zoom);
