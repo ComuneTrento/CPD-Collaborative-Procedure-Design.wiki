@@ -202,9 +202,14 @@ La barra degli strumenti della vista “diagramma” è così rappresentata all�
 
 La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
 
+I [bottoni zoom](#bottoni-zoom), il [bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda), il [bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine) e il [bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta) sono sempre visibili, mentre
+il [bottone nuova collaborazione](#bottone-nuova-collaborazione) e il [bottone genera anteprima](#bottone-genera-anteprima) sono disponibili solo per l'utente _owner_ della procedura.
+
+Inoltre, la barra presenta al _funzionario_ un indicatore di progresso nell'avanzamento del [_workflow collaborativo_](#workflow-collaborativo), con l'elenco dei [TODO: collab roles] da esso ricoperti nel workflow (assenti antrimenti) sopra la barra di progresso e un [menù dei compiti](menu-dei-compiti) che si attiva quando al _funzionario_ è assegnato un compito o è notificato un evento.
+
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-zoom-buttons-citizen.png)
+![](images/CPD-toolbar-diagram-view-zoom-buttons-civil-servant.png)
 
 Al fine di migliorare l’accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo e, più in generale, per migliorare la lettura della procedura, è possibile ingrandire o ridurre la dimensione del diagramma utilizzando i bottoni zoom.
 
@@ -220,7 +225,7 @@ Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di i
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-legend-button-citizen.png)
+![](images/CPD-toolbar-diagram-view-legend-button-civil-servant.png)
 
 In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diagramma), è possibile richiamare a video una legenda che riassume [come interpretare il diagramma](#come-interpretare-il-diagramma).
 
@@ -228,7 +233,7 @@ In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diag
 
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell’immagine [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-fit-button-citizen.png)
+![](images/CPD-toolbar-diagram-view-fit-button-civil-servant.png)
 
 Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccare sul bottone “abilita/disabilita adattamento dell’immagine” per abilitare o disabilitare l’adattamento dell’immagine allo spazio disponibile sullo schermo.
 
@@ -236,13 +241,13 @@ Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccar
 
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-show-properties-button-citizen.png)
+![](images/CPD-toolbar-diagram-view-show-properties-button-civil-servant.png)
 
 Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta) dell’elemento grafico del diagramma attualmente selezionato. Al click su un nuovo elemento grafico del diagramma, il bottone è automaticamente premuto dal sistema così da aprire automaticamente il pannello a ogni nuova selezione.
 
 ![](images/CPD-show-properties.gif)
 
-### <a name="barra-degli-strumenti-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
+
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
