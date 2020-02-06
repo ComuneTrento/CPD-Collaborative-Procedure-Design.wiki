@@ -27,6 +27,7 @@
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
       - [3.1.3.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
+    * []()
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
 
@@ -168,7 +169,7 @@ L’utente ha la possibilità di:
 
 ![](images/CPD-procedures-guest.gif)
 
-Oltre a quanto sopra, l’utente _funzionario_ potrà:
+<a name="pagina-procedure-civil-servant"></a> Oltre a quanto sopra, l’utente _funzionario_ potrà:
  
 * Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](TODO: collab roles), nella colonna destra;<br/>
 <sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
@@ -377,7 +378,7 @@ Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale c
 
 1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine_);<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
-2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Visualizzare o inviare suggerimenti](#invio-suggerimento).
+2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Inviare o visualizzare suggerimenti](#invio-suggerimento).
 
 #### <a name="utilizzo-qae"></a> 3.1.3.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
@@ -397,7 +398,13 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    ![](images/CPD-feedback-send.gif)
 2) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
    ![](images/CPD-feedback-read.gif)<br/>
-   <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati con un simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
+   <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
+   
+### <a name="invio-suggerimento"></a> 3.1.4. Disegnare un diagramma [![][index]](#index)
+
+Il disegno del diagramma avviene con l'avvio di un _workflow collaborativo_. Il _workflow collaborativo_ può essere avviato in due modi:
+
+1. Cliccando sul bottone "Nuovo diagramma" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant) 
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
