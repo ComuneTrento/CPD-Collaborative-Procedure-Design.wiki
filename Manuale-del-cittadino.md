@@ -9,6 +9,8 @@
     * [1.2.1. Nome della pagina](#nome-della-pagina)
     * [1.2.2. Stato della connessione](#stato-della-connessione)
 + [2. Menù principale](#menu-principale)
+  -  [2.1 Menù principale dell'utente _ospite_](#menu-principale-guest)
+  -  [2.2 Menù principale dell'utente _cittadino_](#menu-principale-citizen)
 + [3. Pagina “Procedure”](#pagina-procedure)
   - [3.1. Vista “diagramma”](#pagina-procedure-vista-diagramma)
     * [3.1.1. Barra degli strumenti della vista “diagramma”](#barra-degli-strumenti-della-vista-diagramma)
@@ -104,9 +106,11 @@ In quest’ultimo caso, l’applicazione si sospende ed è visualizzata la segue
 
 # <a name="menu-principale"></a> 2. Menù principale [![][index]](#index)
 
+## <a name="menu-principale-guest"></a> 2. Menù dell'utente _ospite_ [![][index]](#index)
+
 ![](images/main-menu-guest.png) _Menù dell’utente Guest_.
 
-Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell’utente. Sopra è mostrato il menù dell’utente **Guest**, ovvero un semplice visitatore “ospite” del sito.
+Sopra è mostrato il menù dell’utente **Guest**, ovvero un semplice visitatore “ospite” del sito.
 
 L’utente _ospite_ può quindi:
 
@@ -116,9 +120,11 @@ L’utente _ospite_ può quindi:
 <sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
+## <a name="menu-principale-guest"></a> 2. Menù dell'utente _cittadino_ [![][index]](#index)
+
 ![](images/main-menu-logged-in.png) _Menù dell’utente Cittadino_.
 
-Sopra è mostrato il menù dell’utente che, avendo effettuato il login, è stato identificato come **Cittadino** da parte della piattaforma.
+Sopra è mostrato il menù dell’utente che, avendo effettuato il login, è stato identificato come **Cittadino**.
 
 Oltre a quanto possibile per l’utente _ospite_, l’utente _cittadino_ può:
 
@@ -149,13 +155,13 @@ La vista “diagramma” consente di ottenere tutte le informazioni sugli elemen
 
 La barra degli strumenti della vista “diagramma” è così rappresentata all’utente:
 
-![](images/CPD-toolbar-diagram-view.png)
+![](images/CPD-toolbar-diagram-view-guest.png)
 
 La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
 
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-zoom-buttons-guest.png)
+![](images/CPD-toolbar-diagram-view-zoom-buttons.png)
 
 Al fine di migliorare l’accessibilità alla piattaforma da parte di persone con disabilità di tipo visivo e, più in generale, per migliorare la lettura della procedura, è possibile ingrandire o ridurre la dimensione del diagramma utilizzando i bottoni zoom.
 
@@ -173,7 +179,7 @@ Lo zoom del diagramma è altresì supportato attraverso diversi dispositivi di i
 
 #### <a name="bottone-mostra-nascondi-legenda"></a> 3.1.1.2. Bottone mostra/nascondi legenda [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-legend-button-guest.png)
+![](images/CPD-toolbar-diagram-view-legend-button.png)
 
 In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diagramma), è possibile richiamare a video una legenda che riassume [come interpretare il diagramma](#come-interpretare-il-diagramma).
 
@@ -181,7 +187,7 @@ In qualsiasi momento, dalla [vista “diagramma”](#pagina-procedure-vista-diag
 
 #### <a name="bottone-abilita-disabilita-adattamento-dell-immagine"></a> 3.1.1.3. Bottone abilita/disabilita adattamento dell’immagine [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-fit-button-guest.png)
+![](images/CPD-toolbar-diagram-view-fit-button.png)
 
 Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccare sul bottone “abilita/disabilita adattamento dell’immagine” per abilitare o disabilitare l’adattamento dell’immagine allo spazio disponibile sullo schermo.
 
@@ -189,7 +195,7 @@ Per tornare alla vista d’insieme dell’intero diagramma, è possibile cliccar
 
 #### <a name="bottone-mostra-nascondi-proprieta"></a> 3.1.1.4. Bottone mostra/nascondi proprietà [![][index]](#index)
 
-![](images/CPD-toolbar-diagram-view-show-properties-button-guest.png)
+![](images/CPD-toolbar-diagram-view-show-properties-button.png)
 
 Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il pannello delle proprietà dell’elemento grafico del diagramma attualmente selezionato. Al click su un nuovo elemento grafico del diagramma, il bottone è automaticamente premuto dal sistema così da aprire automaticamente il pannello a ogni nuova selezione.
 
@@ -341,12 +347,11 @@ L’utente può interagire con il diagramma nei modi qua di seguito elencati.
 
 L’utente può selezionare un elemento del diagramma ([Procedura](#doc-procedura), [Fase](#doc-fase), [Comunicazione](#doc-comunicazione), [Scadenza](#doc-scadenza), [Decisione](#doc-decisione), [Inizio o Conclusione dialogo](#doc-inizio-conclusione), [Connettore](#doc-connettore)) per ottenere le relative informazioni.
 
-Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale che consente all’utente di effettuare determinate operazioni relativamente all’elemento del diagramma correntemente selezionato. In particolare, l’utente può:
+Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale che consente all’utente di effettuare determinate operazioni relative all’elemento del diagramma selezionato. In particolare, l’utente può:
 
-![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) Interagire con il QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
+1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) Interagire con il QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
-
-![](images/CPD-feedback.png) [Inviare un suggerimento](#invio-suggerimento).
+2) ![](images/CPD-feedback-send.png) [Inviare un suggerimento](#invio-suggerimento).
 
 #### <a name="utilizzo-qae"></a> 3.1.3.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)<br/>
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
@@ -355,23 +360,22 @@ Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale c
 
 La modalità d’interazione è disponibile solo se il CPD è integrato con il componente QAE della piattaforma. In questo caso, sarà possibile accedere all’applicazione QAE per:
 
-![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;<br/><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
-
-![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
+1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;<br/><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
+2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
 #### <a name="invio-suggerimento"></a> 3.1.3.3. Invio di un suggerimento [![][index]](#index)
 
-![](images/CPD-send-feedback.gif)
+L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
 
-L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione dell’Amministrazione al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
+![](images/CPD-feedback-send.gif)
 
-![](images/CPD-feedback.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.
+![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
 ![](images/CPD-profile.png)
 
-L’utente _cittadino_ può accedere alla pagina profilo per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
+L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
