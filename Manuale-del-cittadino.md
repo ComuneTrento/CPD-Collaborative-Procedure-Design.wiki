@@ -64,11 +64,9 @@ Al fine di migliorare l’accessibilità alla piattaforma da parte di persone co
 
 I tre bottoni consentono di:
 
-![](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
-
-![](images/CPD-toolbar-main-font-size-button-default.png) Ripristinare la dimensione originale del carattere;
-
-![](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimensione del carattere.
+1) ![](images/CPD-toolbar-main-font-size-button-down.png) Ridurre la dimensione del carattere;
+2) ![](images/CPD-toolbar-main-font-size-button-default.png) Ripristinare la dimensione originale del carattere;
+3) ![](images/CPD-toolbar-main-font-size-button-up.png) Ingrandire la dimensione del carattere.
 
 ![](images/CPD-font-size.gif)
 
@@ -96,9 +94,8 @@ Indica il nome della pagina correntemente visualizzata.
 
 Indica lo stato della connessione con il server.
 
-![](images/CPD-toolbar-main-network-status-ok.png) Indica che la connessione è avvenuta con successo ed è operativa;
-
-![](images/CPD-toolbar-main-network-status-ko.png) Indica che la connessione al server è interrotta.
+1) ![](images/CPD-toolbar-main-network-status-ok.png) Indica che la connessione è avvenuta con successo ed è operativa;
+2) ![](images/CPD-toolbar-main-network-status-ko.png) Indica che la connessione al server è interrotta.
 
 In quest’ultimo caso, l’applicazione si sospende ed è visualizzata la seguente schermata:
 
@@ -167,11 +164,9 @@ Al fine di migliorare l’accessibilità alla piattaforma da parte di persone co
 
 I tre bottoni consentono di:
 
-![](images/CPD-toolbar-diagram-view-zoom-button-zoom-in.png) Ingrandire la dimensione del diagramma;
-
-![](images/CPD-toolbar-diagram-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
-
-![](images/CPD-toolbar-diagram-view-zoom-button-zoom-out.png) Ridurre la dimensione del diagramma.
+1) ![](images/CPD-toolbar-diagram-view-zoom-button-zoom-in.png) Ingrandire la dimensione del diagramma;
+2) ![](images/CPD-toolbar-diagram-view-zoom-button-zoom-100.png) Ripristinare la dimensione originale del diagramma (100%);
+3) ![](images/CPD-toolbar-diagram-view-zoom-button-zoom-out.png) Ridurre la dimensione del diagramma.
 
 ![](images/CPD-diagram-zoom.gif)
 
@@ -289,29 +284,21 @@ Mittente e Interlocutore sono detti “attori” della comunicazione. Il primo �
 
 Le tre icone semplificano l’individuazione degli attori:
 
-![](images/doc-communication-actor-citizen.png) Cittadino;
-
-![](images/doc-communication-actor-public-body.png) Istituzione “Ente Pubblico”;
-
-![](images/doc-communication-actor-private-body.png) Istituzione “Ente Privato”.
+1) ![](images/doc-communication-actor-citizen.png) Cittadino;
+2) ![](images/doc-communication-actor-public-body.png) Istituzione “Ente Pubblico”;
+3) ![](images/doc-communication-actor-private-body.png) Istituzione “Ente Privato”.
 
 ###### Canali di comunicazione [![][index]](#index)
 
 I canali di comunicazione sono rappresentati dalle seguenti icone:
 
-![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
-
-![](images/doc-communication-channel-email.png) Posta elettronica;
-
-![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
-
-![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
-
-![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
-
-![](images/doc-communication-channel-phone.png) Telefono;
-
-![](images/doc-communication-channel-payment.png) Pagamento.
+1) ![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
+2) ![](images/doc-communication-channel-email.png) Posta elettronica;
+3) ![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
+4) ![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
+5) ![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
+6) ![](images/doc-communication-channel-phone.png) Telefono;
+7) ![](images/doc-communication-channel-payment.png) Pagamento.
 
 ##### <a name="doc-scadenza"></a> 3.1.2.3.3. Scadenza [![][index]](#index)
 
@@ -321,9 +308,8 @@ Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare i
 
 Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è soggetta a scadenza. I percorsi alternativi da seguire dipendono da quando la comunicazione è effettuata:
 
-![](images/doc-deadline-within.png) entro la scandenza;
-
-![](images/doc-deadline-over.png) oltre la scandenza.
+1) ![](images/doc-deadline-within.png) entro la scandenza;
+2) ![](images/doc-deadline-over.png) oltre la scandenza.
 
 ##### <a name="doc-decisione"></a> 3.1.2.3.4. Decisione [![][index]](#index)
 
@@ -331,11 +317,10 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 
 ##### <a name="doc-inizio-conclusione"></a> 3.1.2.3.5. Inizio e conclusione [![][index]](#index)
 
-![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
-
-![](images/doc-end-success.png) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in assenza di altri dialoghi, con la fase successiva;
-
-![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l’intera procedura, non potrà essere terminata positivamente.
+1) ![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
+2) La conclusione di un dialogo rappresenta uno tra i due possibili modi in cui un dialogo può terminare:
+   1. ![](images/doc-end-success.png) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in assenza di altri dialoghi, con la fase successiva;
+   2. ![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l’intera procedura, non potrà essere terminata positivamente.
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
