@@ -289,8 +289,6 @@ Il bottone consente al _funzionario_ incaricato di notificare il completamento d
 
 ![](images/CPD-toolbar-diagram-view-tasks-button.gif)
 
-In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
-
 ### <a name="interagire-con-il-diagramma"></a> 3.1.2. Interagire con il diagramma [![][index]](#index)
 
 L’utente può interagire con il diagramma nei modi qua di seguito elencati.
