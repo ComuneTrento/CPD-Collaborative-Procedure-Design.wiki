@@ -19,6 +19,8 @@
       - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
+      - [3.1.1.5. Bottone nuova collaborazione](#bottone-nuova-collaborazione)
+      - [3.1.1.6. Bottone genera anteprima](#bottone-genera-anteprima)
     * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
@@ -200,12 +202,27 @@ La barra degli strumenti della vista “diagramma” è così rappresentata all�
 
 ![](images/CPD-toolbar-diagram-view-civil-servant.png)
 
-La barra presenta il nome della procedura sulla sinistra e alcuni bottoni interattivi.
+La barra presenta:
+ 
+* Il nome della procedura sulla sinistra;
+* Una barra di progresso nell'avanzamento del [_workflow collaborativo_](#workflow-collaborativo);
+* Alcuni bottoni interattivi.
 
-I [bottoni zoom](#bottoni-zoom), il [bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda), il [bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine) e il [bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta) sono sempre visibili, mentre
-il [bottone nuova collaborazione](#bottone-nuova-collaborazione) e il [bottone genera anteprima](#bottone-genera-anteprima) sono disponibili solo per l'utente _owner_ della procedura.
+La barra di avanzamento mostra in alto l'elenco dei [ruoli collaborativi](TODO: collab roles) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
 
-Inoltre, la barra presenta al _funzionario_ un indicatore di progresso nell'avanzamento del [_workflow collaborativo_](#workflow-collaborativo), con l'elenco dei [TODO: collab roles] da esso ricoperti nel workflow (assenti antrimenti) sopra la barra di progresso e un [menù dei compiti](menu-dei-compiti) che si attiva quando al _funzionario_ è assegnato un compito o è notificato un evento.
+Sono sempre visibili al _funzionario_:
+
+* I [bottoni zoom](#bottoni-zoom);
+* Il [bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda);
+* Il [bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine);
+* Il [bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta).
+ 
+Mentre sono disponibili solo per il _funzionario_ responsabile della procedura (_owner_):
+
+* Il [bottone nuova collaborazione](#bottone-nuova-collaborazione);
+* Il [bottone genera anteprima](#bottone-genera-anteprima).
+
+Inoltre, la barra presenta al _funzionario_ un [menù dei compiti](#menu-dei-compiti) che si attiva quando al _funzionario_ è assegnato un compito o è notificato un evento.
 
 #### <a name="bottoni-zoom"></a> 3.1.1.1. Bottoni zoom [![][index]](#index)
 
@@ -247,7 +264,19 @@ Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pa
 
 ![](images/CPD-show-properties.gif)
 
+#### <a name="bottone-nuova-collaborazione"></a> 3.1.1.5. Bottone nuova collaborazione [![][index]](#index)
 
+![](images/CPD-toolbar-diagram-view-new-collaboration-button-civil-servant.png)
+
+Il bottone è visibile solo al responsabile (_owner_) dalla procedura e consente l'avvio di un nuovo [_workflow collaborativo_](#workflow-collaborativo) per la modifica del diagramma.
+
+#### <a name="bottone-genera-anteprima"></a> 3.1.1.6. Bottone genera anteprima [![][index]](#index)
+
+![](images/CPD-toolbar-diagram-view-snapshot-button-civil-servant.png)
+
+Il bottone consente in qualsiasi momento al responsabile (_owner_) dalla procedura di generare una nuova “istantanea” del diagramma che sarà utilizzata come anteprima nella [pagina “procedure”](#pagina-procedure).
+
+In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
 
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
