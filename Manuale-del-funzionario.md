@@ -9,9 +9,9 @@
     * [1.2.1. Nome della pagina](#nome-della-pagina)
     * [1.2.2. Stato della connessione](#stato-della-connessione)
 + [2. Menù principale](#menu-principale)
-  -  [2.1 Menù dell'utente _ospite_](#menu-principale-guest)
-  -  [2.2 Menù dell'utente _funzionario_](#menu-principale-civil-servant)
-  -  [2.3 Menù dell'utente _amministratore_](#menu-principale-admin)
+  -  [2.1 Menù dell’utente _ospite_](#menu-principale-guest)
+  -  [2.2 Menù dell’utente _funzionario_](#menu-principale-civil-servant)
+  -  [2.3 Menù dell’utente _amministratore_](#menu-principale-admin)
 + [3. Pagina “Procedure”](#pagina-procedure)
   - [3.1. Vista “diagramma”](#pagina-procedure-vista-diagramma)
     * [3.1.1. Barra degli strumenti della vista “diagramma”](#barra-degli-strumenti-vista-diagramma)
@@ -117,7 +117,7 @@ In quest’ultimo caso, l’applicazione si sospende ed è visualizzata la segue
 
 Il menù principale mostra voci diverse a seconda dello stato e dei privilegi dell’utente.
 
-## <a name="menu-principale-guest"></a> 2.1 Menù dell'utente _ospite_ [![][index]](#index)
+## <a name="menu-principale-guest"></a> 2.1 Menù dell’utente _ospite_ [![][index]](#index)
 
 ![](images/main-menu-guest.png) _Menù dell’utente Guest_.
 
@@ -131,7 +131,7 @@ L’utente _ospite_ può quindi:
 <sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
-## <a name="menu-principale-civil-servant"></a> 2.2 Menù dell'utente _funzionario_ [![][index]](#index)
+## <a name="menu-principale-civil-servant"></a> 2.2 Menù dell’utente _funzionario_ [![][index]](#index)
 
 ![](images/main-menu-logged-in.png) _Menù dell’utente Funzionario_.
 
@@ -149,7 +149,7 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 * Segnalare il completamento del proprio compito all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
 
-## <a name="menu-principale-admin"></a> 2.3 Menù dell'utente _amministratore_ [![][index]](#index)
+## <a name="menu-principale-admin"></a> 2.3 Menù dell’utente _amministratore_ [![][index]](#index)
 
 ![](images/main-menu-admin.png) _Menù dell’utente Amministratore_.
 
@@ -186,7 +186,7 @@ L’utente ha la possibilità di:
 
 ![](images/CPD-procedures-civil-servant.png)
 
-Nell'anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza di commenti/suggerimenti sulla procedura quando il simbolo ![](images/CPD-feedback-info.png) è presente sopra l'icona dell'Ente Pubblico.  
+Nell’anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza di commenti/suggerimenti sulla procedura quando il simbolo ![](images/CPD-feedback-info.png) è presente sopra l’icona dell’Ente Pubblico.  
 
 ## <a name="pagina-procedure-vista-diagramma"></a> 3.1. Vista “diagramma” [![][index]](#index)
 
@@ -194,7 +194,7 @@ La vista “diagramma” consente, in base allo stato di avanzamento del [_workf
 
 1. Ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma, quando:
    - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile («owner»);
-   - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l'utente non fa parte del gruppo di collaboratori.
+   - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l’utente non fa parte del gruppo di collaboratori.
 2. Interagire con il [_workflow collaborativo_](#workflow-collaborativo), in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
 
 ### <a name="barra-degli-strumenti-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
@@ -206,10 +206,10 @@ La barra degli strumenti della vista “diagramma” è così rappresentata all�
 La barra presenta:
  
 * Il nome della procedura sulla sinistra;
-* Una barra di progresso nell'avanzamento del [_workflow collaborativo_](#workflow-collaborativo);
+* Una barra di progresso nell’avanzamento del [_workflow collaborativo_](#workflow-collaborativo);
 * Alcuni bottoni interattivi.
 
-La barra di avanzamento mostra in alto l'elenco dei [ruoli collaborativi](TODO: collab roles) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
+La barra di avanzamento mostra in alto l’elenco dei [ruoli collaborativi](TODO: collab roles) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
 
 ![](images/CPD-toolbar-diagram-view-progress-civil-servant.png)
 
@@ -271,7 +271,7 @@ Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pa
 
 ![](images/CPD-toolbar-diagram-view-new-collaboration-button-civil-servant.png)
 
-Il bottone è visibile solo al responsabile (_owner_) della procedura e consente l'avvio di un nuovo [_workflow collaborativo_](#workflow-collaborativo) per la modifica del diagramma.
+Il bottone è visibile solo al responsabile (_owner_) della procedura e consente l’avvio di un nuovo [_workflow collaborativo_](#workflow-collaborativo) per la modifica del diagramma.
 
 #### <a name="bottone-genera-anteprima"></a> 3.1.1.6. Bottone genera anteprima [![][index]](#index)
 
@@ -279,7 +279,7 @@ Il bottone è visibile solo al responsabile (_owner_) della procedura e consente
 
 Il bottone consente in qualsiasi momento al responsabile (_owner_) della procedura di generare una nuova “istantanea” del diagramma che sarà utilizzata come anteprima nella [pagina “procedure”](#pagina-procedure).
 
-In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l'istantanea del nuovo diagramma pubblicato. 
+In ogni caso, al termine di un [_workflow collaborativo_](#workflow-collaborativo) il sistema genera automaticamente l’istantanea del nuovo diagramma pubblicato. 
 
 #### <a name="menu-dei-compiti"></a> 3.1.1.7. Menù dei compiti [![][index]](#index)
 
@@ -327,10 +327,10 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-diagramma"></a> 3.1.3. Disegnare un diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene con l'avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
+Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
-1. Cliccando sul bottone "Nuova procedura" in alto nella colonna destra della [pagina "Procedure"](#pagina-procedure-civil-servant);
-2. Cliccando sul bottone [nuova collaborazione](#bottone-nuova-collaborazione) della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
+1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant);
+2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
@@ -344,14 +344,14 @@ Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, s
 
 ![](images/CPD-settings.png)
 
-L’utente _amministratore_ può accedere alla pagina "Impostazioni" per visualizzare o modificare i ruoli degli utenti e i ruoli delle procedure.
+L’utente _amministratore_ può accedere alla pagina “Impostazioni” per visualizzare o modificare i ruoli degli utenti e i ruoli delle procedure.
 
 La pagina è composta da due “tab”:
 
 1. **Utenti**: da cui è possibile modificare i [ruoli di accesso](TODO: access roles) degli utenti;<br/>
    ![](images/CPD-settings-users.png)
-2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](TODO: collab roles) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l'eliminazione.<br/>
-   <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l'esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
+2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](TODO: collab roles) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.<br/>
+   <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
