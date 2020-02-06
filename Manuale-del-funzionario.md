@@ -19,10 +19,6 @@
       - [3.1.1.2 Bottone mostra/nascondi legenda](#bottone-mostra-nascondi-legenda)
       - [3.1.1.3 Bottone abilita/disabilita adattamento dell’immagine](#bottone-abilita-disabilita-adattamento-dell-immagine)
       - [3.1.1.4 Bottone mostra/nascondi proprietà](#bottone-mostra-nascondi-proprieta)
-    * [3.1.2. Come interpretare il diagramma](#come-interpretare-il-diagramma)
-      - [3.1.2.1. Procedura](#doc-procedura)
-      - [3.1.2.2. Fase](#doc-fase)
-      - [3.1.2.1. Dialogo](#doc-dialogo)
     * [3.1.3. Interagire con il diagramma](#interagire-con-il-diagramma)
       - [3.1.3.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.3.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
@@ -30,6 +26,15 @@
     * [3.1.4. Disegnare un diagramma](#disegnare-diagramma) 
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
++ [6. Come interpretare il diagramma](#come-interpretare-il-diagramma)
+  - [6.1. Procedura](#doc-procedura)
+  - [6.2. Fase](#doc-fase)
+  - [6.3. Dialogo](#doc-dialogo)
+    * [6.3.1. Connettore](#doc-connettore) 
+    * [6.3.2. Comunicazione](#doc-comunicazione) 
+    * [6.3.3. Scadenza](#doc-scadenza) 
+    * [6.3.4. Decisione](#doc-decisione) 
+    * [6.3.5. Inizio e conclusione](#doc-inizio-conclusione)     
 
 ***
 
@@ -236,134 +241,6 @@ Il bottone “mostra/nascondi proprietà” consente di aprire o chiudere il [pa
 
 ![](images/CPD-show-properties.gif)
 
-### <a name="come-interpretare-il-diagramma"></a> 3.1.2. Come interpretare il diagramma [![][index]](#index)
-
-Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli elementi principali del diagramma sono:
-
-1. [Procedura](#doc-procedura);
-2. [Fase](#doc-fase);
-3. [Dialogo](#doc-dialogo).
-
-Ogni elemento grafico del diagramma, dalla procedura alla fase, fino al singolo componente del dialogo, possiede delle “proprietà” consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono il “nome” e la “documentazione” dell’elemento. 
-
-#### <a name="doc-procedura"></a> 3.1.2.1. Procedura [![][index]](#index)
-
-La procedura amministrativa è rappresentata da un grande rettangolo con in alto un’etichetta con il nome della procedura e, sotto, il contenuto della procedura. 
-
-![](images/diagram-procedure.png)
-
-Ogni procedura contiene almeno una [fase](#doc-fase):
-
-* La procedura si avvia con l’attivazione della prima fase;
-* La procedura termina positivamente solo quando l’ultima fase si conclude positivamente;
-* La procedura termina negativamente quando una sua fase si conclude negativamente.
-
-#### <a name="doc-fase"></a> 3.1.2.2. Fase [![][index]](#index)
-
-Il contenuto della procedura è suddiviso in una o più fasi.
-
-![](images/diagram-phase.png)
-
-Ogni fase contiene almeno un [dialogo](#doc-dialogo):
-
-* Una fase si conclude positivamente solo quando tutti i suoi dialoghi si concludono positivamente;
-* Una fase si conclude negativamente quando almeno uno dei suoi dialoghi si conclude negativamente;
-* La prima fase si attiva con l’inizio di uno dei suoi dialoghi;
-* Ciascuna delle fasi successive si attiva solo quando la fase precedente si è conclusa positivamente.
-
-Dal punto di vista grafico, la fase è rappresentata da una freccia piena con la coda a sinistra e la punta a destra. La prima fase è quella più a sinistra (zenza coda) mentre l’ultima fase è quella più a destra (senza punta).   
-
-Ad esempio, sotto è rappresentata una procedura di autorizzazione suddivisa in due fasi: la prima contiene i dialoghi per effettuare la richiesta dell’autorizzazione e la seconda contiene quelli relativi al rilascio dell’autorizzazione.  
-
-![](images/diagram-phase-example.png) 
-
-#### <a name="doc-dialogo"></a> 3.1.2.3. Dialogo [![][index]](#index)
-
-Ogni fase contiene uno o più dialoghi.
-
-![](images/diagram-dialogue.png)
-
-Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un “[inizio di dialogo](#doc-inizio-conclusione)” e una o più “[conclusioni di dialogo](#doc-inizio-conclusione)”.
-
-Gli elementi grafici che compongono il dialogo sono:
-
-1. [Connettore](#doc-connettore)
-2. [Comunicazione](#doc-comunicazione);
-3. [Scadenza](#doc-scadenza);
-4. [Decisione](#doc-decisione);
-5. [Inizio e Conclusione](#doc-inizio-conclusione);
-
-##### <a name="doc-connettore"></a> 3.1.2.3.1. Connettore [![][index]](#index)
- 
-Il connettore è un segmento orientato (freccia) che rappresenta la precedenza temporale tra gli elementi che collega:
-
-![](images/doc-precedence-arrow.png)
-
-##### <a name="doc-comunicazione"></a> 3.1.2.3.2. Comunicazione [![][index]](#index)
-
-La comunicazione è l’elemento fondamentale del dialogo tra Amministrazione e Cittadino. Rappresenta una “consegna” di informazioni da parte di un soggetto “mittente” a un soggetto “interlocutore”, attraverso uno tra i canali di comunicazione possibili.
-
-![](images/doc-communication.png)
-
-Gli elementi che compongono una comunicazione sono:
-
-1. **Mittente**: rappresenta il soggetto che “comunica” le informazioni;
-2. **Interlocutore**: rappresenta il soggetto che riceve le informazioni;
-3. **Oggetto della comunicazione**: rappresenta una descrizione sintetica della comunicazione;
-4. **Canali di comunicazione**: rappresenta i canali di comunicazione alternativi utilizzabili per la comunicazione.
-
-![](images/doc-communication-example.png)
-
-Nell’esempio di comunicazione sopra, il cittadino consegna al Comune la “richiesta di autorizzazione” compilando un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
-
-###### Attori della comunicazione [![][index]](#index)
-
-![](images/doc-communication-actors.png)
-
-Mittente e Interlocutore sono detti “attori” della comunicazione. Il primo è rappresentato a sinistra su sfondo bianco e il secondo a destra su sfondo grigio. Uno dei due attori è sempre il cittadino, mentre l’Istituzione può essere un Ente Pubblico o un Ente Privato. All’Istituzione è affiancato il proprio nome.
-
-Le tre icone semplificano l’individuazione degli attori:
-
-1) ![](images/doc-communication-actor-citizen.png) Cittadino;
-2) ![](images/doc-communication-actor-public-body.png) Istituzione “Ente Pubblico”;
-3) ![](images/doc-communication-actor-private-body.png) Istituzione “Ente Privato”.
-
-###### Canali di comunicazione [![][index]](#index)
-
-I canali di comunicazione sono rappresentati dalle seguenti icone:
-
-1) ![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
-2) ![](images/doc-communication-channel-email.png) Posta elettronica;
-3) ![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
-4) ![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
-5) ![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
-6) ![](images/doc-communication-channel-phone.png) Telefono;
-7) ![](images/doc-communication-channel-payment.png) Pagamento.
-
-##### <a name="doc-scadenza"></a> 3.1.2.3.3. Scadenza [![][index]](#index)
-
-Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare il comportamento della procedura.
-
-![](images/doc-deadline.png)
-
-Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è soggetta a scadenza. I percorsi alternativi da seguire dipendono da quando la comunicazione è effettuata:
-
-1) ![](images/doc-deadline-within.png) entro la scandenza;
-2) ![](images/doc-deadline-over.png) oltre la scandenza.
-
-##### <a name="doc-decisione"></a> 3.1.2.3.4. Decisione [![][index]](#index)
-
-![](images/doc-decision-sample.png)
-
-![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  
-
-##### <a name="doc-inizio-conclusione"></a> 3.1.2.3.5. Inizio e conclusione [![][index]](#index)
-
-1) ![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
-2) Un dialogo può avere più conclusioni, ciascuna rappresenta una tra le due possibili modalità in cui un dialogo può terminare:
-   1. ![](images/doc-end-success.png) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in assenza di altri dialoghi, con la fase successiva;
-   2. ![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l’intera procedura, non potrà essere terminata positivamente.
-
 ### <a name="interagire-con-il-diagramma"></a> 3.1.3. Interagire con il diagramma [![][index]](#index)
 
 L’utente può interagire con il diagramma nei modi qua di seguito elencati.
@@ -428,5 +305,133 @@ La pagina è composta da due “tab”:
 2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](TODO: collab roles) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l'eliminazione.<br/>
    <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l'esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
+
+# <a name="come-interpretare-il-diagramma"></a> 6. Come interpretare il diagramma [![][index]](#index)
+
+Il diagramma è composto da elementi grafici con una semantica ben precisa. Gli elementi principali del diagramma sono:
+
+1. [Procedura](#doc-procedura);
+2. [Fase](#doc-fase);
+3. [Dialogo](#doc-dialogo).
+
+Ogni elemento grafico del diagramma, dalla procedura alla fase, fino al singolo componente del dialogo, possiede delle “proprietà” consultabili attraverso il [pannello delle proprietà](#bottone-mostra-nascondi-proprieta). Le proprietà più comuni sono il “nome” e la “documentazione” dell’elemento. 
+
+## <a name="doc-procedura"></a> 6.1. Procedura [![][index]](#index)
+
+La procedura amministrativa è rappresentata da un grande rettangolo con in alto un’etichetta con il nome della procedura e, sotto, il contenuto della procedura. 
+
+![](images/diagram-procedure.png)
+
+Ogni procedura contiene almeno una [fase](#doc-fase):
+
+* La procedura si avvia con l’attivazione della prima fase;
+* La procedura termina positivamente solo quando l’ultima fase si conclude positivamente;
+* La procedura termina negativamente quando una sua fase si conclude negativamente.
+
+## <a name="doc-fase"></a> 6.2. Fase [![][index]](#index)
+
+Il contenuto della procedura è suddiviso in una o più fasi.
+
+![](images/diagram-phase.png)
+
+Ogni fase contiene almeno un [dialogo](#doc-dialogo):
+
+* Una fase si conclude positivamente solo quando tutti i suoi dialoghi si concludono positivamente;
+* Una fase si conclude negativamente quando almeno uno dei suoi dialoghi si conclude negativamente;
+* La prima fase si attiva con l’inizio di uno dei suoi dialoghi;
+* Ciascuna delle fasi successive si attiva solo quando la fase precedente si è conclusa positivamente.
+
+Dal punto di vista grafico, la fase è rappresentata da una freccia piena con la coda a sinistra e la punta a destra. La prima fase è quella più a sinistra (zenza coda) mentre l’ultima fase è quella più a destra (senza punta).   
+
+Ad esempio, sotto è rappresentata una procedura di autorizzazione suddivisa in due fasi: la prima contiene i dialoghi per effettuare la richiesta dell’autorizzazione e la seconda contiene quelli relativi al rilascio dell’autorizzazione.  
+
+![](images/diagram-phase-example.png) 
+
+## <a name="doc-dialogo"></a> 6.3. Dialogo [![][index]](#index)
+
+Ogni fase contiene uno o più dialoghi.
+
+![](images/diagram-dialogue.png)
+
+Un dialogo è la sequenza di una o più [comunicazioni](#doc-comunicazione) collegate senza interruzioni tramite [connettori](#doc-connettore) (frecce) tra un “[inizio di dialogo](#doc-inizio-conclusione)” e una o più “[conclusioni di dialogo](#doc-inizio-conclusione)”.
+
+Gli elementi grafici che compongono il dialogo sono:
+
+1. [Connettore](#doc-connettore)
+2. [Comunicazione](#doc-comunicazione);
+3. [Scadenza](#doc-scadenza);
+4. [Decisione](#doc-decisione);
+5. [Inizio e Conclusione](#doc-inizio-conclusione).
+
+### <a name="doc-connettore"></a> 6.3.1. Connettore [![][index]](#index)
+ 
+Il connettore è un segmento orientato (freccia) che rappresenta la precedenza temporale tra gli elementi che collega:
+
+![](images/doc-precedence-arrow.png)
+
+### <a name="doc-comunicazione"></a> 6.3.2. Comunicazione [![][index]](#index)
+
+La comunicazione è l’elemento fondamentale del dialogo tra Amministrazione e Cittadino. Rappresenta una “consegna” di informazioni da parte di un soggetto “mittente” a un soggetto “interlocutore”, attraverso uno tra i canali di comunicazione possibili.
+
+![](images/doc-communication.png)
+
+Gli elementi che compongono una comunicazione sono:
+
+1. **Mittente**: rappresenta il soggetto che “comunica” le informazioni;
+2. **Interlocutore**: rappresenta il soggetto che riceve le informazioni;
+3. **Oggetto della comunicazione**: rappresenta una descrizione sintetica della comunicazione;
+4. **Canali di comunicazione**: rappresenta i canali di comunicazione alternativi utilizzabili per la comunicazione.
+
+![](images/doc-communication-example.png)
+
+Nell’esempio di comunicazione sopra, il cittadino consegna al Comune la “richiesta di autorizzazione” compilando un modulo web o recandosi fisicamente presso gli uffici del Comune. Più avanti sono descritti i significati di ciascuna icona.
+
+#### Attori della comunicazione [![][index]](#index)
+
+![](images/doc-communication-actors.png)
+
+Mittente e Interlocutore sono detti “attori” della comunicazione. Il primo è rappresentato a sinistra su sfondo bianco e il secondo a destra su sfondo grigio. Uno dei due attori è sempre il cittadino, mentre l’Istituzione può essere un Ente Pubblico o un Ente Privato. All’Istituzione è affiancato il proprio nome.
+
+Le tre icone semplificano l’individuazione degli attori:
+
+1) ![](images/doc-communication-actor-citizen.png) Cittadino;
+2) ![](images/doc-communication-actor-public-body.png) Istituzione “Ente Pubblico”;
+3) ![](images/doc-communication-actor-private-body.png) Istituzione “Ente Privato”.
+
+#### Canali di comunicazione [![][index]](#index)
+
+I canali di comunicazione sono rappresentati dalle seguenti icone:
+
+1) ![](images/doc-communication-channel-electronic-form.png) Modulo elettronico;
+2) ![](images/doc-communication-channel-email.png) Posta elettronica;
+3) ![](images/doc-communication-channel-face-to-face.png) Faccia a faccia;
+4) ![](images/doc-communication-channel-ordinary-mail.png) Posta ordinaria;
+5) ![](images/doc-communication-channel-registered-mail.png) Posta raccomandata;
+6) ![](images/doc-communication-channel-phone.png) Telefono;
+7) ![](images/doc-communication-channel-payment.png) Pagamento.
+
+### <a name="doc-scadenza"></a> 6.3.3. Scadenza [![][index]](#index)
+
+Una comunicazione può avere una scadenza, superata la quale potrebbe cambiare il comportamento della procedura.
+
+![](images/doc-deadline.png)
+
+Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è soggetta a scadenza. I percorsi alternativi da seguire dipendono da quando la comunicazione è effettuata:
+
+1) ![](images/doc-deadline-within.png) entro la scandenza;
+2) ![](images/doc-deadline-over.png) oltre la scandenza.
+
+### <a name="doc-decisione"></a> 6.3.4. Decisione [![][index]](#index)
+
+![](images/doc-decision-sample.png)
+
+![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.
+
+### <a name="doc-inizio-conclusione"></a> 6.3.5. Inizio e conclusione [![][index]](#index)
+
+1) ![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
+2) Un dialogo può avere più conclusioni, ciascuna rappresenta una tra le due possibili modalità in cui un dialogo può terminare:
+   1. ![](images/doc-end-success.png) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in assenza di altri dialoghi, con la fase successiva;
+   2. ![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l’intera procedura, non potrà essere terminata positivamente.
 
 [index]: images/go-to-top.png "torna all’indice"
