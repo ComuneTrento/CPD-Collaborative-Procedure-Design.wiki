@@ -374,40 +374,48 @@ Il processo di redazione del diagramma e sua pubblicazione è regolato dal _work
 
 ![](images/CPD-collaboration-workflow.svg)
 
-## <a name="workflow-collaborativo-step-0"></a> 6.1. Step ZERO - Avvio del workflow collaborativo (_owner_) [![][index]](#index)
+## <a name="ruoli-collaborativi"></a> 6.1. Ruoli collaborativi [![][index]](#index)
+
+Il _workflow collaborativo_ prevede tre ruoli:
+
+1. **Owner**: è la posizione responsabile della procedura ed ha due compiti fondamentali:
+   1) Avviare un nuovo _workflow collaborativo_ così come descritto nello [step ZERO](#workflow-collaborativo-step-0);
+   2) Approvare il disegno della procedura, concludendo così il _workflow collaborativo_ nello [step QUATTRO](#workflow-collaborativo-step-4).
+2. **Reviewer**: è la posizione responsabile dei requisiti della procedura, di solito un esperto di processi, che coordina e supervisiona il disegno del diagramma ed ha due compiti fondamentali:
+   1) Definire i requisiti della procedura per chi si occuperà del disegno nello [step UNO](#workflow-collaborativo-step-1);
+   2) Revisionare e validare il nuovo disegno nello [step TRE](#workflow-collaborativo-step-3).
+3. **Editor**: è la posiizone che materialmente si occuperà del [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
+
+I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all'utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell'_editor_.
+
+Quando le posizioni _owner_ e _reviewer_ sono occupate dalla medesima persona, lo [step TRE](#workflow-collaborativo-step-3) è bypassato. 
+
+## <a name="workflow-collaborativo-step-0"></a> 6.2. Step ZERO - Avvio del workflow collaborativo (responsabile: _owner_) [![][index]](#index)
 
 Il _workflow collaborativo_ può essere avviato solo dall'_owner_ in uno dei due modi seguenti:
 
 1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
 2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma preesistente.
 
-Solo nel primo caso (nuovo diagramma), sarà presentato all'_owner_ un modulo ove inserire (facoltativamente) le informazioni principali del nuovo diagramma compresi gli ID degli utenti _reviewer_ e _editor_:
+Solo nel primo caso (nuovo diagramma), sarà presentato all'_owner_ un modulo ove inserire (facoltativamente) le informazioni principali del nuovo diagramma, compresi gli ID degli utenti _reviewer_ e _editor_:
 
 ![](images/CPD-collaboration-workflow-0_new.png)
 
-Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-collaborativo-step-1) (“Definizione requisiti della Procedura” di responsabilità del _reviewer_).
+Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-collaborativo-step-1).
 
 Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
 
-## <a name="workflow-collaborativo-step-1"></a> 6.1. Step UNO - Definizione requisiti della Procedura (_reviewer_) [![][index]](#index)
+## <a name="workflow-collaborativo-step-1"></a> 6.3. Step UNO - Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-1_requirements.png)
 
-A questo punto, facendo riferimento al [_workflow collaborativo_](#workflow-collaborativo), il compito del _reviewer_ è quello di 
+Definiti condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
-## <a name="ruoli-collaborativi"></a> 6.1. Ruoli collaborativi [![][index]](#index)
+## <a name="workflow-collaborativo-step-1"></a> 6.4. Step DUE - Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
-Il _workflow collaborativo_ prevede tre ruoli:
+![](images/CPD-collaboration-workflow-2_drawing.png)
 
-1. **Owner**: è la posizione responsabile della procedura ed ha due compiti fondamentali:
-   1) Avviare un nuovo _workflow collaborativo_ così come descritto in [3.1.3. Disegnare un diagramma](#disegnare-il-diagramma);
-   2) Approvare il disegno della procedura, concludendo così il _workflow collaborativo_.
-2. **Reviewer**: è la posizione responsabile dei requisiti della procedura, di solito un esperto di processi, che coordina e supervisiona il disegno del diagramma ed ha due compiti fondamentali:
-   1) Definire i requisiti della procedura per chi si occuperà del disegno;
-   2) Revisionare e validare il nuovo disegno.
-3. **Editor**: è la posiizone che materialmente si occuperà del [disegno del diagramma](#disegnare-il-diagramma).
-
-I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all'utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell'_editor_.
+Definiti condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
