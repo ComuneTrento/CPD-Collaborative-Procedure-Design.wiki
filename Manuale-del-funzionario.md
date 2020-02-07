@@ -131,7 +131,7 @@ L’utente _ospite_ può quindi:
 * Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
 
   ><sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
-  
+  >
   ><sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
   
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
@@ -147,13 +147,13 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 * Accedere alla [pagina “Profilo”](#pagina-profilo);
 * Sottomettere domande relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
 
-  <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+  ><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 * Visualizzare commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Sottomettere nuovi commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;
 
-  <sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
+  ><sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
 
 * Segnalare il completamento del proprio compito all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
@@ -191,7 +191,7 @@ L’utente ha la possibilità di:
  
 * Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](#ruoli-collaborativi), nella colonna destra;
 
-  <sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
+  ><sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
 
 * Creare una nuova procedura come “responsabile” (_owner_), cliccando sul bottone “Nuova procedura” in alto sulla colonna destra.
 
@@ -314,13 +314,13 @@ Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale c
 
 1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine_);
 
-   <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+   ><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Inviare o visualizzare suggerimenti](#invio-suggerimento).
 
 #### <a name="utilizzo-qae"></a> 3.1.2.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)
 
-<sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 ![](images/CPD-QAE-integration.gif)
 
@@ -328,7 +328,7 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 
 1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;
 
-   <sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
+   ><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
 
 2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
@@ -344,7 +344,7 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
 
    ![](images/CPD-feedback-read.gif)
 
-   <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
+   ><sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
@@ -376,10 +376,10 @@ La pagina è composta da due “tab”:
 
 2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](#ruoli-collaborativi) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.
 
-   <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup>
+   ><sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup>
 
    ![](images/CPD-settings-collaborations.png)
-   
+
 # <a name="ruoli-di-accesso"></a> 5.1. Ruoli di accesso [![][index]](#index)
 
 Il sistema prevede due ruoli di accesso:
