@@ -26,10 +26,12 @@
       - [3.1.2.1. Selezione di un elemento del diagramma](#selezione-elemento-diagramma)
       - [3.1.2.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
       - [3.1.2.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
-    * [3.1.3. Disegnare un diagramma](#disegnare-diagramma) 
+    * [3.1.3. Disegnare il diagramma](#disegnare-il-diagramma) 
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
+  - [5.1. Ruoli di accesso](#ruoli-di-accesso)
 + [6. Workflow collaborativo](#workflow-collaborativo)
+  - [6.1. Ruoli collaborativi](#ruoli-collaborativi)
 + [7. Come interpretare il diagramma](#come-interpretare-il-diagramma)
   - [7.1. Procedura](#doc-procedura)
   - [7.2. Fase](#doc-fase)
@@ -145,7 +147,7 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 * Visualizzare commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Sottomettere nuovi commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;<br/>
-<sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di «owner», ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](TODO: ruoli)).</sup>
+<sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
 * Segnalare il completamento del proprio compito all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
 
@@ -180,9 +182,9 @@ L’utente ha la possibilità di:
 
 <a name="pagina-procedure-civil-servant"></a> Oltre a quanto sopra, l’utente _funzionario_ potrà:
  
-* Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](TODO: collab roles), nella colonna destra;<br/>
+* Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](#ruoli-collaborativi), nella colonna destra;<br/>
 <sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
-* Creare una nuova procedura come “responsabile” (_owner»), cliccando sul bottone “Nuova procedura” in alto sulla colonna destra.
+* Creare una nuova procedura come “responsabile” (_owner_), cliccando sul bottone “Nuova procedura” in alto sulla colonna destra.
 
 ![](images/CPD-procedures-civil-servant.png)
 
@@ -193,7 +195,7 @@ Nell’anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza 
 La vista “diagramma” consente, in base allo stato di avanzamento del [_workflow collaborativo_](#workflow-collaborativo), di:
 
 1. Ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma, quando:
-   - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile («owner»);
+   - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile (_owner_);
    - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l’utente non fa parte del gruppo di collaboratori.
 2. Interagire con il [_workflow collaborativo_](#workflow-collaborativo), in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
 
@@ -209,7 +211,7 @@ La barra presenta:
 * Una barra di progresso nell’avanzamento del [_workflow collaborativo_](#workflow-collaborativo);
 * Alcuni bottoni interattivi.
 
-La barra di avanzamento mostra in alto l’elenco dei [ruoli collaborativi](TODO: collab roles) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
+La barra di avanzamento mostra in alto l’elenco dei [ruoli collaborativi](#ruoli-collaborativi) assegnati al funzionario per la procedura aperta. Se nessun ruolo è ricoperto dal _funzionario_ sarà visualizzata solo la barra di avanzamento.
 
 ![](images/CPD-toolbar-diagram-view-progress-civil-servant.png)
 
@@ -325,7 +327,7 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    ![](images/CPD-feedback-read.gif)<br/>
    <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
    
-### <a name="disegnare-diagramma"></a> 3.1.3. Disegnare un diagramma [![][index]](#index)
+### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
 Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
@@ -348,17 +350,42 @@ L’utente _amministratore_ può accedere alla pagina “Impostazioni” per vis
 
 La pagina è composta da due “tab”:
 
-1. **Utenti**: da cui è possibile modificare i [ruoli di accesso](TODO: access roles) degli utenti;<br/>
+1. **Utenti**: da cui è possibile modificare i [ruoli di accesso](#ruoli-di-accesso) degli utenti;<br/>
    ![](images/CPD-settings-users.png)
-2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](TODO: collab roles) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.<br/>
+2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](#ruoli-collaborativi) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.<br/>
    <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
+   
+# <a name="ruoli-di-accesso"></a> 5.1. Ruoli di accesso [![][index]](#index)
+
+Il sistema prevede due ruoli di accesso, ciascuno con due possibili valori:
+
+1. **system role**: è il ruolo di sistema e può avere i seguenti valori:
+   1) **User** _(default)_: indica un normale utente del sistema ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
+   2) **Administrator**: indica un utente _amministratore_ del sistema.
+2. **action role**: è il ruolo che definisce le capacità operative dell'utente e può avere i seguenti valori:
+  1) **Citizen** _(default)_: individua l'utente come _cittadino_ ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
+  2) **Civil servant**: individua l'utente _funzionario_.
 
 # <a name="workflow-collaborativo"></a> 6. Workflow collaborativo [![][index]](#index)
 
 Il processo di redazione del diagramma e sua pubblicazione è regolato dal _workflow collaborativo_ rappresentato sotto con notazione BPMN.
 
 ![](images/CPD-collaboration-workflow.svg)
+
+## <a name="ruoli-collaborativi"></a> 6.1. Ruoli collaborativi [![][index]](#index)
+
+Il _workflow collaborativo_ prevede tre ruoli:
+
+1. **Owner**: è la posizione responsabile della procedura ed ha due compiti fondamentali:
+  1) Avviare un nuovo _workflow collaborativo_ così come descritto in [3.1.3. Disegnare un diagramma](#disegnare-il-diagramma);
+  2) Approvare il disegno della procedura, concludendo così il _workflow collaborativo_.
+2. **Reviewer**: è la posizione responsabile dei requisiti della procedura, di solito un esperto di processi, che coordina e supervisiona il disegno del diagramma ed ha due compiti fondamentali:
+  1) Definire i requisiti della procedura per chi si occuperà del disegno;
+  2) Revisionare e validare il nuovo disegno.
+3. **Editor**: è la posiizone che materialmente si occuperà del [disegno del diagramma](#disegnare-il-diagramma).
+
+I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all'utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell'_editor_.
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
