@@ -319,7 +319,7 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 
 #### <a name="invio-suggerimento"></a> 3.1.2.3. Invio e visualizzazione dei suggerimenti [![][index]](#index)
 
-L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione del responsabile al fine di migliorare la procedura o correggere eventuali inesattezze o errori.
+L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione dei responsabili al fine di migliorare la procedura o correggere eventuali inesattezze o errori:
 
 1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
    ![](images/CPD-feedback-send.gif)
@@ -329,10 +329,10 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
+Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il _workflow collaborativo_ può essere avviato in due modi:
 
 1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
-2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma già presente.
+2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma preesistente.
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
