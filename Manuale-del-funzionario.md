@@ -428,9 +428,9 @@ Solo nel primo caso (nuovo diagramma), sarà presentato all'_owner_ un modulo ov
 
 ![](images/CPD-collaboration-workflow-0_new.png)
 
-Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-collaborativo-step-1).
+Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](#workflow-collaborativo-step-1).
 
-Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
+Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](#workflow-collaborativo-step-1).
 
 <a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
