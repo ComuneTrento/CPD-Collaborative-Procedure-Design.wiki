@@ -390,7 +390,11 @@ I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indisti
 
 Quando le posizioni _owner_ e _reviewer_ sono occupate dalla medesima persona, lo [step TRE](#workflow-collaborativo-step-3) è bypassato. 
 
-## <a name="workflow-collaborativo-step-0"></a> 6.2. Step ZERO - Avvio del workflow collaborativo (responsabile: _owner_) [![][index]](#index)
+## <a name="workflow-collaborativo-step-1"></a> 6.2. Step e responsabilità nel _workflow collaborativo_  [![][index]](#index)
+
+Sono qui di seguito elencati i cinque step (da zero a quattro) che compongono il _workflow collaborativo_ e le relative responsabilità: 
+
+* ### <a name="workflow-collaborativo-step-0"></a> step ZERO: Avvio del workflow collaborativo<br/>(responsabile: _owner_) [![][index]](#index)
 
 Il _workflow collaborativo_ può essere avviato solo dall'_owner_ in uno dei due modi seguenti:
 
@@ -405,17 +409,23 @@ Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-co
 
 Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
 
-## <a name="workflow-collaborativo-step-1"></a> 6.3. Step UNO - Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
+* ### <a name="workflow-collaborativo-step-1"></a> step UNO: Definizione dei requisiti della Procedura<br/>(responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-1_requirements.png)
 
-Definiti condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
+Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
-## <a name="workflow-collaborativo-step-1"></a> 6.4. Step DUE - Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
+* ### <a name="workflow-collaborativo-step-2"></a> step DUE: Modellazione della procedura (responsabile: _editor_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-2_drawing.png)
 
-Definiti condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
+L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
+
+* ### <a name="workflow-collaborativo-step-3"></a> step TRE: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+
+![](images/CPD-collaboration-workflow-3_validation.png)
+
+L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step QUATTRO](#workflow-collaborativo-step-3).
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
