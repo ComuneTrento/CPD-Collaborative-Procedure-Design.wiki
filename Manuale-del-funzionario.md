@@ -32,6 +32,7 @@
   - [5.1. Ruoli di accesso](#ruoli-di-accesso)
 + [6. Workflow collaborativo](#workflow-collaborativo)
   - [6.1. Ruoli collaborativi](#ruoli-collaborativi)
+  - [6.2. Step e responsabilità nel _workflow collaborativo_](#step-workflow-collaborativo) 
 + [7. Come interpretare il diagramma](#come-interpretare-il-diagramma)
   - [7.1. Procedura](#doc-procedura)
   - [7.2. Fase](#doc-fase)
@@ -413,7 +414,7 @@ I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indisti
 
 Quando le posizioni _owner_ e _reviewer_ sono occupate dalla medesima persona, lo [step TRE](#workflow-collaborativo-step-3) è bypassato. 
 
-## <a name="workflow-collaborativo-step-1"></a> 6.2. Step e responsabilità nel _workflow collaborativo_  [![][index]](#index)
+## <a name="step-workflow-collaborativo"></a> 6.2. Step e responsabilità nel _workflow collaborativo_  [![][index]](#index)
 
 Sono qui di seguito elencati i cinque step (da zero a quattro) che compongono il _workflow collaborativo_ e le relative responsabilità: 
 
