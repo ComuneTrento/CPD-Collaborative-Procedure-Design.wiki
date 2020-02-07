@@ -444,7 +444,7 @@ Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Confer
 
 L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
 
-<a name="workflow-collaborativo-step-3"></a> **step TRE**: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+<a name="workflow-collaborativo-step-3"></a> **step TRE**: Validazione della procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ><sup>ℹ️ se _reviewer_ e _owner_ sono la stessa persona, questo step è bypassato, e si va direttamente allo [step QUATTRO](#workflow-collaborativo-step-4).</sup>
 
@@ -455,11 +455,11 @@ Il _reviewer_ riceve il diesgno della procedura dall'_editor_ e ne analizza la c
 1. Cliccare sul bottone “Accetta”, accettando il disegno realizzato, e procedere così allo [step QUATTRO](#workflow-collaborativo-step-4);
 2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno all'_editor_ per ulteriori modifiche, e riprendere così dallo [step DUE](#workflow-collaborativo-step-2);
 
-<a name="workflow-collaborativo-step-4"></a> **step QUATTRO**: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+<a name="workflow-collaborativo-step-4"></a> **step QUATTRO**: Approvazione della procedura (responsabile: _owner_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-4_approval.png)
 
-L'_owner_ riceve il diagramma dal _reviewer_ (o direttamente dall'_editor_ se l'_owner_ è anche il _reviewer_) per l'approvazione finale del disegno. Egli può:
+L'_owner_ riceve il diagramma dal _reviewer_ (o direttamente dall'_editor_ se l'_owner_ è anche il _owner_) per l'approvazione finale del disegno. Egli può:
 
 1. Cliccare sul bottone “Finalizza”, accettando il disegno realizzato, e procedere così alla conclusione del _workflow collaborativo_ con la pubblicazione della procedura;
 2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno al _reviewer_ (o direttamente all'_editor_ se l'_owner_ è anche il _reviewer_) per ulteriori chiarimenti o modifiche, e riprendere così dallo [step TRE](#workflow-collaborativo-step-3) (o dallo [step DUE](#workflow-collaborativo-step-2) se l'_owner_ è anche il _reviewer_);
