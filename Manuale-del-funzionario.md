@@ -128,9 +128,9 @@ Sopra è mostrato il menù dell’utente **Guest**, ovvero un semplice visitator
 L’utente _ospite_ può quindi:
 
 * Accedere alla [pagina “Procedure”](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
-* Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
-<sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup><br/>
-<sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
+* Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
+  <sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+  <sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
 ## <a name="menu-principale-civil-servant"></a> 2.2 Menù dell’utente _funzionario_ [![][index]](#index)
@@ -142,12 +142,12 @@ Sopra è mostrato il menù dell’utente che, avendo effettuato il login, è sta
 Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 
 * Accedere alla [pagina “Profilo”](#pagina-profilo);
-* Sottomettere domande relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));<br/>
-<sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+* Sottomettere domande relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
+  <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 * Visualizzare commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Sottomettere nuovi commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
-* Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;<br/>
-<sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
+* Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;
+  <sup>️ℹ️ con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
 * Segnalare il completamento del proprio compito all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
 
@@ -182,8 +182,8 @@ L’utente ha la possibilità di:
 
 <a name="pagina-procedure-civil-servant"></a> Oltre a quanto sopra, l’utente _funzionario_ potrà:
  
-* Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](#ruoli-collaborativi), nella colonna destra;<br/>
-<sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
+* Visualizzare le properie procedure, ovvero le procedure che lo vedono coinvolto con almeno uno dei [ruoli collaborativi](#ruoli-collaborativi), nella colonna destra;
+  <sup>️ℹ️ qualora l’utente _funzionario_ non abbia _ruoli collaborativi_ in alcuna delle procedure sarà mostrato l’elenco delle ultime 10 pocedure pubblicate.</sup>
 * Creare una nuova procedura come “responsabile” (_owner_), cliccando sul bottone “Nuova procedura” in alto sulla colonna destra.
 
 ![](images/CPD-procedures-civil-servant.png)
@@ -303,28 +303,29 @@ L’utente può selezionare un elemento del diagramma ([Procedura](#doc-procedur
 
 Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale che consente all’utente di effettuare determinate operazioni relative all’elemento del diagramma selezionato. In particolare, l’utente può:
 
-1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine_);<br/>
-<sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine_);
+   <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 2) ![](images/CPD-feedback-read.png)![](images/CPD-feedback-send.png) [Inviare o visualizzare suggerimenti](#invio-suggerimento).
 
-#### <a name="utilizzo-qae"></a> 3.1.2.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)<br/>
+#### <a name="utilizzo-qae"></a> 3.1.2.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)
 <sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 ![](images/CPD-QAE-integration.gif)
 
 La modalità d’interazione è disponibile solo se il CPD è integrato con il componente QAE della piattaforma. In questo caso, sarà possibile accedere all’applicazione QAE per:
 
-1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;<br/><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
+1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;
+   <sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
 2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
 #### <a name="invio-suggerimento"></a> 3.1.2.3. Invio e visualizzazione dei suggerimenti [![][index]](#index)
 
 L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei suggerimenti all’attenzione dei responsabili al fine di migliorare la procedura o correggere eventuali inesattezze o errori:
 
-1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.<br/>
+1) ![](images/CPD-feedback-send.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra che permetterà l’inserimento e l’invio del suggerimento.
    ![](images/CPD-feedback-send.gif)
-2) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;<br/>
-   ![](images/CPD-feedback-read.gif)<br/>
+2) ![](images/CPD-feedback-read.png) Cliccando sul bottone del “pad” contestuale si aprirà una finestra contenente tutti i suggerimenti inseriti;
+   ![](images/CPD-feedback-read.gif)
    <sup>️ℹ️ gli elementi che presentano suggerimenti sono evidenziati dal simbolo ![](images/CPD-feedback-info.png) posto in alto.</sup>
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
@@ -351,10 +352,10 @@ L’utente _amministratore_ può accedere alla pagina “Impostazioni” per vis
 
 La pagina è composta da due “tab”:
 
-1. **Utenti**: da cui è possibile modificare i [ruoli di accesso](#ruoli-di-accesso) degli utenti;<br/>
+1. **Utenti**: da cui è possibile modificare i [ruoli di accesso](#ruoli-di-accesso) degli utenti;
    ![](images/CPD-settings-users.png)
-2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](#ruoli-collaborativi) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.<br/>
-   <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
+2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](#ruoli-collaborativi) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.
+   <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup>
    ![](images/CPD-settings-collaborations.png)
    
 # <a name="ruoli-di-accesso"></a> 5.1. Ruoli di accesso [![][index]](#index)
@@ -394,7 +395,7 @@ Quando le posizioni _owner_ e _reviewer_ sono occupate dalla medesima persona, l
 
 Sono qui di seguito elencati i cinque step (da zero a quattro) che compongono il _workflow collaborativo_ e le relative responsabilità: 
 
-### <a name="workflow-collaborativo-step-0"></a> **step ZERO**: Avvio del workflow collaborativo<br/>(responsabile: _owner_) [![][index]](#index)
+<a name="workflow-collaborativo-step-0"></a> **step ZERO**: Avvio del workflow collaborativo (responsabile: _owner_) [![][index]](#index)
 
 Il _workflow collaborativo_ può essere avviato solo dall'_owner_ in uno dei due modi seguenti:
 
@@ -409,7 +410,7 @@ Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-co
 
 Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
 
-### <a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura<br/>(responsabile: _reviewer_) [![][index]](#index)
+### <a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-1_requirements.png)
 
@@ -421,7 +422,7 @@ Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Confer
 
 L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
 
-### <a name="workflow-collaborativo-step-3"></a> **step TRE**: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+### <a name="workflow-collaborativo-step-3"></a> step TRE ####: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-3_validation.png)
 
