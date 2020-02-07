@@ -361,11 +361,11 @@ La pagina è composta da due “tab”:
 Il sistema prevede due ruoli di accesso, ciascuno con due possibili valori:
 
 1. **system role**: è il ruolo di sistema e può avere i seguenti valori:
-   1) **User** _(default)_: indica un normale utente del sistema ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
+   1) **User** (_default_): indica un normale utente del sistema ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
    2) **Administrator**: indica un utente _amministratore_ del sistema.
 2. **action role**: è il ruolo che definisce le capacità operative dell'utente e può avere i seguenti valori:
-  1) **Citizen** _(default)_: individua l'utente come _cittadino_ ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
-  2) **Civil servant**: individua l'utente _funzionario_.
+   1) **Citizen** (_default_): individua l'utente come _cittadino_ ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
+   2) **Civil servant**: individua l'utente _funzionario_.
 
 # <a name="workflow-collaborativo"></a> 6. Workflow collaborativo [![][index]](#index)
 
