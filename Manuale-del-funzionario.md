@@ -443,7 +443,7 @@ Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Confer
 
 ![](images/CPD-collaboration-workflow-2_drawing.png)
 
-L'_editor_ riceve i requisiti e procede con il [diesgno della procedura](#disegnare-il-diagramma). Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
+L'_editor_ riceve i requisiti e procede con il [diesgno del diagramma](#disegnare-il-diagramma). Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
 
 <a name="workflow-collaborativo-step-3"></a> **step TRE**: Validazione della procedura (responsabile: _reviewer_) [![][index]](#index)
 
