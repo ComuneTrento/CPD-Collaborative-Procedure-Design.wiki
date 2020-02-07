@@ -329,10 +329,11 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il _workflow collaborativo_ può essere avviato in due modi:
+Il disegno del diagramma avviene all'interno di una istanza del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l'utente _editor_.
 
-1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
-2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma preesistente.
+L'utente _amministratore_ ha sempre la possibilità di modificare il disegno e/o le informazioni del diagramma, anche se il _workflow collaborativo_ non è stato istanziato.
+
+
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
@@ -372,6 +373,27 @@ Il sistema prevede due ruoli di accesso:
 Il processo di redazione del diagramma e sua pubblicazione è regolato dal _workflow collaborativo_ rappresentato sotto con notazione BPMN.
 
 ![](images/CPD-collaboration-workflow.svg)
+
+## <a name="workflow-collaborativo-step-0"></a> 6.1. Step ZERO - Avvio del workflow collaborativo (_owner_) [![][index]](#index)
+
+Il _workflow collaborativo_ può essere avviato solo dall'_owner_ in uno dei due modi seguenti:
+
+1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
+2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma preesistente.
+
+Solo nel primo caso (nuovo diagramma), sarà presentato all'_owner_ un modulo ove inserire (facoltativamente) le informazioni principali del nuovo diagramma compresi gli ID degli utenti _reviewer_ e _editor_:
+
+![](images/CPD-collaboration-workflow-0_new.png)
+
+Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-collaborativo-step-1) (“Definizione requisiti della Procedura” di responsabilità del _reviewer_).
+
+Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
+
+## <a name="workflow-collaborativo-step-1"></a> 6.1. Step UNO - Definizione requisiti della Procedura (_reviewer_) [![][index]](#index)
+
+![](images/CPD-collaboration-workflow-1_requirements.png)
+
+A questo punto, facendo riferimento al [_workflow collaborativo_](#workflow-collaborativo), il compito del _reviewer_ è quello di 
 
 ## <a name="ruoli-collaborativi"></a> 6.1. Ruoli collaborativi [![][index]](#index)
 
