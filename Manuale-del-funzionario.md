@@ -432,21 +432,30 @@ Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](workflow-co
 
 Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](workflow-collaborativo-step-1).
 
-### <a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
+<a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-1_requirements.png)
 
 Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
-### <a name="workflow-collaborativo-step-2"></a> **step DUE**: Modellazione della procedura (responsabile: _editor_) [![][index]](#index)
+<a name="workflow-collaborativo-step-2"></a> **step DUE**: Modellazione della procedura (responsabile: _editor_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-2_drawing.png)
 
 L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
 
-### <a name="workflow-collaborativo-step-3"></a> step TRE ####: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+<a name="workflow-collaborativo-step-3"></a> **step TRE**: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-3_validation.png)
+
+Il _reviewer_ riceve il diesgno della procedura dall'_editor_ e ne analizza la conformità. A questo punto egli ha due possibilità:
+ 
+1. Cliccare sul bottone “Accetta”, accettando il disegno realizzato, e procedere così allo [step QUATTRO](#workflow-collaborativo-step-4);
+2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno all'_editor_ per ulteriori modifiche, e riprendere così allo [step DUE](#workflow-collaborativo-step-2);
+
+<a name="workflow-collaborativo-step-4"></a> **step QUATTRO**: Modellazione della procedura (responsabile: _reviewer_) [![][index]](#index)
+
+![](images/CPD-collaboration-workflow-4_approval.png)
 
 L'_editor_ riceve i requisiti e procede con il diesgno della procedura. Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step QUATTRO](#workflow-collaborativo-step-3).
 
