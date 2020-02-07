@@ -354,7 +354,7 @@ La pagina è composta da due “tab”:
    <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
 
-# <a name="pagina-impostazioni"></a> 6. Workflow collaborativo [![][index]](#index)
+# <a name="workflow-colaborativo"></a> 6. Workflow collaborativo [![][index]](#index)
 
 Il processo di redazione del diagramma e sua pubblicazione è regolato dal _workflow collaborativo_ rappresentato sotto con notazione BPMN.
 
