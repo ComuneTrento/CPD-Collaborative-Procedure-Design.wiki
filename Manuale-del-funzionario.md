@@ -340,7 +340,7 @@ L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzar
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
-# <a name="pagina-impostazioni"></a> 4. Pagina “Impostazioni” [![][index]](#index)
+# <a name="pagina-impostazioni"></a> 5. Pagina “Impostazioni” [![][index]](#index)
 
 ![](images/CPD-settings.png)
 
@@ -353,6 +353,12 @@ La pagina è composta da due “tab”:
 2. **Collaborazioni**: da cui è possibile modificare i [ruoli collaborativi](TODO: collab roles) delle procedure e, con molta cautela, eliminare una procedura dal sistema cliccando sul relativo bottone rosso a forma di cestino sulla destra e confermando l’eliminazione.<br/>
    <sup>❗️al fine di prevenire possibili perdite di dati è fortemente raccomandata l’esecuzione periodica di backup del database da parte del personale tecnico.</sup><br/>
    ![](images/CPD-settings-collaborations.png)
+
+# <a name="pagina-impostazioni"></a> 6. Workflow collaborativo [![][index]](#index)
+
+Il processo di redazione del diagramma e sua pubblicazione è regolato dal _workflow collaborativo_ rappresentato sotto con notazione BPMN.
+
+![](images/CPD-collaboration-workflow.svg)
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
