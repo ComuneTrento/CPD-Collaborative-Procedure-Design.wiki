@@ -331,8 +331,8 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
 
 Il disegno del diagramma avviene con l’avvio di un [_workflow collaborativo_](#workflow-collaborativo). Il [_workflow collaborativo_](#workflow-collaborativo) può essere avviato in due modi:
 
-1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant);
-2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma).
+1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
+2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma già presente.
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
