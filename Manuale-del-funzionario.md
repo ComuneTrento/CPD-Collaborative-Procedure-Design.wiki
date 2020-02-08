@@ -353,9 +353,11 @@ Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2
 
 ><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di modificare il diagramma, anche quando il _workflow collaborativo_ non è stato istanziato.
 
+### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica delle proprietà [![][index]](#index)
 
+![](images/CPD-diagram-edit-properties.gif)
 
-
+Ogni elemento grafico del diagramma possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
