@@ -349,9 +349,11 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene all'interno di una istanza del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l'utente _editor_.
+Il disegno del diagramma avviene nello [step TRE](#workflow-collaborativo-step-3) del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l'utente _editor_.
 
-L'utente _amministratore_ ha sempre la possibilità di modificare il disegno e/o le informazioni del diagramma, anche se il _workflow collaborativo_ non è stato istanziato.
+><sup>️ℹ️ l'utente _amministratore_ ha sempre la possibilità di modificare il diagramma, anche quando il _workflow collaborativo_ non è stato istanziato.
+
+
 
 
 
