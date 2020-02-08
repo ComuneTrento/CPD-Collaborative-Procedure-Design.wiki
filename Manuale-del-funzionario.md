@@ -349,9 +349,9 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene nello [step TRE](#workflow-collaborativo-step-3) del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l'utente _editor_.
+Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l’utente _editor_.
 
-><sup>️ℹ️ L'utente _amministratore_ ha sempre la possibilità di modificare il diagramma, anche quando il _workflow collaborativo_ non è stato istanziato.
+><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di modificare il diagramma, anche quando il _workflow collaborativo_ non è stato istanziato.
 
 
 
@@ -390,9 +390,9 @@ Il sistema prevede due ruoli di accesso:
 1. **system role**: è il ruolo di sistema e può avere i seguenti valori:
    1) **User** (_default_): indica un normale utente del sistema (_cittadino_ o _funzionario_) ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
    2) **Administrator**: indica un utente _amministratore_ del sistema.
-2. **action role**: è il ruolo che definisce le capacità operative dell'utente e può avere i seguenti valori:
-   1) **Citizen** (_default_): individua l'utente come _cittadino_ ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
-   2) **Civil servant**: individua l'utente _funzionario_.
+2. **action role**: è il ruolo che definisce le capacità operative dell’utente e può avere i seguenti valori:
+   1) **Citizen** (_default_): individua l’utente come _cittadino_ ed è il ruolo assegnato automaticamente a ciascun nuovo utente;
+   2) **Civil servant**: individua l’utente _funzionario_.
 
 # <a name="workflow-collaborativo"></a> 6. Workflow collaborativo [![][index]](#index)
 
@@ -412,7 +412,7 @@ Il _workflow collaborativo_ prevede tre ruoli:
    2) Revisionare e validare il nuovo disegno nello [step TRE](#workflow-collaborativo-step-3).
 3. **Editor**: è la posiizone che materialmente si occuperà del [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
-I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all'utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell'_editor_.
+I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all’utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell’_editor_.
 
 Quando le posizioni _owner_ e _reviewer_ sono occupate dalla medesima persona, lo [step TRE](#workflow-collaborativo-step-3) è bypassato. 
 
@@ -422,50 +422,50 @@ Sono qui di seguito elencati i cinque step (da zero a quattro) che compongono il
 
 <a name="workflow-collaborativo-step-0"></a> **step ZERO**: Avvio del workflow collaborativo (responsabile: _owner_) [![][index]](#index)
 
-Il _workflow collaborativo_ può essere avviato solo dall'_owner_ in uno dei due modi seguenti:
+Il _workflow collaborativo_ può essere avviato solo dall’_owner_ in uno dei due modi seguenti:
 
 1. Cliccando sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant), per creare un nuovo diagramma;
 2. Cliccando sul bottone “[Nuova collaborazione](#bottone-nuova-collaborazione)” della barra degli strumenti nella [vista “diagramma”](#pagina-procedure-vista-diagramma), per modificare un diagramma preesistente.
 
-Solo nel primo caso (nuovo diagramma), sarà presentato all'_owner_ un modulo ove inserire (facoltativamente) le informazioni principali del nuovo diagramma, compresi gli ID degli utenti _reviewer_ e _editor_:
+Solo nel primo caso (nuovo diagramma), sarà presentato all’_owner_ un modulo ove inserire (facoltativamente) le informazioni principali del nuovo diagramma, compresi gli ID degli utenti _reviewer_ e _editor_:
 
 ![](images/CPD-collaboration-workflow-0_new.png)
 
 Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](#workflow-collaborativo-step-1).
 
-Nel secondo caso, non sarà presentato alcun modulo all'_owner_ e si attiverà immediatamente lo [step UNO](#workflow-collaborativo-step-1).
+Nel secondo caso, non sarà presentato alcun modulo all’_owner_ e si attiverà immediatamente lo [step UNO](#workflow-collaborativo-step-1).
 
 <a name="workflow-collaborativo-step-1"></a> **step UNO**: Definizione dei requisiti della Procedura (responsabile: _reviewer_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-1_requirements.png)
 
-Definiti e condivisi con l'_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
+Definiti e condivisi con l’_editor_ i requisiti, cliccando sul bottone “Conferma”, si procederà con il [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
 
 <a name="workflow-collaborativo-step-2"></a> **step DUE**: Modellazione della procedura (responsabile: _editor_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-2_drawing.png)
 
-L'_editor_ riceve i requisiti e procede con il [diesgno del diagramma](#disegnare-il-diagramma). Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
+L’_editor_ riceve i requisiti e procede con il [diesgno del diagramma](#disegnare-il-diagramma). Quando ritiene di aver completato il compito, cliccando sul bottone “Conferma”, trasmetterà il disegno al _reviewer_ nello [step TRE](#workflow-collaborativo-step-3) per la validazione del modello.
 
 <a name="workflow-collaborativo-step-3"></a> **step TRE**: Validazione della procedura (responsabile: _reviewer_) [![][index]](#index)
 
-><sup>ℹ️ Se _reviewer_ e _owner_ sono la stessa persona, questo step è bypassato, e si va direttamente allo [step QUATTRO](#workflow-collaborativo-step-4).</sup>
+><sup>ℹ️ Se il _reviewer_ è anche l’_owner_ del diagramma, questo step è bypassato, e si va direttamente allo [step QUATTRO](#workflow-collaborativo-step-4).</sup>
 
 ![](images/CPD-collaboration-workflow-3_validation.png)
 
-Il _reviewer_ riceve il diesgno della procedura dall'_editor_ e ne analizza la conformità. A questo punto egli ha due possibilità:
+Il _reviewer_ riceve il diesgno della procedura dall’_editor_ e ne analizza la conformità. A questo punto egli ha due possibilità:
  
 1. Cliccare sul bottone “Accetta”, accettando il disegno realizzato, e procedere così allo [step QUATTRO](#workflow-collaborativo-step-4);
-2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno all'_editor_ per ulteriori modifiche, e riprendere così dallo [step DUE](#workflow-collaborativo-step-2);
+2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno all’_editor_ per ulteriori modifiche, e riprendere così dallo [step DUE](#workflow-collaborativo-step-2);
 
 <a name="workflow-collaborativo-step-4"></a> **step QUATTRO**: Approvazione della procedura (responsabile: _owner_) [![][index]](#index)
 
 ![](images/CPD-collaboration-workflow-4_approval.png)
 
-L'_owner_ riceve il diagramma dal _reviewer_ (o direttamente dall'_editor_ se l'_owner_ è anche il _owner_) per l'approvazione finale del disegno. Egli può:
+L’_owner_ riceve il diagramma dal _reviewer_ (o direttamente dall’_editor_ se l’_owner_ è anche il _reviewer_ del diagramma) per l’approvazione finale del disegno. Egli può:
 
 1. Cliccare sul bottone “Finalizza”, accettando il disegno realizzato, e procedere così alla conclusione del _workflow collaborativo_ con la pubblicazione della procedura;
-2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno al _reviewer_ (o direttamente all'_editor_ se l'_owner_ è anche il _reviewer_) per ulteriori chiarimenti o modifiche, e riprendere così dallo [step TRE](#workflow-collaborativo-step-3) (o dallo [step DUE](#workflow-collaborativo-step-2) se l'_owner_ è anche il _reviewer_);
+2. Cliccare sul bottone “Modifica ulteriormente”, ritornando il disegno al _reviewer_ (o direttamente all’_editor_ se l’_owner_ è anche il _reviewer_ del diagramma) per ulteriori chiarimenti o modifiche, e riprendere così dallo [step TRE](#workflow-collaborativo-step-3) (o dallo [step DUE](#workflow-collaborativo-step-2) se l’_owner_ è anche il _reviewer_ del diagrama);
 
 # <a name="come-interpretare-il-diagramma"></a> 7. Come interpretare il diagramma [![][index]](#index)
 
