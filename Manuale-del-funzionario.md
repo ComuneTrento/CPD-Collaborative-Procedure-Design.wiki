@@ -349,9 +349,9 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo) è responsavilità dell'utente _editor_.
+Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo) ed è responsavilità dell'utente _editor_.
 
-><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di disegnare il diagramma, anche quando il _workflow collaborativo_ non è stato attivato.
+><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di disegnare il diagramma, anche quando il _workflow collaborativo_ non è attivo.
 
 ### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica delle proprietà [![][index]](#index)
 
