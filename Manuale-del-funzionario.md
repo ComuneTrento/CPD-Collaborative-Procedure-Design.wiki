@@ -27,6 +27,7 @@
       - [3.1.2.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
       - [3.1.2.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
     * [3.1.3. Disegnare il diagramma](#disegnare-il-diagramma) 
+      - [3.1.3.1. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
   - [5.1. Ruoli di accesso](#ruoli-di-accesso)
@@ -353,11 +354,23 @@ Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2
 
 ><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di disegnare il diagramma, anche quando il _workflow collaborativo_ non è attivo.
 
-### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica delle proprietà [![][index]](#index)
+![](images/CPD-diagram-edit.png)
+
+All'_editor_ è presentata una schermata con il diagramma e una “palette” degli strumenti di disegno sulla sinistra.
+
+### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica di proprietà [![][index]](#index)
+
+Ogni elemento grafico del diagramma possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
 
 ![](images/CPD-diagram-edit-properties.gif)
 
-Ogni elemento grafico del diagramma possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
+### <a name="disegnare-il-diagramma-panning"></a> 3.1.3.2. Strumento “panoramica” [![][index]](#index)
+
+![](images/CPD-diagram-panning.png)
+
+Lo strumento “panoramica” consente di trascinare il piano di lavoro. Lo strumento si attiva, oltre che cliccando sul bottone della “palette” degli strumenti, tenendo premuto il tasto **Windows** ([⊞] sulle tastiere _Windows_) o il tasto **Command** ([⌘] sulle tastiere _Apple_) assieme al tasto sinistro del mouse. 
+
+![](images/CPD-diagram-panning.gif)
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
