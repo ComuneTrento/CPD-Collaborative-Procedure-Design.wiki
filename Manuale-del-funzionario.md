@@ -349,9 +349,9 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo), quando la fase del _workflow collaborativo_ coinvolge l’utente _editor_.
+Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo) è responsavilità dell'utente _editor_.
 
-><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di modificare il diagramma, anche quando il _workflow collaborativo_ non è stato istanziato.
+><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di disegnare il diagramma, anche quando il _workflow collaborativo_ non è stato attivato.
 
 ### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica delle proprietà [![][index]](#index)
 
@@ -433,7 +433,7 @@ Solo nel primo caso (nuovo diagramma), sarà presentato all’_owner_ un modulo 
 
 ![](images/CPD-collaboration-workflow-0_new.png)
 
-Cliccando sul bottone “Conferma”, sarà istanziato lo [step UNO](#workflow-collaborativo-step-1).
+Cliccando sul bottone “Conferma”, sarà attivato lo [step UNO](#workflow-collaborativo-step-1).
 
 Nel secondo caso, non sarà presentato alcun modulo all’_owner_ e si attiverà immediatamente lo [step UNO](#workflow-collaborativo-step-1).
 
