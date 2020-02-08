@@ -119,9 +119,9 @@ L’utente _ospite_ può quindi:
 * Accedere alla [pagina “Procedure”](#pagina-procedure), per la ricerca e la consultazione delle procedure pubblicate;
 * Visualizzare le domande e le risposte relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
 
-  ><sup>❗️ questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+  ><sup>❗️ Questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
   >
-  ><sup>ℹ️ per sottomettere domande nel QAE è necessario effettuare il login.</sup>
+  ><sup>ℹ️ Per sottomettere domande nel QAE è necessario effettuare il login.</sup>
 
 * Effettuare il “Login”, al fine di arricchire le proprie capacità di interazione con la piattaforma.
 
@@ -136,7 +136,7 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _cittadino_ può:
 * Accedere alla [pagina “Profilo”](#pagina-profilo);
 * Sottomettere domande relative ad uno specifico elemento della procedura tramite l’applicazione QAE ([_Question & Answer Engine_](#utilizzo-qae));
 
-  ><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+  ><sup>❗️Questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 * Sottomettere commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Abbandonare la sessione, effettuando il “Logout” dalla piattaforma.
@@ -220,13 +220,13 @@ Ogni elemento selezionato presenta, in alto a destra, un “pad” contestuale c
 
 1) ![](images/CPD-QAE-new-question.png)![](images/CPD-QAE-show-questions.png) [Interagire con il QAE](#utilizzo-qae) (_Question & Answer Engine);
 
-   ><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+   ><sup>❗Questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 2) ![](images/CPD-feedback-send.png) [Inviare un suggerimento](#invio-suggerimento).
 
 #### <a name="utilizzo-qae"></a> 3.1.2.2. Utilizzo del Question & Answer Engine (QAE) [![][index]](#index)
 
-><sup>❗️questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
+><sup>❗️Questa funzionalità è disponibile solo se il CPD è integrato con il componente QAE (_Question & Answer Engine_) della piattaforma.</sup>
 
 ![](images/CPD-QAE-integration.gif)
 
@@ -234,7 +234,7 @@ La modalità d’interazione è disponibile solo se il CPD è integrato con il c
 
 1) ![](images/CPD-QAE-new-question.png) Sottomettere una nuova domanda sull’elemento del diagramma selezionato;
 
-   ><sup>ℹ️ per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
+   ><sup>ℹ️ Per sottomettere una domanda nel QAE è necessario effettuare il login; qualora l’utente non abbia effettuato il login nel CPD, sarà il QAE a richiedere l’accesso.</sup>
 
 2) ![](images/CPD-QAE-show-questions.png) Visualizzare le domande e le risposte sull’elemento del diagramma selezionato.
 
