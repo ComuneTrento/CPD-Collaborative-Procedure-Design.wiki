@@ -33,10 +33,11 @@
       - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
-      - [3.1.3.8. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
-      - [3.1.3.9. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
-      - [3.1.3.10. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
+      - [3.1.3.7. Spostamento e modifica](#disegnare-il-diagramma-move-change)
+      - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
+      - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
   - [5.1. Ruoli di accesso](#ruoli-di-accesso)
@@ -399,7 +400,7 @@ Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli
 
 ![](images/CPD-diagram-begin.png)
 
-Lo strumento “inizio dialogo” consente di inserire un nuovo inizio di dialogo all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialogo](#doc-inizio-conclusione) all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-begin.gif)
 
@@ -407,9 +408,19 @@ Lo strumento “inizio dialogo” consente di inserire un nuovo inizio di dialog
 
 ![](images/CPD-diagram-task.png)
 
-Lo strumento “comunicazione” consente di inserire una nuova comunicazione all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](#doc-comunicazione) all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-task.gif)
+
+### <a name="disegnare-il-diagramma-dialog-task"></a> 3.1.3.6. Strumento “connettore” [![][index]](#index)
+
+![](images/CPD-diagram-connection.png)
+
+Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc-connettore) tra due elementi di una comunicazione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull'elemento che precede e cliccare una prima volta, quindi, spostare il mouse sull'elemento che segue e cliccare una seconda volta.
+
+È consigliato di cliccare quanto più possibile sul centro dell'elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l'aspetto grafico del diagramma. 
+
+![](images/CPD-diagram-connection.gif)
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
@@ -417,10 +428,11 @@ Lo strumento “comunicazione” consente di inserire una nuova comunicazione al
       + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
-      - [3.1.3.8. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
-      - [3.1.3.9. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
-      - [3.1.3.10. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
+      - [3.1.3.7. Spostamento e modifica](#disegnare-il-diagramma-move-change)
+      - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
+      - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
