@@ -390,7 +390,7 @@ Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli
 1) ![](images/CPD-diagram-phase-insert-before.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che precede quella selezionata;
 2) ![](images/CPD-diagram-phase-insert-after.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che segue quella selezionata.
 
-È inoltre possibile ridimensionare la fase per fare spazio ai dialoghi cliccando e trascinando uno dei quattro vertici del rettangolo:
+È inoltre possibile ridimensionare la fase, per fare spazio ai dialoghi, cliccando e trascinando uno dei quattro vertici del rettangolo:
 
 ![](images/CPD-diagram-phase-resize.gif)  
 
@@ -403,11 +403,19 @@ Lo strumento “inizio dialogo” consente di inserire un nuovo inizio di dialog
 
 ![](images/CPD-diagram-begin.gif)
 
+### <a name="disegnare-il-diagramma-dialog-task"></a> 3.1.3.5. Strumento “comunicazione” [![][index]](#index)
+
+![](images/CPD-diagram-task.png)
+
+Lo strumento “comunicazione” consente di inserire una nuova comunicazione all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+
+![](images/CPD-diagram-task.gif)
+
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
       + [3.1.3.3. Inserimento e ridimensionamento delle fasi](#disegnare-il-diagramma-phase)
       + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
-      - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
+      + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.8. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
