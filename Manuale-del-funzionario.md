@@ -29,7 +29,7 @@
     * [3.1.3. Disegnare il diagramma](#disegnare-il-diagramma) 
       - [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       - [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
-      - [3.1.3.3. Inserimento delle fasi](#disegnare-il-diagramma-phase)
+      - [3.1.3.3. Inserimento e ridimensionamento delle fasi](#disegnare-il-diagramma-phase)
       - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
@@ -359,7 +359,7 @@ L’utente _funzionario_ può, oltre a quanto esposto sopra, sottomettere dei su
    
 ### <a name="disegnare-il-diagramma"></a> 3.1.3. Disegnare il diagramma [![][index]](#index)
 
-Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo) ed è responsavilità dell'utente _editor_.
+Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2) del [_workflow collaborativo_](#workflow-collaborativo) ed è responsabilità del collaboratore _editor_.
 
 ><sup>️ℹ️ L’utente _amministratore_ ha sempre la possibilità di disegnare il diagramma, anche quando il _workflow collaborativo_ non è attivo.
 
@@ -388,16 +388,25 @@ Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli
 ![](images/CPD-diagram-phase-insert.gif)
 
 1) ![](images/CPD-diagram-phase-insert-before.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che precede quella selezionata;
-2) ![](images/CPD-diagram-phase-insert-after.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che segue quella selezionata;
+2) ![](images/CPD-diagram-phase-insert-after.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che segue quella selezionata.
 
 È inoltre possibile ridimensionare la fase per fare spazio ai dialoghi cliccando e trascinando uno dei quattro vertici del rettangolo:
 
 ![](images/CPD-diagram-phase-resize.gif)  
 
+
+### <a name="disegnare-il-diagramma-dialog-begin"></a> 3.1.3.4. Strumento “inizio dialogo” [![][index]](#index)
+
+![](images/CPD-diagram-begin.png)
+
+Lo strumento “inizio dialogo” consente di inserire un nuovo inizio di dialogo all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+
+![](images/CPD-diagram-begin.gif)
+
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
-      + [3.1.3.3. Inserimento delle fasi](#disegnare-il-diagramma-phase)
-      - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
+      + [3.1.3.3. Inserimento e ridimensionamento delle fasi](#disegnare-il-diagramma-phase)
+      + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
