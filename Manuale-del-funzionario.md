@@ -424,10 +424,12 @@ Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc
 
 ### <a name="disegnare-il-diagramma-move"></a> 3.1.3.7. Spostamento degli elementi [![][index]](#index)
 
-È possibile spostare gli elementi di un dialogo quando sono selezionati. Per spostare contemporaneamente più elementi si deve effettuare una selezione multipla. La selezione multipla può essere effettuata in due modi:
+È possibile spostare gli elementi di un dialogo quando sono selezionati. Lo spostamento avviene cliccando e trascinando gli elementi selezionati in una nuova posizione.
 
-1. Cliccare su un nuovo elemento tenendo premuto il tasto **Windows** ([⊞] sulle tastiere _Windows_) o il tasto **Command** ([⌘] sulle tastiere _Apple_) per aggiungerlo o rimuoverlo dalla selezione multipla;
-2. Tracciare un rettangolo di selezione tenendo premuto il tasto **Shift** ([⇧]) che contienga al suo interno gli elementi che si vogliono selezionare.
+Per spostare contemporaneamente più elementi è necessario effettuare una **selezione multipla** in uno dei due seguenti modi:
+
+1. Cliccare su un elemento tenendo premuto il tasto **Windows** ([⊞] sulle tastiere _Windows_) o il tasto **Command** ([⌘] sulle tastiere _Apple_) lo aggiunge (se l’elemento non è selezionato) o lo rimuove (se l’elemento è selezionato) dalla selezione multipla;
+2. Tracciare un rettangolo tenendo premuto il tasto **Shift** ([⇧]) attorno a un gruppo di elementi crea una selezione multipla contenente gli elementi interni al rettangolo.
 
 ![](images/CPD-diagram-move.gif)
 
