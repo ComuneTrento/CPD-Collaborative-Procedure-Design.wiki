@@ -33,7 +33,7 @@
       - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      - [3.1.3.7. Spostamento e modifica](#disegnare-il-diagramma-move-change)
+      - [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
       - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
@@ -366,7 +366,7 @@ Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2
 
 ![](images/CPD-diagram-edit.png)
 
-All'_editor_ è presentata una schermata con il diagramma e una “palette” degli strumenti di disegno sulla sinistra.
+All’_editor_ è presentata una schermata con il diagramma e una “palette” degli strumenti di disegno sulla sinistra.
 
 ### <a name="disegnare-il-diagramma-panning"></a> 3.1.3.1. Strumento “panoramica” [![][index]](#index)
 
@@ -378,7 +378,7 @@ Lo strumento “panoramica” consente di trascinare il piano di lavoro. Lo stru
 
 ### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.2. Aggiunta e modifica di proprietà [![][index]](#index)
 
-Ogni elemento grafico del diagramma () possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
+Ogni elemento grafico del diagramma () possiede delle proprietà che possono essere valorizzate dando così all’elemento un significato ben preciso nel contesto della procedura. 
 
 ![](images/CPD-diagram-edit-properties.gif)
 
@@ -400,7 +400,7 @@ Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli
 
 ![](images/CPD-diagram-begin.png)
 
-Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialogo](#doc-inizio-conclusione) all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-begin.gif)
 
@@ -408,27 +408,36 @@ Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialo
 
 ![](images/CPD-diagram-task.png)
 
-Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](#doc-comunicazione) all'interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all'interno della fase, nella posizione preferita.
+Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](#doc-comunicazione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-task.gif)
 
-### <a name="disegnare-il-diagramma-dialog-task"></a> 3.1.3.6. Strumento “connettore” [![][index]](#index)
+### <a name="disegnare-il-diagramma-dialog-connection"></a> 3.1.3.6. Strumento “connettore” [![][index]](#index)
 
 ![](images/CPD-diagram-connection.png)
 
-Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc-connettore) tra due elementi di una comunicazione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull'elemento che precede e cliccare una prima volta, quindi, spostare il mouse sull'elemento che segue e cliccare una seconda volta.
+Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc-connettore) tra due elementi di una comunicazione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull’elemento che precede e cliccare una prima volta, quindi, spostare il mouse sull’elemento che segue e cliccare una seconda volta.
 
-È consigliato di cliccare quanto più possibile sul centro dell'elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l'aspetto grafico del diagramma. 
+È consigliato di cliccare quanto più possibile sul centro dell’elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l’aspetto grafico del diagramma. 
 
 ![](images/CPD-diagram-connection.gif)
+
+### <a name="disegnare-il-diagramma-dialog-move"></a> 3.1.3.7. Spostamento degli elementi [![][index]](#index)
+
+È possibile spostare gli elementi di un dialogo quando sono selezionati. Per spostare contemporaneamente più elementi si deve effettuare una selezione multipla. La selezione multipla può essere effettuata in due modi:
+
+1. Cliccare su un nuovo elemento tenendo premuto il tasto **Windows** ([⊞] sulle tastiere _Windows_) o il tasto **Command** ([⌘] sulle tastiere _Apple_) per aggiungerlo o rimuoverlo dalla selezione multipla;
+2. Tracciare un rettangolo di selezione tenendo premuto il tasto **Shift** ([⇧]) che contienga al suo interno gli elementi che si vogliono selezionare.
+
+![](images/CPD-diagram-move.gif)
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
       + [3.1.3.3. Inserimento e ridimensionamento delle fasi](#disegnare-il-diagramma-phase)
       + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
-      - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      - [3.1.3.7. Spostamento e modifica](#disegnare-il-diagramma-move-change)
+      + [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
+      - [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
       - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
