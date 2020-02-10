@@ -250,7 +250,7 @@ L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei sugg
 
 ![](images/CPD-profile.png)
 
-L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
+L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
@@ -373,7 +373,7 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 
 ![](images/doc-decision-sample.png)
 
-![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.
+![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.  Normalmente, ogni ramo (freccia) uscente da una decisione presenterà un’etichetta che descrive la decisione.
 
 ### <a name="doc-inizio-conclusione"></a> 5.3.5. Inizio e conclusione [![][index]](#index)
 

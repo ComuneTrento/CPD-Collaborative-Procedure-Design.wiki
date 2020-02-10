@@ -27,7 +27,16 @@
       - [3.1.2.2. Utilizzo del Question & Answer Engine (QAE)](#utilizzo-qae)
       - [3.1.2.3. Invio e visualizzazione dei suggerimenti](#invio-suggerimento)
     * [3.1.3. Disegnare il diagramma](#disegnare-il-diagramma) 
-      - [3.1.3.1. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
+      - [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
+      - [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
+      - [3.1.3.3. Inserimento delle fasi](#disegnare-il-diagramma-phase)
+      - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
+      - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
+      - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
+      - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      - [3.1.3.8. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
+      - [3.1.3.9. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.10. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
   - [5.1. Ruoli di accesso](#ruoli-di-accesso)
@@ -358,13 +367,7 @@ Il disegno del diagramma avviene nello [step DUE](#workflow-collaborativo-step-2
 
 All'_editor_ è presentata una schermata con il diagramma e una “palette” degli strumenti di disegno sulla sinistra.
 
-### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.1. Aggiunta e modifica di proprietà [![][index]](#index)
-
-Ogni elemento grafico del diagramma possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
-
-![](images/CPD-diagram-edit-properties.gif)
-
-### <a name="disegnare-il-diagramma-panning"></a> 3.1.3.2. Strumento “panoramica” [![][index]](#index)
+### <a name="disegnare-il-diagramma-panning"></a> 3.1.3.1. Strumento “panoramica” [![][index]](#index)
 
 ![](images/CPD-diagram-panning.png)
 
@@ -372,11 +375,41 @@ Lo strumento “panoramica” consente di trascinare il piano di lavoro. Lo stru
 
 ![](images/CPD-diagram-panning.gif)
 
+### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.2. Aggiunta e modifica di proprietà [![][index]](#index)
+
+Ogni elemento grafico del diagramma () possiede delle proprietà che possono essere valorizzate dando così all'elemento un significato ben preciso nel contesto della procedura. 
+
+![](images/CPD-diagram-edit-properties.gif)
+
+### <a name="disegnare-il-diagramma-phase"></a> 3.1.3.3. Inserimento delle fasi [![][index]](#index)
+
+Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli appositi bottoni del “pad” contestuale. 
+
+![](images/CPD-diagram-phase-insert.gif)
+
+1) ![](images/CPD-diagram-phase-insert-before.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che precede quella selezionata;
+2) ![](images/CPD-diagram-phase-insert-after.png) Cliccando sul bottone del “pad” contestuale sarà inserita una fase che segue quella selezionata;
+
+È inoltre possibile ridimensionare la fase per fare spazio ai dialoghi cliccando e trascinando uno dei quattro vertici del rettangolo:
+
+![](images/CPD-diagram-phase-resize.gif)  
+
+      + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
+      + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
+      + [3.1.3.3. Inserimento delle fasi](#disegnare-il-diagramma-phase)
+      - [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
+      - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
+      - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
+      - [3.1.3.7. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      - [3.1.3.8. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
+      - [3.1.3.9. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.10. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
+
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
 ![](images/CPD-profile.png)
 
-L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui la possibilità di eliminare i propri dati dalla piattaforma.
+L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
@@ -601,7 +634,7 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 
 ![](images/doc-decision-sample.png)
 
-![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa.
+![](images/doc-decision.png) La decisione rappresenta un punto in cui il dialogo proseguirà in modo diverso in base alla decisione presa. Normalmente, ogni ramo (freccia) uscente da una decisione presenterà un’etichetta che descrive la decisione. 
 
 ### <a name="doc-inizio-conclusione"></a> 7.3.5. Inizio e conclusione [![][index]](#index)
 
