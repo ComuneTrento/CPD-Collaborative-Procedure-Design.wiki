@@ -422,7 +422,7 @@ Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc
 
 ![](images/CPD-diagram-connection.gif)
 
-### <a name="disegnare-il-diagramma-dialog-move"></a> 3.1.3.7. Spostamento degli elementi [![][index]](#index)
+### <a name="disegnare-il-diagramma-move"></a> 3.1.3.7. Spostamento degli elementi [![][index]](#index)
 
 È possibile spostare gli elementi di un dialogo quando sono selezionati. Per spostare contemporaneamente più elementi si deve effettuare una selezione multipla. La selezione multipla può essere effettuata in due modi:
 
