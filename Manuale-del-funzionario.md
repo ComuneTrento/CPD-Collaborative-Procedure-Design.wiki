@@ -416,7 +416,7 @@ Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](
 
 ![](images/CPD-diagram-connection.png)
 
-Lo strumento “comunicazione” consente di inserire un nuovo [connettore](#doc-connettore) tra due elementi di una comunicazione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull’elemento che precede e cliccare una prima volta, quindi, spostare il mouse sull’elemento che segue e cliccare una seconda volta.
+Lo strumento [“connettore”](#doc-connettore) (freccia) consente di collegare due elementi di una comunicazione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull’elemento che precede e cliccare una prima volta, quindi, spostare il mouse sull’elemento che segue e cliccare una seconda volta.
 
 È consigliato di cliccare quanto più possibile sul centro dell’elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l’aspetto grafico del diagramma. 
 
@@ -439,7 +439,7 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
       + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
       + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       + [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      - [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
+      + [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
       - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
