@@ -464,11 +464,11 @@ La proprietà “ID sequenza oltre scadenza” consente di rappresentare grafica
 
 ![](images/CPD-diagram-deadline-over.gif)
 
-L’ID della connessione può essere individuato nella barra dell’indirizzo del browser:
+L’ID della connessione è individuabile nella barra dell’indirizzo del browser:
 
 ![](images/CPD-diagram-browser-toolbar.png)
 
-L’indirizzo contiene sempre i) l’ID del diagramma e ii) l’ID dell’elemento attualmente selezionato, per cui è si deve:
+L’indirizzo contiene sempre i. l’ID del diagramma e ii. l’ID dell’elemento attualmente selezionato, per cui è si deve:
 
 1. Selezionare la connessione “oltre scadenza”;
 2. Copiare l’ID della connessione dalla barra dell'indirizzo del browser;
