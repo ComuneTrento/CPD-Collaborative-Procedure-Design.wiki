@@ -438,9 +438,9 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 
 È possibile modificare l'aspetto di un connettore in diversi modi:
 
-1) ![](images/CPD-diagram-connector-handle.png) La “maniglia” che compare su ogni segmento _normale_ (orizzontale o verticale) del connettore selezionato consente di spostare il segmento parallelamente a se stesso;
-2) ![](images/CPD-diagram-connector-waypoints.png) Ogni vertice del connettore selezionato può essere spostato in una nuova posizione;
-3) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice nel punto cliccato.
+1) ![](images/CPD-diagram-connector-waypoints.png) Ogni vertice del connettore selezionato può essere spostato in una nuova posizione;
+2) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice nel punto cliccato.
+3) ![](images/CPD-diagram-connector-handle.png) La “maniglia” che compare su ogni segmento _normale_ (orizzontale o verticale) del connettore selezionato consente di spostare il segmento parallelamente a se stesso;
 
 ![](images/CPD-diagram-waypoints.gif)
 
