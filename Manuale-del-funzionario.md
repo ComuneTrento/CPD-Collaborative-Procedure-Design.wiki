@@ -35,9 +35,9 @@
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       - [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
         + [3.1.3.7. Spostamento dei segmenti del connettore](#disegnare-il-diagramma-waypoints)
+      - [3.1.3.10. Strumento “conclusione dialogo”](#disegnare-il-diagramma-dialog-conclusion)
       - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
-      - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
       - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 + [4. Pagina “Profilo”](#pagina-profilo)
 + [5. Pagina “Impostazioni”](#pagina-impostazioni)
@@ -439,10 +439,28 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 È possibile modificare l'aspetto di un connettore in diversi modi:
 
 1) ![](images/CPD-diagram-connector-waypoints.png) Ogni vertice del connettore selezionato può essere spostato in una nuova posizione;
-2) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice nel punto cliccato.
+2) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice intermedio.
 3) ![](images/CPD-diagram-connector-handle.png) La “maniglia” che compare su ogni segmento _normale_ (orizzontale o verticale) del connettore selezionato consente di spostare il segmento parallelamente a se stesso;
 
 ![](images/CPD-diagram-waypoints.gif)
+
+### <a name="disegnare-il-diagramma-dialog-conclusion"></a> 3.1.3.8. Strumento “conclusione dialogo” [![][index]](#index)
+
+![](images/CPD-diagram-conclusion.png)
+
+Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+
+![](images/CPD-diagram-conclusion.gif)
+
+### <a name="disegnare-il-diagramma-dialog-deadline"></a> 3.1.3.9. Strumento “scadenza” [![][index]](#index)
+
+![](images/CPD-diagram-deadline.png)
+
+Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scadenza) all’interno di una [comunicazione](#doc-comunicazione). Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della comunicazione.
+
+![](images/CPD-diagram-deadline.gif)
+
+La proprietà “ID sequenza oltre scadenza” consente di rappresentare graficamente 
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
@@ -451,9 +469,9 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
       + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       + [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       + [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
-      - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
-      - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
-      - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.8. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      - [3.1.3.9. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      - [3.1.3.10. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
