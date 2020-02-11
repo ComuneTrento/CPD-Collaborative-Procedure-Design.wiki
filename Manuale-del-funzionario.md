@@ -436,7 +436,7 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 
 #### <a name="disegnare-il-diagramma-waypoints"></a> 3.1.3.7.1. Spostamento dei segmenti del connettore [![][index]](#index)
 
-È possibile modificare l'aspetto di un connettore in diversi modi:
+È possibile modificare l’aspetto di un connettore in diversi modi:
 
 1) ![](images/CPD-diagram-connector-waypoints.png) Ogni vertice del connettore selezionato può essere spostato in una nuova posizione;
 2) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice intermedio.
@@ -464,9 +464,25 @@ La proprietà “ID sequenza oltre scadenza” consente di rappresentare grafica
 
 ![](images/CPD-diagram-deadline-over.gif)
 
-L'ID della connessione può essere individuato dalla barra degli strumenti del browser. L'indirizzo contiene l'ID del diagramma e l'ID dell'elemento attualmente selezionato, per cui è sufficiente selezionare la connessione “oltre scadenza” e copiare l'ID, quindi inserirlo nell'apposita proprietà della scadenza.  
+L’ID della connessione può essere individuato nella barra dell’indirizzo del browser:
 
 ![](images/CPD-diagram-browser-toolbar.png)
+
+L’indirizzo contiene sempre i) l’ID del diagramma e ii) l’ID dell’elemento attualmente selezionato, per cui è si deve:
+
+1. Selezionare la connessione “oltre scadenza”;
+2. Copiare l’ID della connessione dalla barra dell'indirizzo del browser;
+3. Selezionare la scadenza;
+4. Inserire l’ID copiato al punto (2) nella proprietà “ID sequenza oltre scadenza”.  
+
+
+### <a name="disegnare-il-diagramma-dialog-decision"></a> 3.1.3.8. Strumento “decisione” [![][index]](#index)
+
+![](images/CPD-diagram-decision.png)
+
+Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+
+![](images/CPD-diagram-conclusion.gif)
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
@@ -475,8 +491,8 @@ L'ID della connessione può essere individuato dalla barra degli strumenti del b
       + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       + [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       + [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
-      - [3.1.3.8. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
-      - [3.1.3.9. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
+      + [3.1.3.8. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
+      + [3.1.3.9. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.10. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
 
