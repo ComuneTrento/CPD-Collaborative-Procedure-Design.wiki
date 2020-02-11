@@ -34,6 +34,7 @@
       - [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
       - [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
       - [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
+        + [3.1.3.7. Spostamento dei segmenti del connettore](#disegnare-il-diagramma-waypoints)
       - [3.1.3.8. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
       - [3.1.3.9. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
       - [3.1.3.10. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
@@ -432,6 +433,16 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 2. Tracciare un rettangolo tenendo premuto il tasto **Shift** ([⇧]) attorno a un gruppo di elementi crea una selezione multipla contenente gli elementi interni al rettangolo.
 
 ![](images/CPD-diagram-move.gif)
+
+#### <a name="disegnare-il-diagramma-waypoints"></a> 3.1.3.7.1. Spostamento dei segmenti del connettore [![][index]](#index)
+
+È possibile modificare l'aspetto di un connettore in diversi modi:
+
+1) ![](images/CPD-diagram-connector-handle.png) La “maniglia” che compare su ogni segmento _normale_ (orizzontale o verticale) del connettore selezionato consente di spostare il segmento parallelamente a se stesso;
+2) ![](images/CPD-diagram-connector-waypoints.png) Ogni vertice del connettore selezionato può essere spostato in una nuova posizione;
+3) Cliccando su un segmento del connettore selezionato e iniziando a trascinare sarà creato un nuovo vertice nel punto cliccato.
+
+![](images/CPD-diagram-waypoints.gif)
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
