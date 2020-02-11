@@ -460,7 +460,13 @@ Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scade
 
 ![](images/CPD-diagram-deadline.gif)
 
-La proprietà “ID sequenza oltre scadenza” consente di rappresentare graficamente 
+La proprietà “ID sequenza oltre scadenza” consente di rappresentare graficamente con una linea tratteggiata la connessione in uscita da seguire quando la scadenza è superata:
+
+![](images/CPD-diagram-deadline-over.gif)
+
+L'ID della connessione può essere individuato dalla barra degli strumenti del browser. L'indirizzo contiene l'ID del diagramma e l'ID dell'elemento attualmente selezionato, per cui è sufficiente selezionare la connessione “oltre scadenza” e copiare l'ID, quindi inserirlo nell'apposita proprietà della scadenza.  
+
+![](images/CPD-diagram-browser-toolbar.png)
 
       + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
       + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
