@@ -450,6 +450,8 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 
 Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
+La proprietà “Phase Failure” consente di marcare la conclusione come “conslusione negativa” della comunicazione modificando la sua rappresentazione grafica.
+
 ![](images/CPD-diagram-conclusion.gif)
 
 ### <a name="disegnare-il-diagramma-dialog-deadline"></a> 3.1.3.9. Strumento “scadenza” [![][index]](#index)
@@ -460,7 +462,7 @@ Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scade
 
 ![](images/CPD-diagram-deadline.gif)
 
-La proprietà “ID sequenza oltre scadenza” della scadenza consente di rappresentare graficamente con una linea tratteggiata la connessione in uscita da seguire quando la scadenza è superata:
+La proprietà “ID sequenza oltre scadenza” consente di rappresentare graficamente con una linea tratteggiata la connessione in uscita da seguire quando la scadenza è superata:
 
 ![](images/CPD-diagram-deadline-over.gif)
 
@@ -468,7 +470,7 @@ L’ID della connessione è individuabile nella barra dell’indirizzo del brows
 
 ![](images/CPD-diagram-browser-toolbar.png)
 
-L’indirizzo contiene sempre (i) l’ID del diagramma e (ii) l’ID dell’elemento attualmente selezionato, per cui è si dovrà:
+L’indirizzo contiene sempre (i) l’ID del diagramma e (ii) l’ID dell’elemento attualmente selezionato, per cui, al fine di marcare la connessione come quella da seguire quando la scadenza è superata, si dovrà:
 
 1. Selezionare la connessione “oltre scadenza”;
 2. Copiare l’ID della connessione dalla barra dell’indirizzo del browser;
