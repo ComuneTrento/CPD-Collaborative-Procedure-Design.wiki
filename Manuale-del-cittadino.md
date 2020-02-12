@@ -378,7 +378,7 @@ Quando la comunicazione è affiancata dal simbolo dell’orologio, questa è sog
 ### <a name="doc-inizio-conclusione"></a> 5.3.5. Inizio e conclusione [![][index]](#index)
 
 1) ![](images/doc-start.png) L’inizio di un dialogo rappresenta il punto di partenza da cui iniziare a “leggere” il dialogo;
-2) Un dialogo ha almeno una conclusione, ciascuna delle quali può essere positiva o negativa:
+2) Un dialogo ha almeno una conclusione. Ogni conclusione può essere positiva o negativa:
    1. ![](images/doc-end-success.png) La conclusione positiva di un dialogo indica che si può proseguire con i restanti dialoghi della fase o, in assenza di altri dialoghi, con la fase successiva;
    2. ![](images/doc-end-failure.png) La conclusione negativa di un dialogo indica che la fase, e di conseguenza l’intera procedura, non potrà essere terminata positivamente.
 
