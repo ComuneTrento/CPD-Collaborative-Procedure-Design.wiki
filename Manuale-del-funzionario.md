@@ -489,7 +489,7 @@ Lo strumento “decisione” consente di inserire una nuova [decisione](#doc-dec
 
 ![](images/CPD-diagram-label.png)
 
-Lo strumento “etichetta” consente di inserire una nuova etichetta su una connessione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e sopra la connessione e cliccare nella posizione preferita.
+Lo strumento “etichetta” consente di inserire una nuova etichetta su una connessione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sopra la connessione e cliccare nella posizione preferita.
 
 ![](images/CPD-diagram-label.gif)
 
@@ -499,7 +499,7 @@ L’etichetta è particolarmente indicata sulle connessioni uscenti da una decis
 
 ![](images/CPD-profile.png)
 
-L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
+L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui visualizzare il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 

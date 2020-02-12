@@ -250,7 +250,7 @@ L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei sugg
 
 ![](images/CPD-profile.png)
 
-L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
+L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui visualizzare il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
 Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
