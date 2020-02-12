@@ -460,7 +460,7 @@ Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scade
 
 ![](images/CPD-diagram-deadline.gif)
 
-La proprietà “ID sequenza oltre scadenza” consente di rappresentare graficamente con una linea tratteggiata la connessione in uscita da seguire quando la scadenza è superata:
+La proprietà “ID sequenza oltre scadenza” della scadenza consente di rappresentare graficamente con una linea tratteggiata la connessione in uscita da seguire quando la scadenza è superata:
 
 ![](images/CPD-diagram-deadline-over.gif)
 
@@ -468,33 +468,30 @@ L’ID della connessione è individuabile nella barra dell’indirizzo del brows
 
 ![](images/CPD-diagram-browser-toolbar.png)
 
-L’indirizzo contiene sempre i. l’ID del diagramma e ii. l’ID dell’elemento attualmente selezionato, per cui è si deve:
+L’indirizzo contiene sempre (i) l’ID del diagramma e (ii) l’ID dell’elemento attualmente selezionato, per cui è si dovrà:
 
 1. Selezionare la connessione “oltre scadenza”;
-2. Copiare l’ID della connessione dalla barra dell'indirizzo del browser;
+2. Copiare l’ID della connessione dalla barra dell’indirizzo del browser;
 3. Selezionare la scadenza;
 4. Inserire l’ID copiato al punto (2) nella proprietà “ID sequenza oltre scadenza”.  
-
 
 ### <a name="disegnare-il-diagramma-dialog-decision"></a> 3.1.3.8. Strumento “decisione” [![][index]](#index)
 
 ![](images/CPD-diagram-decision.png)
 
-Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+Lo strumento “decisione” consente di inserire una nuova [decisione](#doc-decisione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
-![](images/CPD-diagram-conclusion.gif)
+![](images/CPD-diagram-decision.gif)
 
-      + [3.1.3.1. Strumento “panoramica”](#disegnare-il-diagramma-panning)
-      + [3.1.3.2. Aggiunta e modifica di proprietà](#disegnare-il-diagramma-proprieta)
-      + [3.1.3.3. Inserimento e ridimensionamento delle fasi](#disegnare-il-diagramma-phase)
-      + [3.1.3.4. Strumento “inizio dialogo”](#disegnare-il-diagramma-dialog-begin)
-      + [3.1.3.5. Strumento “comunicazione”](#disegnare-il-diagramma-dialog-task)
-      + [3.1.3.6. Strumento “connettore”](#disegnare-il-diagramma-dialog-connection)
-      + [3.1.3.7. Spostamento degli elementi](#disegnare-il-diagramma-move)
-      + [3.1.3.8. Strumento “conclusione”](#disegnare-il-diagramma-dialog-conclusion)
-      + [3.1.3.9. Strumento “scadenza”](#disegnare-il-diagramma-dialog-deadline)
-      - [3.1.3.10. Strumento “decisione”](#disegnare-il-diagramma-dialog-decision)
-      - [3.1.3.11. Strumento “etichetta”](#disegnare-il-diagramma-dialog-label)
+### <a name="disegnare-il-diagramma-dialog-label"></a> 3.1.3.8. Strumento “etichetta” [![][index]](#index)
+
+![](images/CPD-diagram-label.png)
+
+Lo strumento “etichetta” consente di inserire una nuova etichetta su una connessione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e sopra la connessione e cliccare nella posizione preferita.
+
+![](images/CPD-diagram-label.gif)
+
+L’etichetta è particolarmente indicata sulle connessioni uscenti da una decisione, al fine di esplicitare il percorso da seguire in base alla decisione presa, ma è utilizzabile in generale su qualsiasi connessione per migliorare la comprensione della procedura. 
 
 # <a name="pagina-profilo"></a> 4. Pagina “Profilo” [![][index]](#index)
 
