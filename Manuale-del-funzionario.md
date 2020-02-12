@@ -470,7 +470,7 @@ L’ID della connessione è individuabile nella barra dell’indirizzo del brows
 
 ![](images/CPD-diagram-browser-toolbar.png)
 
-L’indirizzo contiene sempre <small>(i)</small> l’ID del diagramma e <small>(ii)</small> l’ID dell’elemento attualmente selezionato, per cui, al fine di marcare la connessione come quella da seguire quando la scadenza è superata, si dovrà:
+L’indirizzo contiene sempre <sup><sub>(i)</sub></sup> l’ID del diagramma e <sup><sub>(ii)</sub></sup> l’ID dell’elemento attualmente selezionato, per cui, al fine di marcare la connessione come quella da seguire quando la scadenza è superata, si dovrà:
 
 1. Selezionare la connessione “oltre scadenza”;
 2. Copiare l’ID della connessione dalla barra dell’indirizzo del browser;
