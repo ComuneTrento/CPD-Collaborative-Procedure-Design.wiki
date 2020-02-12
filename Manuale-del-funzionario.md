@@ -473,7 +473,7 @@ L’ID della connessione è individuabile nella barra dell’indirizzo del brows
 L’indirizzo contiene sempre <sup><sub>(i)</sub></sup> l’ID del diagramma e <sup><sub>(ii)</sub></sup> l’ID dell’elemento attualmente selezionato, per cui, al fine di marcare la connessione come quella da seguire quando la scadenza è superata, si dovrà:
 
 1. Selezionare la connessione “oltre scadenza”;
-2. Copiare l’ID della connessione dalla barra dell’indirizzo del browser;
+2. Copiare l’ID della connessione dalla barra dell’indirizzo del browser (evidenziato in blu nell'immagine sopra);
 3. Selezionare la scadenza;
 4. Inserire l’ID copiato al punto (2) nella proprietà “ID sequenza oltre scadenza”.  
 
