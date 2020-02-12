@@ -379,7 +379,7 @@ Lo strumento “panoramica” consente di trascinare il piano di lavoro. Lo stru
 
 ### <a name="disegnare-il-diagramma-proprieta"></a> 3.1.3.2. Aggiunta e modifica di proprietà [![][index]](#index)
 
-Ogni elemento grafico del diagramma () possiede delle proprietà che possono essere valorizzate dando così all’elemento un significato ben preciso nel contesto della procedura. 
+Ogni elemento grafico del diagramma possiede delle proprietà che possono essere valorizzate dando così all’elemento un significato ben preciso nel contesto della procedura. 
 
 ![](images/CPD-diagram-edit-properties.gif)
 
