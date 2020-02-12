@@ -252,7 +252,7 @@ L’utente _cittadino_ può, oltre a quanto esposto sopra, sottomettere dei sugg
 
 L’utente _cittadino_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui visualizzare il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
-Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
+Nel caso in cui l’utente abbia un ruolo nella progettazione di almeno una procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
 # <a name="come-interpretare-il-diagramma"></a> 5. Come interpretare il diagramma [![][index]](#index)
 

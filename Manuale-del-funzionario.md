@@ -501,11 +501,9 @@ L’etichetta è particolarmente indicata sulle connessioni uscenti da una decis
 
 L’utente _funzionario_ può accedere alla pagina “profilo” per visualizzare o modificare le proprie informazioni, tra cui visualizzare il proprio ID utente e la possibilità di eliminare i propri dati dalla piattaforma.
 
-Nel caso in cui l’utente abbia un ruolo nella progettazione della procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
+Nel caso in cui l’utente abbia un ruolo nella progettazione di almeno una procedura, sulla sinistra della pagina comparirà l’elenco delle procedure in cui è coinvolto come collaboratore.
 
 # <a name="pagina-impostazioni"></a> 5. Pagina “Impostazioni” [![][index]](#index)
-
-![](images/CPD-settings.png)
 
 L’utente _amministratore_ può accedere alla pagina “Impostazioni” per visualizzare o modificare i ruoli degli utenti e i ruoli delle procedure.
 
