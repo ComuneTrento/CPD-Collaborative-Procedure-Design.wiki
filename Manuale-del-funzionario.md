@@ -383,7 +383,7 @@ Ogni elemento grafico del diagramma possiede delle proprietà che possono essere
 
 ![](images/CPD-diagram-edit-properties.gif)
 
-### <a name="disegnare-il-diagramma-phase"></a> 3.1.3.3. Inserimento delle fasi [![][index]](#index)
+### <a name="disegnare-il-diagramma-phase"></a> 3.1.3.3. Inserimento e ridimensionamento delle fasi [![][index]](#index)
 
 Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli appositi bottoni del “pad” contestuale. 
 
