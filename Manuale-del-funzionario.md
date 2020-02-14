@@ -218,7 +218,10 @@ La vista “diagramma” consente, in base allo stato di avanzamento del [_workf
 
 1. Ottenere le informazioni su tutti gli elementi della procedura stessa, interagendo coi blocchi costitutivi del diagramma, quando:
    - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile (_owner_);
-   - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l’utente non fa parte del gruppo di collaboratori.
+   - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma
+     + l’utente non fa parte del gruppo di collaboratori;
+     + l’utente non è l’editore (_editor_);
+     + l’utente è l’editore (_editor_) ma il [_workflow collaborativo_](#workflow-collaborativo) non è allo [step DUE](#workflow-collaborativo-step-2).
 2. Interagire con il [_workflow collaborativo_](#workflow-collaborativo), in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
 
 ### <a name="barra-degli-strumenti-vista-diagramma"></a> 3.1.1. Barra degli strumenti della vista “diagramma” [![][index]](#index)
