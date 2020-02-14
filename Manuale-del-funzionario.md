@@ -216,7 +216,7 @@ Nell’anteprima di ogni procedura, al _funzionario_ è evidenziata la presenza 
 
 La vista “diagramma” consente, in base allo stato di avanzamento del [_workflow collaborativo_](#workflow-collaborativo), di:
 
-1. Ottenere tutte le informazioni sugli elementi costituenti la procedura stessa interagendo coi blocchi costitutivi del diagramma, quando:
+1. Ottenere le informazioni su tutti gli elementi della la procedura stessa, interagendo coi blocchi costitutivi del diagramma, quando:
    - La procedura è stata pubblicata, ovvero il [_workflow collaborativo_](#workflow-collaborativo) è terminato con l’approvazione dal parte del responsabile (_owner_);
    - La procedura è in lavorazione (il [_workflow collaborativo_](#workflow-collaborativo) è attivo) ma l’utente non fa parte del gruppo di collaboratori.
 2. Interagire con il [_workflow collaborativo_](#workflow-collaborativo), in base al proprio ruolo, comunicando il completamento del proprio compito ed eventualmente come proseguire. 
