@@ -544,12 +544,12 @@ Il processo di redazione del diagramma e sua pubblicazione è regolato dal _work
 Il _workflow collaborativo_ prevede tre ruoli:
 
 1. **Owner**: è la posizione responsabile della procedura ed ha due compiti fondamentali:
-   1) Avviare un nuovo _workflow collaborativo_ così come descritto nello [step ZERO](#workflow-collaborativo-step-0);
-   2) Approvare il disegno della procedura, concludendo così il _workflow collaborativo_ nello [step QUATTRO](#workflow-collaborativo-step-4).
+   1) Avviare un nuovo _workflow collaborativo_, così come descritto nello [step ZERO](#workflow-collaborativo-step-0);
+   2) Approvare il disegno della procedura, concludendo così il _workflow collaborativo_, nello [step QUATTRO](#workflow-collaborativo-step-4).
 2. **Reviewer**: è la posizione responsabile dei requisiti della procedura, di solito un esperto di processi, che coordina e supervisiona il disegno del diagramma ed ha due compiti fondamentali:
-   1) Definire i requisiti della procedura per chi si occuperà del disegno nello [step UNO](#workflow-collaborativo-step-1);
-   2) Revisionare e validare il nuovo disegno nello [step TRE](#workflow-collaborativo-step-3).
-3. **Editor**: è la posiizone che materialmente si occuperà del [disegno del diagramma](#disegnare-il-diagramma) nello [step DUE](#workflow-collaborativo-step-2).
+   1) Definire i requisiti della procedura per chi si occuperà del disegno, nello [step UNO](#workflow-collaborativo-step-1);
+   2) Revisionare e validare il nuovo disegno, nello [step TRE](#workflow-collaborativo-step-3).
+3. **Editor**: è la posizione che si occuperà materialmente del [disegno del diagramma](#disegnare-il-diagramma), nello [step DUE](#workflow-collaborativo-step-2).
 
 I tre ruoli sono sovrapponibili, ovvero, la stessa persona può occupare indistintamente uno, due o tutti e tre i ruoli per il diagramma. Alla creazione di un nuovo diagramma il sistema preimposta tutti e tre i ruoli all’utente _funzionario_ che ha cliccato sul bottone “Nuova procedura” in alto nella colonna destra della [pagina “Procedure”](#pagina-procedure-civil-servant); il ruolo di _owner_ non è modificabile, ma il _funzionario_ _owner_ può decidere di assegnare altre persone per i compiti del _reviewer_ e dell’_editor_.
 
