@@ -164,7 +164,7 @@ Oltre a quanto possibile per l’utente _ospite_, l’utente _funzionario_ può:
 
 * Visualizzare commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
 * Sottomettere nuovi commenti e suggerimenti sulle procedure direttamente dalla [vista “diagramma”](#pagina-procedure-vista-diagramma) della [pagina “Procedure”](#pagina-procedure);
-* Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarene una tra quelle di sua responsabilità;
+* Avviare il [**workflow collaborativo**](#workflow-collaborativo) per realizzare una nuova procedura o per modificarne una tra quelle di sua responsabilità;
 
   ><sup>️ℹ️ Con “procedure di sua responsabilità” si intendono tutte quelle in cui l’utente possiede il ruolo di _owner_, ovvero di proprietario/responsabile (i ruoli del [_workflow collaborativo_](#workflow-collaborativo) e le rispettive responsabilità al suo interno sono descritti [più avanti](#ruoli-collaborativi)).</sup>
 
