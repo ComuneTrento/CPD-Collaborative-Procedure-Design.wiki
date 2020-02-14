@@ -183,8 +183,8 @@ Oltre a quanto possibile per l’utente _funzionario_, l’utente _amministrator
 * Avviare il [_workflow collaborativo_](#workflow-collaborativo) per la modifica di qualsiasi procedura;
 * Segnalare il completamento di qualsiasi compito attivo all’interno di un [_workflow collaborativo_](#workflow-collaborativo);
 * Modificare la rappresentazione grafica e le informazioni di qualsiasi diagramma (indipendentemente dal [_workflow collaborativo_](#workflow-collaborativo));
-* Modificare i ruoli “system” e ruoli “action” degli utenti registrati;
-* Modificare i ruoli del [_workflow collaborativo_](#workflow-collaborativo) per ciascuna procedura;
+* Modificare i [ruoli](#ruoli-di-accesso) “system” e ruoli “action” degli utenti registrati;
+* Modificare i [ruoli](#ruoli-collaborativi) del [_workflow collaborativo_](#workflow-collaborativo) per ciascuna procedura;
 * Eliminare una procedura. 
 
 # <a name="pagina-procedure"></a> 3. Pagina “Procedure” [![][index]](#index)
