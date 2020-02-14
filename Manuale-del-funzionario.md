@@ -404,7 +404,7 @@ Le fasi possono essere inserite prima o dopo la fase selezionata utilizzando gli
 
 ![](images/CPD-diagram-begin.png)
 
-Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-begin.gif)
 
@@ -412,7 +412,7 @@ Lo strumento “inizio dialogo” consente di inserire un nuovo [inizio di dialo
 
 ![](images/CPD-diagram-task.png)
 
-Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](#doc-comunicazione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](#doc-comunicazione) all’interno di una fase. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-task.gif)
 
@@ -420,7 +420,7 @@ Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](
 
 ![](images/CPD-diagram-connection.png)
 
-Lo strumento “connettore” consente di collegare, tramite il [connettore](#doc-connettore), due elementi di un dialogo. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sull’elemento del dialogo **predecessore** e cliccare una prima volta, quindi, spostare il mouse sull’elemento **successore** e cliccare una seconda volta.
+Lo strumento “connettore” consente di collegare, tramite il [connettore](#doc-connettore), due elementi di un dialogo. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse sull’elemento del dialogo **predecessore** e cliccare una prima volta, quindi, spostare il mouse sull’elemento **successore** e cliccare una seconda volta.
 
 È consigliato di cliccare quanto più possibile sul centro dell’elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l’aspetto grafico del diagramma. 
 
@@ -451,7 +451,7 @@ Per spostare contemporaneamente più elementi è necessario effettuare una **sel
 
 ![](images/CPD-diagram-conclusion.png)
 
-Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+Lo strumento “conclusione dialogo” consente di inserire una nuova [conclusione di dialogo](#doc-inizio-conclusione) all’interno di una fase. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 La proprietà “Phase Failure” consente di marcare la conclusione come “conslusione negativa” della comunicazione modificando la sua rappresentazione grafica.
 
@@ -461,7 +461,7 @@ La proprietà “Phase Failure” consente di marcare la conclusione come “con
 
 ![](images/CPD-diagram-deadline.png)
 
-Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scadenza) all’interno di una [comunicazione](#doc-comunicazione). Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della comunicazione.
+Lo strumento “scadenza” consente di inserire una nuova [scadenza](#doc-scadenza) all’interno di una [comunicazione](#doc-comunicazione). Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse e cliccare all’interno della comunicazione.
 
 ![](images/CPD-diagram-deadline.gif)
 
@@ -484,7 +484,7 @@ L’indirizzo contiene sempre <sup><sub>(i)</sub></sup> l’ID del diagramma e <
 
 ![](images/CPD-diagram-decision.png)
 
-Lo strumento “decisione” consente di inserire una nuova [decisione](#doc-decisione) all’interno di una fase. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
+Lo strumento “decisione” consente di inserire una nuova [decisione](#doc-decisione) all’interno di una fase. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse e cliccare all’interno della fase, nella posizione preferita.
 
 ![](images/CPD-diagram-decision.gif)
 
@@ -492,7 +492,7 @@ Lo strumento “decisione” consente di inserire una nuova [decisione](#doc-dec
 
 ![](images/CPD-diagram-label.png)
 
-Lo strumento “etichetta” consente di inserire una nuova etichetta su una connessione. Una volta cliccato il bottone della “palette degli strumenti”, è sufficiente spostare il mouse sopra la connessione e cliccare nella posizione preferita.
+Lo strumento “etichetta” consente di inserire una nuova etichetta su una connessione. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse sopra la connessione e cliccare nella posizione preferita.
 
 ![](images/CPD-diagram-label.gif)
 
