@@ -422,7 +422,7 @@ Lo strumento “comunicazione” consente di inserire una nuova [comunicazione](
 
 Lo strumento “connettore” consente di collegare, tramite il [connettore](#doc-connettore), due elementi di un dialogo. Una volta cliccato il bottone della “palette” degli strumenti, è sufficiente spostare il mouse sull’elemento del dialogo **predecessore** e cliccare una prima volta, quindi, spostare il mouse sull’elemento **successore** e cliccare una seconda volta.
 
-È consigliato di cliccare quanto più possibile sul centro dell’elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l’aspetto grafico del diagramma. 
+><sup>ℹ️ È consigliato di cliccare quanto più possibile sul centro dell’elemento per evitare punti di inizio e fine poco allineati. È comunque possibile modificare i vertici del connettore in un secondo momento, in modo da migliorare l’aspetto grafico del diagramma.</sup> 
 
 ![](images/CPD-diagram-connection.gif)
 
